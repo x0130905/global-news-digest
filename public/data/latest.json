@@ -1,609 +1,348 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:02:49.311Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T07:41:23.025Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "china",
-    "name": "中国与世界",
-    "description": "关注中国经济、外交、安全、产业链与海外利益",
-    "query": "China economy diplomacy security trade",
+    "slug": "usa",
+    "name": "美国政策与全球影响",
+    "description": "关注美国政治、外交、经济政策及其国际外溢效应",
+    "query": "United States policy economy diplomacy security",
     "keywords": [
-      "china",
-      "chinese",
-      "beijing",
-      "中国",
-      "北京",
-      "中美",
-      "人民币",
-      "产业链"
+      "united states",
+      "u.s.",
+      "american",
+      "washington",
+      "white house",
+      "美国",
+      "华盛顿",
+      "白宫",
+      "美联储"
     ],
-    "accent": "#ef4444"
+    "accent": "#3b82f6"
   },
-  "overview": "今日专题“中国与世界”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“美国政策与全球影响”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "59f7a7c90f96becf",
-      "title": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-      "publishedAt": "2026-12-04T01:00:20.000Z",
-      "summary": "A government-funded initiative to check smaller firms’ cybersecurity has attracted more than 100 applications since launch, the South China Morning Post has learned, although some companies have had second thoughts for fear of exposing weaknesses in their cyber defences. Asked by the SCMP, the Innovation, Technology and Industry Bureau said it had received more than 100 applications as of Wednesday noon, about a day after the initiative was launched. The government also said that it would put 18...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-          "publishedAt": "2026-12-04T01:00:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 70,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "ee9dd2e2fe4c469d7ed63650",
-      "isContinuation": false,
-      "titleZh": "香港免费AI网络安全检查吸引百余申请，部分企业担忧暴露防御漏洞",
-      "summaryZh": "香港政府推出的一项旨在帮助小型企业进行网络安全检查的资助计划，在启动后已收到超过100份申请。然而，部分企业因担心检查会暴露自身安全防御的薄弱环节而产生顾虑。",
-      "whyImportant": "该计划反映了政府在推动中小企业数字化转型过程中，平衡安全评估与企业隐私顾虑的挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6d1baa824d271afc",
-      "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-      "publishedAt": "2026-12-04T01:00:16.000Z",
-      "summary": "An official Chinese media outlet has questioned the effectiveness of authorities’ extremely brief response when dismissing a widely circulated rumour that claimed 34 people had died at a bathhouse in Harbin. The swift debunking, which prompted a commentary from Kankanews, affiliated with state-owned Shanghai Media Group, highlighted a broader pattern in which local governments resort to simplistic measures to minimise the impact of sensitive social incidents. The story began with an image that...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-          "publishedAt": "2026-12-04T01:00:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 67,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "32182daa625e355c4219fd03",
-      "isContinuation": false,
-      "titleZh": "中国官媒批评对哈尔滨澡堂谣言的“简单化”辟谣方式",
-      "summaryZh": "针对哈尔滨澡堂致34人死亡的谣言，官方采取了极其简短的辟谣方式。上海广播电视台旗下看看新闻发表评论，质疑这种简单化的处理方式难以有效应对敏感社会事件。",
-      "whyImportant": "此评论反映了舆论对于地方政府在处理突发社会事件时，应提升信息透明度与沟通技巧的呼声。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0c9ff508f3d4c2cb",
-      "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-      "publishedAt": "2026-12-03T12:38:22.000Z",
-      "summary": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning said on Thursday afternoon that Kim’s visit had concluded. Before returning home, Kim toured Tianjin – one of China’s four provincial-level municipalities and the country’s largest northern port city – from Wednesday afternoon, according to Chinese state...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-          "publishedAt": "2026-12-03T12:38:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "d2573131094687d5a16f1992",
-      "isContinuation": false,
-      "titleZh": "重回商业轨道：金正恩访华期间侧重经济议程",
-      "summaryZh": "朝鲜领导人金正恩在结束对华国事访问前，参观了天津的城市发展和生活水平设施。此次访问重点关注了经济发展与城市建设。",
-      "whyImportant": "金正恩此行释放了朝鲜可能寻求加强经济合作与借鉴中国发展模式的信号。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8855a88767680e48",
-      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "id": "f71ba9ad3f6ba9d2",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "publishedAt": "2026-12-03T20:45:35.000Z",
-      "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "publishedAt": "2026-12-05T06:59:57.000Z",
+      "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night. Continue reading...",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-          "publishedAt": "2026-12-03T20:45:35.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "957783686ea99c315fcd02a9",
-      "isContinuation": false,
-      "titleZh": "英伟达CEO黄仁勋出席美国参议院听证会：核心要点",
-      "summaryZh": "黄仁勋在听证会上就芯片走私问题接受质询，并回应了有关涉嫌中国间谍案及特朗普政府干预的相关指控。",
-      "whyImportant": "听证会凸显了美国政府对高端芯片出口管制及科技公司与地缘政治风险关联的高度关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "91ebe589a2fc1dba",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03.000Z",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "language": "",
-      "region": "international",
-      "crossSources": [
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "publishedAt": "2026-12-05T06:59:57.000Z"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "publishedAt": "2026-12-05T06:57:50.000Z"
+        },
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T18:53:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "3060cdf3072c8089e9d2abdb",
-      "isContinuation": false,
-      "titleZh": "中国寻求监管人机关系",
-      "summaryZh": "中国拟定相关规则，旨在防止人们与机器人产生恋爱关系，并限制“过度情感陪伴”现象。",
-      "whyImportant": "此举标志着监管机构开始介入人工智能技术对人类社会心理及伦理关系带来的潜在影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0a59e3f2e7740791",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T17:17:29.000Z",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T17:17:29.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "326f0085dca571acad432e6f",
-      "isContinuation": false,
-      "titleZh": "视频：黄仁勋首次公开出席美国参议院听证会关键时刻",
-      "summaryZh": "英伟达CEO黄仁勋在听证会上被质询关于公司芯片被转运至中国的问题，以及他对涉嫌中国间谍Alice Huang的了解情况。",
-      "whyImportant": "此次听证会进一步加剧了市场对英伟达在复杂国际贸易环境下合规性的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2402fe7e47c1917c",
-      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-      "publishedAt": "2026-12-03T19:15:33.000Z",
-      "summary": "China is developing a new light stealth fighter designed to operate in both crewed and uncrewed configurations, with scale models of the aircraft revealed this week ahead of the Zhuhai air show. The new aircraft, marked on the fuselage as LDMF, or “Light Dual Mode Fighter”, will be showcased through scale models by the state-owned giant Aviation Industry Corporation of China (AVIC) at the China International Aviation and Aerospace Exhibition, scheduled to run from December 7 to 13. The “dual...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T05:25:10.000Z"
+        },
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-          "publishedAt": "2026-12-03T19:15:33.000Z"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
+          "publishedAt": "2026-12-05T05:17:26.000Z"
         }
       ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
+      "sourceCount": 4,
+      "isChina": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "1047707000c48388b0fb32a4",
-      "isContinuation": false,
-      "titleZh": "中国研发出可执行有人与无人任务的轻型隐身战斗机",
-      "summaryZh": "中国航空工业集团公司在珠海航展前展示了名为“轻型双模战斗机”的隐身战机模型。该机型设计旨在同时支持有人驾驶和无人驾驶模式。",
-      "whyImportant": "这一研发进展显示了中国在先进航空技术及无人作战系统领域的持续投入与创新。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3eb5f977bde83c7f",
-      "title": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-      "publishedAt": "2026-12-03T09:30:08.000Z",
-      "summary": "HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC subsidiary Hang Seng Bank for the past five years, will take up the new post on January 20, HSBC said in a statement on Thursday. David Liao, co-CEO of Asia and the Middle East for HSBC, said the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-          "publishedAt": "2026-12-03T09:30:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融",
-        "科技",
+        "美国重点",
         "国际组织",
-        "专题·中国与世界"
+        "专题·美国政策与全球影响"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 87,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": true,
       "topicKeywords": [
-        "中国"
+        "united states",
+        "white house",
+        "美国"
       ],
-      "fingerprint": "1ca02d02a482cfad646e62ac",
+      "fingerprint": "ca8563153d742a2591ed6be8",
       "isContinuation": false,
-      "titleZh": "汇丰银行任命恒生银行曹嘉仪为新任人工智能主管，以扩大香港科技中心规模",
-      "summaryZh": "汇丰银行任命数据分析专家曹嘉仪担任新设立的亚洲及中东地区人工智能主管。曹嘉仪此前在恒生银行担任客户价值管理主管，她将于明年1月20日正式上任。",
-      "whyImportant": "此举显示汇丰银行正通过强化高层管理来加速其在亚洲的人工智能战略布局。",
+      "titleZh": "特朗普任命美国驻联合国大使迈克·沃尔兹为白宫新闻秘书",
+      "summaryZh": "特朗普在社交媒体上宣布，现任美国驻联合国大使迈克·沃尔兹将于明年1月1日起出任白宫新闻秘书。特朗普对其在联合国的工作表现给予了高度评价。",
+      "whyImportant": "此项人事任命是特朗普新政府核心团队构建的重要组成部分。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f81279d2be65ba6",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-05T06:25:00.000Z",
+      "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-05T06:25:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 70,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "84517b17d983a461027089df",
+      "isContinuation": false,
+      "titleZh": "美国：特朗普任命联合国大使迈克·沃尔兹为新闻秘书",
+      "summaryZh": "前国家安全顾问迈克·沃尔兹被任命为新任白宫发言人。美国总统称该职位为全球最负盛名的职位之一。",
+      "whyImportant": "此项任命标志着特朗普政府核心新闻团队的人事变动。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "fdfc066c120053f4",
+      "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+      "publishedAt": "2026-12-04T13:00:13.000Z",
+      "summary": "A mysterious craft described in UFO files released by the US government appears similar in design to a compact aircraft unveiled by Chinese researchers. According to the files, the object climbed vertically without tilting and hovered before accelerating silently away at the speed of a fighter jet. Witness accounts of the encounter between federal agents and the unidentified flying object in the western United States in June were among documents released by the Pentagon on October 23. Those who...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+          "publishedAt": "2026-12-04T13:00:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "国际组织",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 61,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "a51c7b5227ca789c25b5dfd5",
+      "isContinuation": false,
+      "titleZh": "中国测试类似五角大楼文件中提到的UFO空心飞行器",
+      "summaryZh": "美国政府近期解密的UFO文件中描述了一种飞行器，其外观与中国研究人员展示的一款紧凑型飞行器相似。该飞行器具备垂直起降和高速静默飞行能力。",
+      "whyImportant": "该发现引发了关于先进飞行器技术研发及相关目击事件的广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e07eb4efb8c4d4a3",
+      "title": "Presidential Message on Hanukkah",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "summary": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah. Known as the Festival of Lights, Hanukkah stands as a treasured testament to the resilience of the Jewish people and the unstoppable power of faith. More than 2,000 years ago, in the […] The post Presidential Message on Hanukkah appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+          "publishedAt": "2026-12-04T20:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "c4297b2cfc497387a5429b42",
+      "isContinuation": false,
+      "titleZh": "总统关于光明节的致辞",
+      "summaryZh": "美国总统与第一夫人向全球庆祝光明节的犹太社区致以节日问候。光明节作为“灯光节”，象征着犹太民族的韧性与信仰的力量。",
+      "whyImportant": "这是美国总统对犹太传统节日及相关社区的例行礼节性致辞。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ef122db100d7f5e5",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "publishedAt": "2026-12-04T15:22:27.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "科技",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "美国"
+      ],
+      "fingerprint": "8403d45d0b79c5fce7e88d1b",
+      "isContinuation": false,
+      "titleZh": "NASA与意大利将更新月球基地计划",
+      "summaryZh": "NASA将于12月8日参加意大利空间日活动，分享与国际及商业伙伴在月球表面建立长期驻留点的进展。NASA局长贾里德·艾萨克曼将率团出席。",
+      "whyImportant": "此举展示了美国在月球探索领域与国际伙伴的持续合作与进展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "248cc652dbac4a0f",
+      "title": "US judge allows Kennedy Centre to close for Trump’s renovations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+      "publishedAt": "2026-12-04T18:16:23.000Z",
+      "summary": "A ⁠federal judge in Washington on ⁠Friday allowed the board of the ⁠John F. Kennedy Centre for the Performing Arts to close the venue’s main building for renovations, a victory for US President Donald Trump as he seeks to leave a lasting architectural mark on the nation’s capital. The proposed Kennedy Centre renovation is one of Trump’s ‌many efforts to reshape Washington, including a huge White House ballroom, a proposed 250-foot (76-metre) “triumphal arch” near Arlington National Cemetery and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+          "publishedAt": "2026-12-04T18:16:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "f08ff886b5dc9870935de906",
+      "isContinuation": false,
+      "titleZh": "美国法官允许肯尼迪中心因特朗普的翻新工程而关闭",
+      "summaryZh": "华盛顿联邦法官裁定，肯尼迪表演艺术中心董事会有权关闭主楼进行翻新。这是特朗普总统重塑华盛顿建筑景观计划的一部分。",
+      "whyImportant": "该裁决为特朗普在华盛顿推进其建筑改造项目扫清了法律障碍。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "90ce9eef8837356e",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "publishedAt": "2026-12-04T14:20:47.000Z",
+      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had expected job growth of 86,000, building on a strong employment report the previous month. The Bureau of Labour Statistics (BLS) also revised down the previous two months’ job growth figures by a combined 78,000, indicating...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+          "publishedAt": "2026-12-04T14:20:47.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "经济",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "1892f1e5cbe66f69e286b3f5",
+      "isContinuation": false,
+      "titleZh": "美国11月就业岗位减少6000个，不及预期",
+      "summaryZh": "美国11月就业岗位意外减少6000个，失业率降至4.0%，且前两个月的数据被大幅下修。这一疲软的就业数据发布于美联储利率决策会议前夕。",
+      "whyImportant": "就业数据的意外下滑可能影响美联储对未来货币政策的决策。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "04b7930a5b346919",
-      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-      "publishedAt": "2026-12-03T23:38:42.000Z",
-      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-          "publishedAt": "2026-12-03T23:38:42.000Z"
-        },
-        {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-          "publishedAt": "2026-12-03T12:00:00.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 67,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9edf3d87153de286e8216b7b",
-      "isContinuation": false,
-      "titleZh": "联合国秘书长谴责苏丹人道主义驻地遭无人机袭击",
-      "summaryZh": "苏丹尼亚拉的一处人道主义招待所周三晚间遭到无人机袭击。联合国驻苏丹最高官员敦促冲突各方保护援助人员。",
-      "whyImportant": "此事件凸显了苏丹冲突中人道主义工作者面临的严峻安全威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cebb1307f8cb3391",
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+      "id": "4bab67a34ad7f988",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "publishedAt": "2026-12-04T00:38:12.000Z",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email, free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "publishedAt": "2026-12-05T04:46:18.000Z",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-          "publishedAt": "2026-12-04T00:38:12.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "金融"
-      ],
-      "score": 66,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "98e56cb488e4f3c5aee0d107",
-      "isContinuation": false,
-      "titleZh": "澳大利亚联邦法院裁定伍尔沃斯超市误导消费者，促销折扣虚假",
-      "summaryZh": "澳大利亚联邦法院裁定，该国最大的连锁超市伍尔沃斯通过虚假的“价格下调”促销活动误导了消费者。法院驳回了超市方面关于这些折扣代表真实储蓄的辩解。",
-      "whyImportant": "该裁决对澳大利亚大型零售商的定价策略构成了重大法律打击，并引发了对消费者权益保护的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9238e81a4dca2507",
-      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-      "publishedAt": "2026-12-03T20:06:58.000Z",
-      "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack. The US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians, reconstruction has not begun, and Israeli limits on aid shipments are causing immense suffering. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-          "publishedAt": "2026-12-03T20:06:58.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 63,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "4d71b3c28bc8ee9282895e51",
-      "isContinuation": false,
-      "titleZh": "美国计划向加沙派遣500名国际部队，但巴勒斯坦人仍面临严冬困境",
-      "summaryZh": "美国军方计划于明年1月底前向加沙地带部署500名国际部队，旨在建立安全与控制。然而，该任务缺乏实质性的救济措施，当地巴勒斯坦人仍处于流离失所和物资匮乏的困境中。",
-      "whyImportant": "此举反映了美国试图推动加沙和平计划，但因缺乏人道主义援助而受到质疑。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "79e6a29c5f8fce1f",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T19:10:57.000Z",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T19:10:57.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "国际组织"
-      ],
-      "score": 63,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "4117d2d5c0a4b2bf4197f714",
-      "isContinuation": false,
-      "titleZh": "叙利亚称海军将领在沙特演习中丧生，胡塞武装声称对此负责",
-      "summaryZh": "叙利亚官员向路透社证实，一名海军将领在袭击中丧生。也门胡塞武装声称对此次袭击两处沙特基地的行动负责。",
-      "whyImportant": "该事件加剧了地区紧张局势，并引发了对跨国军事冲突升级的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0c9ff508f3d4c2cb",
-      "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-      "publishedAt": "2026-12-03T12:38:22.000Z",
-      "summary": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning said on Thursday afternoon that Kim’s visit had concluded. Before returning home, Kim toured Tianjin – one of China’s four provincial-level municipalities and the country’s largest northern port city – from Wednesday afternoon, according to Chinese state...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-          "publishedAt": "2026-12-03T12:38:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "d2573131094687d5a16f1992",
-      "isContinuation": false,
-      "titleZh": "重回商业轨道：金正恩访华期间侧重经济议程",
-      "summaryZh": "朝鲜领导人金正恩在结束对华国事访问前，参观了天津的城市发展和生活水平设施。此次访问重点关注了经济发展与城市建设。",
-      "whyImportant": "金正恩此行释放了朝鲜可能寻求加强经济合作与借鉴中国发展模式的信号。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d52db6121468217c",
-      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "能源"
-      ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ad2e7309ae49e341dfbd4aa2",
-      "isContinuation": false,
-      "titleZh": "伊朗战争直播：德黑兰称更多油轮在霍尔木兹海峡触碰水雷",
-      "summaryZh": "伊朗伊斯兰革命卫队表示，一艘油轮在霍尔木兹海峡秘密航行时触碰水雷并起火。目前该地区局势持续紧张。",
-      "whyImportant": "霍尔木兹海峡的安全问题直接威胁全球能源供应，引发国际市场对油价波动的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "be0f6bd83bf5feec",
-      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-      "publishedAt": "2026-12-03T23:53:49.000Z",
-      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-          "publishedAt": "2026-12-03T23:53:49.000Z"
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+          "publishedAt": "2026-12-05T04:46:18.000Z"
         }
       ],
       "sourceCount": 1,
@@ -614,33 +353,33 @@
         "全球焦点",
         "突发"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "6dfce9bec0ace280b2b0ea33",
+      "fingerprint": "847c357154126d993021aaaf",
       "isContinuation": false,
-      "titleZh": "泽连斯基呼吁提供拦截导弹，俄罗斯袭击加剧",
-      "summaryZh": "随着俄罗斯袭击频率增加，乌克兰面临拦截导弹短缺问题。美国国务卿卢比奥表示，美方正寻求欧洲国家协助向乌克兰提供支持。",
-      "whyImportant": "防空能力的短缺直接影响乌克兰在冲突中的防御能力，并促使西方盟友重新评估援助策略。",
+      "titleZh": "至少两名澳大利亚人在巴基斯坦被武装分子扣为人质",
+      "summaryZh": "巴基斯坦俾路支省巴里克黄金公司的矿区遭到分裂主义武装分子袭击，约30人被扣为人质。其中包括至少两名澳大利亚公民，省长已证实了这一消息。",
+      "whyImportant": "该事件涉及外国公民在巴基斯坦的安全问题，可能引发外交紧张并影响当地矿业项目的运营。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "2402fe7e47c1917c",
-      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
+      "id": "efd2fa7f05b7a083",
+      "title": "Hong Kong governor Sir Edward Youde dies in Beijing in 1986 – SCMP archive",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-      "publishedAt": "2026-12-03T19:15:33.000Z",
-      "summary": "China is developing a new light stealth fighter designed to operate in both crewed and uncrewed configurations, with scale models of the aircraft revealed this week ahead of the Zhuhai air show. The new aircraft, marked on the fuselage as LDMF, or “Light Dual Mode Fighter”, will be showcased through scale models by the state-owned giant Aviation Industry Corporation of China (AVIC) at the China International Aviation and Aerospace Exhibition, scheduled to run from December 7 to 13. The “dual...",
+      "url": "https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive",
+      "publishedAt": "2026-12-05T03:15:06.000Z",
+      "summary": "This article was first published on December 5, 1986. Governor dead Sir Edward Youde dies in his sleep by Michael Chugani The Governor of Hongkong, Sir Edward Youde, died in his sleep early this morning (December 5, 1986) at the British Ambassador’s residence in Beijing. He was 62. Sir Edward was due to have returned to Hongkong today. News of Sir Edward’s sudden death was announced by the Acting Governor, Sir David Akers-Jones, at 9.25 this morning. Sir David said he was grieved to announce...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-          "publishedAt": "2026-12-03T19:15:33.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive",
+          "publishedAt": "2026-12-05T03:15:06.000Z"
         }
       ],
       "sourceCount": 1,
@@ -649,81 +388,35 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "科技",
-        "专题·中国与世界"
+        "军事与安全"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "1047707000c48388b0fb32a4",
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "bde7f6075cc24bcb07172bed",
       "isContinuation": false,
-      "titleZh": "中国研发出可执行有人与无人任务的轻型隐身战斗机",
-      "summaryZh": "中国航空工业集团公司在珠海航展前展示了名为“轻型双模战斗机”的隐身战机模型。该机型设计旨在同时支持有人驾驶和无人驾驶模式。",
-      "whyImportant": "这一研发进展显示了中国在先进航空技术及无人作战系统领域的持续投入与创新。",
+      "titleZh": "香港总督尤德爵士于1986年在北京逝世——南华早报档案",
+      "summaryZh": "1986年12月5日，时任香港总督尤德爵士在访问北京期间于睡梦中逝世，享年62岁。代理总督大卫·阿克斯-琼斯爵士随后宣布了这一消息。",
+      "whyImportant": "尤德爵士的突然离世是香港殖民地时期的一项重大历史事件，对当时的政局产生了深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "3eb5f977bde83c7f",
-      "title": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
+      "id": "6b405632c4f9f917",
+      "title": "Myanmar’s generals woo foreign capitals, but legitimacy eludes them",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-      "publishedAt": "2026-12-03T09:30:08.000Z",
-      "summary": "HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC subsidiary Hang Seng Bank for the past five years, will take up the new post on January 20, HSBC said in a statement on Thursday. David Liao, co-CEO of Asia and the Middle East for HSBC, said the...",
+      "url": "https://www.scmp.com/week-asia/opinion/article/3376876/myanmars-generals-woo-foreign-capitals-legitimacy-eludes-them",
+      "publishedAt": "2026-12-05T04:00:09.000Z",
+      "summary": "In 2021, when Myanmar’s military commander staged a coup, many of the country’s democratically elected leaders fled. Forming a civilian government-in-exile called the National Unity Government, they called on the international community not to recognise the military regime. The United Nations’ expert on human rights in Myanmar recently reiterated this call, saying that recognising the military regime may make it more legitimate. And in recent weeks, the International Court of Justice (ICJ) found...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-          "publishedAt": "2026-12-03T09:30:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融",
-        "科技",
-        "国际组织",
-        "专题·中国与世界"
-      ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "中国"
-      ],
-      "fingerprint": "1ca02d02a482cfad646e62ac",
-      "isContinuation": false,
-      "titleZh": "汇丰银行任命恒生银行曹嘉仪为新任人工智能主管，以扩大香港科技中心规模",
-      "summaryZh": "汇丰银行任命数据分析专家曹嘉仪担任新设立的亚洲及中东地区人工智能主管。曹嘉仪此前在恒生银行担任客户价值管理主管，她将于明年1月20日正式上任。",
-      "whyImportant": "此举显示汇丰银行正通过强化高层管理来加速其在亚洲的人工智能战略布局。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "a30267cdbcdf6dcb",
-      "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-      "publishedAt": "2026-12-03T22:27:45.000Z",
-      "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm, has been taken into Immigration and Customs Enforcement (ICE) custody, according to online records. “In January 2026, Hillhouse lawfully entered the country with permission to stay for a period. He chose to overstay his welcome in violation of our nation’s laws,” the Department of Homeland Security wrote in a statement, according to Fox News. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-          "publishedAt": "2026-12-03T22:27:45.000Z"
+          "url": "https://www.scmp.com/week-asia/opinion/article/3376876/myanmars-generals-woo-foreign-capitals-legitimacy-eludes-them",
+          "publishedAt": "2026-12-05T04:00:09.000Z"
         }
       ],
       "sourceCount": 1,
@@ -733,853 +426,302 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "环境",
         "国际组织"
       ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "3a40d44d593805fcb2a5b5d2",
+      "fingerprint": "431223e2e0953c2dc8bd14bb",
       "isContinuation": false,
-      "titleZh": "因暴风雨中鲁莽漂流引发大规模救援，网红被美国移民及海关执法局拘留",
-      "summaryZh": "加拿大内容创作者雅各布·希尔豪斯在洛杉矶暴风雨期间进行危险的河流漂流，引发大规模救援行动。目前他因签证逾期滞留，已被美国移民及海关执法局拘留。",
-      "whyImportant": "该事件引发了关于社交媒体内容创作风险及移民法规执行的讨论。",
+      "titleZh": "缅甸军政府试图争取国际认可，但合法性依然缺失",
+      "summaryZh": "自2021年政变以来，缅甸军政府一直面临流亡政府及国际社会的合法性挑战。联合国人权专家及国际法院近期均强调了不应承认军政府合法地位的立场。",
+      "whyImportant": "缅甸军政府的合法性危机持续影响该国的国际关系及国内局势的稳定。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "19db551c46dfc218",
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "publishedAt": "2026-12-05T03:10:28.000Z",
+      "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+          "publishedAt": "2026-12-05T03:10:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "97baf85c05ab7f6ed8d57c9b",
+      "isContinuation": false,
+      "titleZh": "武装分子在巴基斯坦巴里克铜金矿扣押外国人员",
+      "summaryZh": "俾路支解放阵线（BLF）已宣布对此次袭击负责。该组织在巴基斯坦矿区扣押了包括外国人在内的多名人员。",
+      "whyImportant": "武装组织对关键矿产项目的袭击凸显了巴基斯坦俾路支省的安全风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0fc5ce94676e5f3c",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "publishedAt": "2026-12-05T02:32:25.000Z",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email, free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+          "publishedAt": "2026-12-05T02:32:25.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "30d6ae45a808e81d182505e1",
+      "isContinuation": false,
+      "titleZh": "带有卡路里计数功能的儿童智能手表引发饮食失调担忧",
+      "summaryZh": "健康专家警告称，儿童不应追踪卡路里摄入量，此类智能设备可能导致儿童产生强迫性行为。家长在为孩子选购智能手表时，应警惕其对儿童心理健康的影响。",
+      "whyImportant": "该议题反映了科技产品对儿童心理健康和饮食习惯可能产生的负面影响，引发了社会关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9974e3fc486ba0c1",
+      "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "publishedAt": "2026-12-05T02:04:44.000Z",
+      "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange Fruit. The 1939 protest anthem, arriving years before the formation of the civil rights movement, rankled law enforcement. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "publishedAt": "2026-12-05T02:04:44.000Z"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T21:55:57.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "国际组织"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "923b375634ed5753b56967e0",
+      "isContinuation": false,
+      "titleZh": "唐纳德·特朗普追赦爵士乐传奇比莉·哈乐黛",
+      "summaryZh": "特朗普总统本周签署了一系列赦免令，其中包括对1947年因毒品指控认罪的爵士乐名伶比莉·哈乐黛进行追授赦免。哈乐黛曾以抗议歌曲《奇异果实》闻名。",
+      "whyImportant": "此举是对历史人物的政治性平反，在社会和文化层面引发了广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "99abb4c6dcdf5fa3",
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+      "publishedAt": "2026-12-05T07:31:48.000Z",
+      "summary": "Massive fire engulfs St. Louis warehouse in US",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+          "publishedAt": "2026-12-05T07:31:48.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "d11ce55dca9fd04f97c00cc7",
+      "isContinuation": false,
+      "titleZh": "美国圣路易斯市一座仓库发生大火",
+      "summaryZh": "美国圣路易斯市的一座仓库遭遇严重火灾。目前暂无详细伤亡报告。",
+      "whyImportant": "大型仓库火灾通常会造成严重的财产损失并对周边环境安全构成威胁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "015b76a64ee3d963",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:57:02.000Z",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T06:57:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "科技"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "d01b987cd6c6481eec5e0372",
+      "isContinuation": false,
+      "titleZh": "Anthropic投资者警告：若不将人工智能置于人类控制之下，恐面临灭绝风险",
+      "summaryZh": "亿万富翁贾安·塔林向英国广播公司表示，如果各国政府不对人工智能采取有效监管，他预计人类将在未来几年内面临灭绝风险。",
+      "whyImportant": "该警告强调了人工智能发展过程中潜在的生存风险，呼吁加强全球监管力度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7849b54dd8f5e5e3",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:05:38.000Z",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T06:05:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "08717e16d95d88ccf371c5c8",
+      "isContinuation": false,
+      "titleZh": "中国一高速公路隧道发生火灾，据官媒报道造成26人死亡",
+      "summaryZh": "据中国官媒报道，中国南方省份的一条高速公路隧道内发生了一起货车起火事故。该事故造成了严重的人员伤亡。",
+      "whyImportant": "此事件引发了公众对高速公路隧道交通安全及应急救援能力的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9c234114a19ed1f4",
+      "title": "Pakistan app SheDrives offers women, transgender community safer rides",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
+      "publishedAt": "2026-12-05T02:22:19.000Z",
+      "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in northwest Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
+          "publishedAt": "2026-12-05T02:22:19.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "79b047b113aa0e65ca557957",
+      "isContinuation": false,
+      "titleZh": "巴基斯坦打车软件SheDrives为女性及跨性别群体提供更安全的出行服务",
+      "summaryZh": "巴基斯坦推出了一款名为SheDrives的打车软件，专门连接女性司机与女性及跨性别乘客。该平台旨在解决当地女性出行难的问题，并为跨性别群体提供更安全的工作机会。",
+      "whyImportant": "该应用通过技术手段改善了特定群体的出行安全与就业环境。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "59f7a7c90f96becf",
-      "title": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
+      "id": "97fef7be21e7c9f3",
+      "title": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-      "publishedAt": "2026-12-04T01:00:20.000Z",
-      "summary": "A government-funded initiative to check smaller firms’ cybersecurity has attracted more than 100 applications since launch, the South China Morning Post has learned, although some companies have had second thoughts for fear of exposing weaknesses in their cyber defences. Asked by the SCMP, the Innovation, Technology and Industry Bureau said it had received more than 100 applications as of Wednesday noon, about a day after the initiative was launched. The government also said that it would put 18...",
+      "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+      "publishedAt": "2026-12-05T07:00:08.000Z",
+      "summary": "Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs), light means of transport and some industrial equipment placed on the European Union market must carry a “Digital Battery Passport”, regardless of where it is produced. The electronic record requires...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-          "publishedAt": "2026-12-04T01:00:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 70,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "ee9dd2e2fe4c469d7ed63650",
-      "isContinuation": false,
-      "titleZh": "香港免费AI网络安全检查吸引百余申请，部分企业担忧暴露防御漏洞",
-      "summaryZh": "香港政府推出的一项旨在帮助小型企业进行网络安全检查的资助计划，在启动后已收到超过100份申请。然而，部分企业因担心检查会暴露自身安全防御的薄弱环节而产生顾虑。",
-      "whyImportant": "该计划反映了政府在推动中小企业数字化转型过程中，平衡安全评估与企业隐私顾虑的挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6d1baa824d271afc",
-      "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-      "publishedAt": "2026-12-04T01:00:16.000Z",
-      "summary": "An official Chinese media outlet has questioned the effectiveness of authorities’ extremely brief response when dismissing a widely circulated rumour that claimed 34 people had died at a bathhouse in Harbin. The swift debunking, which prompted a commentary from Kankanews, affiliated with state-owned Shanghai Media Group, highlighted a broader pattern in which local governments resort to simplistic measures to minimise the impact of sensitive social incidents. The story began with an image that...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-          "publishedAt": "2026-12-04T01:00:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 67,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "32182daa625e355c4219fd03",
-      "isContinuation": false,
-      "titleZh": "中国官媒批评对哈尔滨澡堂谣言的“简单化”辟谣方式",
-      "summaryZh": "针对哈尔滨澡堂致34人死亡的谣言，官方采取了极其简短的辟谣方式。上海广播电视台旗下看看新闻发表评论，质疑这种简单化的处理方式难以有效应对敏感社会事件。",
-      "whyImportant": "此评论反映了舆论对于地方政府在处理突发社会事件时，应提升信息透明度与沟通技巧的呼声。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8855a88767680e48",
-      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "publishedAt": "2026-12-03T20:45:35.000Z",
-      "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-          "publishedAt": "2026-12-03T20:45:35.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "957783686ea99c315fcd02a9",
-      "isContinuation": false,
-      "titleZh": "英伟达CEO黄仁勋出席美国参议院听证会：核心要点",
-      "summaryZh": "黄仁勋在听证会上就芯片走私问题接受质询，并回应了有关涉嫌中国间谍案及特朗普政府干预的相关指控。",
-      "whyImportant": "听证会凸显了美国政府对高端芯片出口管制及科技公司与地缘政治风险关联的高度关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "91ebe589a2fc1dba",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03.000Z",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T18:53:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "3060cdf3072c8089e9d2abdb",
-      "isContinuation": false,
-      "titleZh": "中国寻求监管人机关系",
-      "summaryZh": "中国拟定相关规则，旨在防止人们与机器人产生恋爱关系，并限制“过度情感陪伴”现象。",
-      "whyImportant": "此举标志着监管机构开始介入人工智能技术对人类社会心理及伦理关系带来的潜在影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0a59e3f2e7740791",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T17:17:29.000Z",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T17:17:29.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "326f0085dca571acad432e6f",
-      "isContinuation": false,
-      "titleZh": "视频：黄仁勋首次公开出席美国参议院听证会关键时刻",
-      "summaryZh": "英伟达CEO黄仁勋在听证会上被质询关于公司芯片被转运至中国的问题，以及他对涉嫌中国间谍Alice Huang的了解情况。",
-      "whyImportant": "此次听证会进一步加剧了市场对英伟达在复杂国际贸易环境下合规性的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "usa": [
-    {
-      "id": "ddb7b0fac154d385",
-      "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-      "publishedAt": "2026-12-03T23:43:50.000Z",
-      "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638, a statewide ban on transgender girls’ participation in girls’ school sports. Approved by nearly 56% of Washington voters in November, the ballot initiative was set to go into effect Thursday, requiring all girls in the state to “verify” their “biological sex” through a medical professional’s attestation in order to participate in girls’ school sports. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-          "publishedAt": "2026-12-03T23:43:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 57,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9521dc7362ca5dfa1bdcd0f0",
-      "isContinuation": false,
-      "titleZh": "华盛顿州法官下令暂停执行针对女子体育的性别验证法",
-      "summaryZh": "华盛顿州一项禁止跨性别女孩参加女子学校体育运动的法案被法官下令暂停执行。批评者认为该法案违宪，且缺乏关于医生如何验证运动员生理性别的明确指导。",
-      "whyImportant": "该裁决暂时缓解了关于跨性别者参与体育运动权利的法律争议，并引发了对相关政策执行细节的进一步审视。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6916d8990dbe2e6b",
-      "title": "Presidential Message on National Impaired Driving Prevention Month",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-      "publishedAt": "2026-12-03T22:45:13.000Z",
-      "summary": "The freedom to travel our Nation’s roadways is one of the great privileges of American life, and it carries the solemn responsibility of every driver to protect their fellow citizens traveling alongside them. During National Impaired Driving Prevention Month, we renew our commitment to enforcing safe driving practices that protect the American People from drivers […] The post Presidential Message on National Impaired Driving Prevention Month appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-          "publishedAt": "2026-12-03T22:45:13.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 56,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f804b08573e50438d00819b7",
-      "isContinuation": false,
-      "titleZh": "总统关于全国预防酒驾月致辞",
-      "summaryZh": "美国总统在全国预防酒驾月发表致辞，强调驾驶员在道路上保护他人生命安全的责任。政府重申将致力于执行安全驾驶规范，以保障民众出行安全。",
-      "whyImportant": "此举旨在通过官方倡导提升公众对交通安全的重视，减少因酒驾导致的交通事故。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "4654a5f3d71bd7ff",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "publishedAt": "2026-12-03T21:14:28.000Z",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-          "publishedAt": "2026-12-03T21:14:28.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "科技",
-        "环境"
-      ],
-      "score": 56,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "743fa724ffe83f7d1541b68e",
-      "isContinuation": false,
-      "titleZh": "NASA载人航天负责人洛里·格莱兹将于任职19年后退休",
-      "summaryZh": "NASA载人航天任务理事会副局长洛里·格莱兹博士宣布将于12月31日退休。她在NASA任职超过19年，并在美国重返月球环境的关键时期领导了载人航天工作。",
-      "whyImportant": "作为NASA载人航天项目的核心领导者，其离职标志着该机构高层人事的重要变动。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "02c90cf479aa109b",
-      "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-      "publishedAt": "2026-12-03T20:17:30.000Z",
-      "summary": "FASTER PERMITS, LOWER COSTS AND MORE AMERICAN JOBS: Today, President Donald J. Trump signed into law the historic Bipartisan American Affordability and Jobs Act (BAAJA), a generational law that will restore our country’s legacy as a Nation of Builders. After decades of failed attempts, President Trump has delivered what no one thought was possible: monumental, bipartisan […] The post Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-          "publishedAt": "2026-12-03T20:17:30.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 54,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e7e0f530cc917d05009f0df6",
-      "isContinuation": false,
-      "titleZh": "事实清单：特朗普总统签署《两党美国负担能力与就业法案》",
-      "summaryZh": "特朗普总统签署了《两党美国负担能力与就业法案》，旨在通过简化审批流程降低成本并创造就业机会。政府称该法案是恢复美国作为“建设者之国”地位的重要立法。",
-      "whyImportant": "该法案的签署标志着美国在基础设施建设和经济政策方面迈出了重大且具有两党共识的一步。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5189c4b9f0ea988f",
-      "title": "Congressional Bill H.R. 2347 Signed into Law",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-      "publishedAt": "2026-12-03T20:09:01.000Z",
-      "summary": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority […] The post Congressional Bill H.R. 2347 Signed into Law appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-          "publishedAt": "2026-12-03T20:09:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "环境"
-      ],
-      "score": 54,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3cddb6eaa8c22329cbdcf425",
-      "isContinuation": false,
-      "titleZh": "国会法案H.R. 2347正式签署成为法律",
-      "summaryZh": "总统签署了《2026年两党美国负担能力与就业法案》，该法案改革了联邦审批流程。新法案简化了《国家环境政策法》等相关法律下的要求，并扩大了联邦政府的审批权限。",
-      "whyImportant": "此项立法通过精简行政审批程序，旨在加速国家重点项目的建设进程。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "watch": [
-    {
-      "id": "9ccd2febe3ad2c22",
-      "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-      "source": "DW",
-      "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
-      "publishedAt": "2026-12-03T14:57:00.000Z",
-      "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
-      "language": "en",
-      "region": "europe",
-      "crossSources": [
-        {
-          "source": "DW",
-          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-03T14:57:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "1177e1d3c07867bddccab8bd",
-      "isContinuation": false,
-      "titleZh": "英伟达CEO黄仁勋向参议院承认芯片供应链存在“泄露”",
-      "summaryZh": "黄仁勋在首次就其与疑似中国情报人员的关联进行公开作证时表示，他认为部分受限的英伟达芯片确实通过供应链“泄露”流入了中国。这是他首次公开承认此类违规流向。",
-      "whyImportant": "此证词引发了关于美国对华高科技出口管制有效性的广泛关注与讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e79e1d658c731d7a",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T14:55:41.000Z",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T14:55:41.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "科技"
-      ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "933002ad37d6661de0037222",
-      "isContinuation": false,
-      "titleZh": "科技公司针对人工智能威胁发出紧急升级安全措施的呼吁",
-      "summaryZh": "在收到美国国家安全局（NSA）的警告后，多家大型科技公司呼吁进行加密升级。此举旨在应对人工智能技术带来的潜在安全威胁。",
-      "whyImportant": "随着AI技术的发展，加强数据加密和网络安全已成为科技行业应对新兴安全风险的迫切需求。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2a2f33624a6b2ab5",
-      "title": "China unveils life-size humanoid combat support robot",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-      "publishedAt": "2026-12-03T12:28:50.000Z",
-      "summary": "China has unveiled a new humanoid robot designed to support frontline combat units. On Thursday, state broadcaster CCTV’s military channel aired footage of the helmeted, armour-clad prototype operating on an ordnance testing ground days ahead of its appearance at the country’s largest air show. Developed by state-owned defence contractor China North Industries Group Corporation (Norinco), the life-sized robot was filmed dropping into a low crawl, gripping a dummy explosive tube and placing a...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-          "publishedAt": "2026-12-03T12:28:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "专题·中国与世界"
-      ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "9fd24bc61468ac2a758c7ca4",
-      "isContinuation": false,
-      "titleZh": "中国展示真人大小的人形战斗支援机器人",
-      "summaryZh": "中国展示了一款由北方工业集团研发的人形机器人，旨在为前线作战部队提供支援。该机器人具备低姿态爬行和搬运爆炸物等功能，将在航展上亮相。",
-      "whyImportant": "该机器人的公开展示反映了中国在军事自动化和机器人技术领域的最新进展。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "more": [],
-  "metadata": {
-    "fetched": 160,
-    "deduplicated": 157,
-    "selected": 23,
-    "translated": 23,
-    "untranslated": 0,
-    "minimumRequired": 21,
-    "featured": 8,
-    "dryRun": true,
-    "sampleData": false
-  },
-  "items": [
-    {
-      "id": "59f7a7c90f96becf",
-      "title": "Hong Kong’s free AI cyber checks draw 100 applicants but others fear flaws will show",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-      "publishedAt": "2026-12-04T01:00:20.000Z",
-      "summary": "A government-funded initiative to check smaller firms’ cybersecurity has attracted more than 100 applications since launch, the South China Morning Post has learned, although some companies have had second thoughts for fear of exposing weaknesses in their cyber defences. Asked by the SCMP, the Innovation, Technology and Industry Bureau said it had received more than 100 applications as of Wednesday noon, about a day after the initiative was launched. The government also said that it would put 18...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
-          "publishedAt": "2026-12-04T01:00:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 70,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "ee9dd2e2fe4c469d7ed63650",
-      "isContinuation": false,
-      "titleZh": "香港免费AI网络安全检查吸引百余申请，部分企业担忧暴露防御漏洞",
-      "summaryZh": "香港政府推出的一项旨在帮助小型企业进行网络安全检查的资助计划，在启动后已收到超过100份申请。然而，部分企业因担心检查会暴露自身安全防御的薄弱环节而产生顾虑。",
-      "whyImportant": "该计划反映了政府在推动中小企业数字化转型过程中，平衡安全评估与企业隐私顾虑的挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6d1baa824d271afc",
-      "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-      "publishedAt": "2026-12-04T01:00:16.000Z",
-      "summary": "An official Chinese media outlet has questioned the effectiveness of authorities’ extremely brief response when dismissing a widely circulated rumour that claimed 34 people had died at a bathhouse in Harbin. The swift debunking, which prompted a commentary from Kankanews, affiliated with state-owned Shanghai Media Group, highlighted a broader pattern in which local governments resort to simplistic measures to minimise the impact of sensitive social incidents. The story began with an image that...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
-          "publishedAt": "2026-12-04T01:00:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 67,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "32182daa625e355c4219fd03",
-      "isContinuation": false,
-      "titleZh": "中国官媒批评对哈尔滨澡堂谣言的“简单化”辟谣方式",
-      "summaryZh": "针对哈尔滨澡堂致34人死亡的谣言，官方采取了极其简短的辟谣方式。上海广播电视台旗下看看新闻发表评论，质疑这种简单化的处理方式难以有效应对敏感社会事件。",
-      "whyImportant": "此评论反映了舆论对于地方政府在处理突发社会事件时，应提升信息透明度与沟通技巧的呼声。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0c9ff508f3d4c2cb",
-      "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-      "publishedAt": "2026-12-03T12:38:22.000Z",
-      "summary": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning said on Thursday afternoon that Kim’s visit had concluded. Before returning home, Kim toured Tianjin – one of China’s four provincial-level municipalities and the country’s largest northern port city – from Wednesday afternoon, according to Chinese state...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-          "publishedAt": "2026-12-03T12:38:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "d2573131094687d5a16f1992",
-      "isContinuation": false,
-      "titleZh": "重回商业轨道：金正恩访华期间侧重经济议程",
-      "summaryZh": "朝鲜领导人金正恩在结束对华国事访问前，参观了天津的城市发展和生活水平设施。此次访问重点关注了经济发展与城市建设。",
-      "whyImportant": "金正恩此行释放了朝鲜可能寻求加强经济合作与借鉴中国发展模式的信号。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8855a88767680e48",
-      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "publishedAt": "2026-12-03T20:45:35.000Z",
-      "summary": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-          "publishedAt": "2026-12-03T20:45:35.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "957783686ea99c315fcd02a9",
-      "isContinuation": false,
-      "titleZh": "英伟达CEO黄仁勋出席美国参议院听证会：核心要点",
-      "summaryZh": "黄仁勋在听证会上就芯片走私问题接受质询，并回应了有关涉嫌中国间谍案及特朗普政府干预的相关指控。",
-      "whyImportant": "听证会凸显了美国政府对高端芯片出口管制及科技公司与地缘政治风险关联的高度关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "91ebe589a2fc1dba",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T18:53:03.000Z",
-      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T18:53:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "3060cdf3072c8089e9d2abdb",
-      "isContinuation": false,
-      "titleZh": "中国寻求监管人机关系",
-      "summaryZh": "中国拟定相关规则，旨在防止人们与机器人产生恋爱关系，并限制“过度情感陪伴”现象。",
-      "whyImportant": "此举标志着监管机构开始介入人工智能技术对人类社会心理及伦理关系带来的潜在影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0a59e3f2e7740791",
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T17:17:29.000Z",
-      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T17:17:29.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "专题·中国与世界"
-      ],
-      "score": 62,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "326f0085dca571acad432e6f",
-      "isContinuation": false,
-      "titleZh": "视频：黄仁勋首次公开出席美国参议院听证会关键时刻",
-      "summaryZh": "英伟达CEO黄仁勋在听证会上被质询关于公司芯片被转运至中国的问题，以及他对涉嫌中国间谍Alice Huang的了解情况。",
-      "whyImportant": "此次听证会进一步加剧了市场对英伟达在复杂国际贸易环境下合规性的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2402fe7e47c1917c",
-      "title": "China develops light stealth fighter for both crewed and uncrewed missions",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-      "publishedAt": "2026-12-03T19:15:33.000Z",
-      "summary": "China is developing a new light stealth fighter designed to operate in both crewed and uncrewed configurations, with scale models of the aircraft revealed this week ahead of the Zhuhai air show. The new aircraft, marked on the fuselage as LDMF, or “Light Dual Mode Fighter”, will be showcased through scale models by the state-owned giant Aviation Industry Corporation of China (AVIC) at the China International Aviation and Aerospace Exhibition, scheduled to run from December 7 to 13. The “dual...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3376784/china-develops-light-stealth-fighter-both-crewed-and-uncrewed-missions",
-          "publishedAt": "2026-12-03T19:15:33.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "专题·中国与世界"
-      ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "1047707000c48388b0fb32a4",
-      "isContinuation": false,
-      "titleZh": "中国研发出可执行有人与无人任务的轻型隐身战斗机",
-      "summaryZh": "中国航空工业集团公司在珠海航展前展示了名为“轻型双模战斗机”的隐身战机模型。该机型设计旨在同时支持有人驾驶和无人驾驶模式。",
-      "whyImportant": "这一研发进展显示了中国在先进航空技术及无人作战系统领域的持续投入与创新。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3eb5f977bde83c7f",
-      "title": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-      "publishedAt": "2026-12-03T09:30:08.000Z",
-      "summary": "HSBC, the biggest lender in Hong Kong, has expanded its senior management in artificial intelligence in the city, appointing data analytics veteran Laura Cao in the newly created role of chief AI officer for Asia and the Middle East. Cao, who has served as head of customer value management at HSBC subsidiary Hang Seng Bank for the past five years, will take up the new post on January 20, HSBC said in a statement on Thursday. David Liao, co-CEO of Asia and the Middle East for HSBC, said the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-          "publishedAt": "2026-12-03T09:30:08.000Z"
+          "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+          "publishedAt": "2026-12-05T07:00:08.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1589,158 +731,451 @@
       "tags": [
         "中国重点",
         "金融",
-        "科技",
-        "国际组织",
-        "专题·中国与世界"
+        "军事与安全"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "中国"
-      ],
-      "fingerprint": "1ca02d02a482cfad646e62ac",
+      "score": 67,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "be9d5cfe64b898e85d191aea",
       "isContinuation": false,
-      "titleZh": "汇丰银行任命恒生银行曹嘉仪为新任人工智能主管，以扩大香港科技中心规模",
-      "summaryZh": "汇丰银行任命数据分析专家曹嘉仪担任新设立的亚洲及中东地区人工智能主管。曹嘉仪此前在恒生银行担任客户价值管理主管，她将于明年1月20日正式上任。",
-      "whyImportant": "此举显示汇丰银行正通过强化高层管理来加速其在亚洲的人工智能战略布局。",
+      "titleZh": "分析师：欧盟电池护照规定增加了中国制造商的成本与数据安全风险",
+      "summaryZh": "欧盟即将实施的电池护照强制规定要求所有进入市场的电动汽车电池必须具备电子记录。分析人士指出，这不仅增加了中国电池制造商的合规成本，还可能带来数据安全方面的挑战。",
+      "whyImportant": "此项新规对中国电池出口企业在欧洲市场的运营合规性提出了更高要求。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "04b7930a5b346919",
-      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "id": "fdfc066c120053f4",
+      "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+      "publishedAt": "2026-12-04T13:00:13.000Z",
+      "summary": "A mysterious craft described in UFO files released by the US government appears similar in design to a compact aircraft unveiled by Chinese researchers. According to the files, the object climbed vertically without tilting and hovered before accelerating silently away at the speed of a fighter jet. Witness accounts of the encounter between federal agents and the unidentified flying object in the western United States in June were among documents released by the Pentagon on October 23. Those who...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+          "publishedAt": "2026-12-04T13:00:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "国际组织",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 61,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "a51c7b5227ca789c25b5dfd5",
+      "isContinuation": false,
+      "titleZh": "中国测试类似五角大楼文件中提到的UFO空心飞行器",
+      "summaryZh": "美国政府近期解密的UFO文件中描述了一种飞行器，其外观与中国研究人员展示的一款紧凑型飞行器相似。该飞行器具备垂直起降和高速静默飞行能力。",
+      "whyImportant": "该发现引发了关于先进飞行器技术研发及相关目击事件的广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1a52e192264a6325",
+      "title": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+      "publishedAt": "2026-12-05T04:37:37.000Z",
+      "summary": "US President Donald Trump on Friday doubled down on his US$1.5 trillion defence budget request for the 2027 financial year, justifying it as a countermeasure against China as he compared his second presidential term to the “revolution” presided over by former president Ronald Reagan. During his keynote speech opening the Reagan National Defence Forum, Trump said that while the US has the “strongest military in the history of the world” with cutting-edge weapons systems, its defence industrial...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+          "publishedAt": "2026-12-05T04:37:37.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 60,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "41b136d2107e733dcd899357",
+      "isContinuation": false,
+      "titleZh": "特朗普推动批准1.5万亿美元国防预算以对抗中国及其他国家",
+      "summaryZh": "美国总统特朗普重申了其2027财年1.5万亿美元的国防预算请求，旨在通过加强军事实力来应对中国等国家的竞争。他强调美国需要保持军事领先地位以维护国家安全。",
+      "whyImportant": "此举显示了美国政府在国防开支上的强硬立场，将对全球地缘政治格局产生深远影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "38f9c18bd7daf918",
+      "title": "3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
+      "publishedAt": "2026-12-05T04:23:38.000Z",
+      "summary": "Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer. The force said it received a report on Friday night at around 7pm, with the 25-year-old victim saying he had arranged to meet two online buyers in Tsing Yi promenade to sell them the watch. The victim was led by the two suspects to a park near the promenade, where they threatened him with a 20cm-long (8-inch) knife and a...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
+          "publishedAt": "2026-12-05T04:23:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
+      ],
+      "score": 60,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "cfc3e77e7dd156b25cdeb935",
+      "isContinuation": false,
+      "titleZh": "三名嫌疑人涉嫌抢劫一名男子价值20万港元的名表及现金，警方正展开搜捕",
+      "summaryZh": "香港警方正在搜捕三名嫌疑人，他们涉嫌在青衣海滨公园持刀和锤子抢劫一名男子。受害者此前通过网络约定买家进行名表交易，不料遭遇抢劫。",
+      "whyImportant": "此案凸显了通过网络平台进行高价值物品线下交易的安全风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7e57c5d20e785b5b",
+      "title": "How Chinese suppliers are helping African countries develop domestic defence industries",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+      "publishedAt": "2026-12-05T04:00:11.000Z",
+      "summary": "African governments are increasingly turning to Chinese military suppliers to help develop their defence industries, with deals ranging from maintenance plants, producing ammunition and equipment to plans for building warships. But some analysts have warned that despite the push to localise their defence industries, African countries risked becoming overreliant on Chinese designs, components and technical support. In Uganda, for example, a recently opened plant that was built and equipped by...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+          "publishedAt": "2026-12-05T04:00:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "715c622c332fdd02f439d882",
+      "isContinuation": false,
+      "titleZh": "中国供应商如何助力非洲国家发展本土国防工业",
+      "summaryZh": "非洲国家正越来越多地寻求中国军事供应商的帮助，以建立本土国防工业，合作范围涵盖设备维护、弹药生产及战舰建造。然而，分析人士警告称，过度依赖中国技术可能带来长期风险。",
+      "whyImportant": "中非在国防领域的合作深化，反映了非洲国家提升自主防务能力的意愿及中国在相关领域的影响力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    }
+  ],
+  "usa": [
+    {
+      "id": "f71ba9ad3f6ba9d2",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-      "publishedAt": "2026-12-03T23:38:42.000Z",
-      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "publishedAt": "2026-12-05T06:59:57.000Z",
+      "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night. Continue reading...",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-          "publishedAt": "2026-12-03T23:38:42.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "publishedAt": "2026-12-05T06:59:57.000Z"
         },
         {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-          "publishedAt": "2026-12-03T12:00:00.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "publishedAt": "2026-12-05T06:57:50.000Z"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T05:25:10.000Z"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
+          "publishedAt": "2026-12-05T05:17:26.000Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 4,
       "isChina": false,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
+        "美国重点",
+        "国际组织",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 87,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "ca8563153d742a2591ed6be8",
+      "isContinuation": false,
+      "titleZh": "特朗普任命美国驻联合国大使迈克·沃尔兹为白宫新闻秘书",
+      "summaryZh": "特朗普在社交媒体上宣布，现任美国驻联合国大使迈克·沃尔兹将于明年1月1日起出任白宫新闻秘书。特朗普对其在联合国的工作表现给予了高度评价。",
+      "whyImportant": "此项人事任命是特朗普新政府核心团队构建的重要组成部分。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f81279d2be65ba6",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-05T06:25:00.000Z",
+      "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-05T06:25:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
         "军事与安全",
-        "国际组织"
+        "专题·美国政策与全球影响"
       ],
-      "score": 67,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9edf3d87153de286e8216b7b",
+      "score": 70,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "84517b17d983a461027089df",
       "isContinuation": false,
-      "titleZh": "联合国秘书长谴责苏丹人道主义驻地遭无人机袭击",
-      "summaryZh": "苏丹尼亚拉的一处人道主义招待所周三晚间遭到无人机袭击。联合国驻苏丹最高官员敦促冲突各方保护援助人员。",
-      "whyImportant": "此事件凸显了苏丹冲突中人道主义工作者面临的严峻安全威胁。",
+      "titleZh": "美国：特朗普任命联合国大使迈克·沃尔兹为新闻秘书",
+      "summaryZh": "前国家安全顾问迈克·沃尔兹被任命为新任白宫发言人。美国总统称该职位为全球最负盛名的职位之一。",
+      "whyImportant": "此项任命标志着特朗普政府核心新闻团队的人事变动。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "cebb1307f8cb3391",
-      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-      "publishedAt": "2026-12-04T00:38:12.000Z",
-      "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email, free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, the federal court has ruled in a significant rebuke of the tactics used by the supermarket sector. Justice Michael O’Bryan handed down his judgment on Friday, delivering a major blow to Australia’s largest supermarket chain, which had argued that the discounts represented genuine savings during a period of high costs. Continue reading...",
+      "id": "e07eb4efb8c4d4a3",
+      "title": "Presidential Message on Hanukkah",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "summary": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah. Known as the Festival of Lights, Hanukkah stands as a treasured testament to the resilience of the Jewish people and the unstoppable power of faith. More than 2,000 years ago, in the […] The post Presidential Message on Hanukkah appeared first on The White House.",
       "language": "",
-      "region": "international",
+      "region": "usa",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-          "publishedAt": "2026-12-04T00:38:12.000Z"
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+          "publishedAt": "2026-12-04T20:00:00.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
-        "金融"
+        "美国重点",
+        "专题·美国政策与全球影响"
       ],
-      "score": 66,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "98e56cb488e4f3c5aee0d107",
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "c4297b2cfc497387a5429b42",
       "isContinuation": false,
-      "titleZh": "澳大利亚联邦法院裁定伍尔沃斯超市误导消费者，促销折扣虚假",
-      "summaryZh": "澳大利亚联邦法院裁定，该国最大的连锁超市伍尔沃斯通过虚假的“价格下调”促销活动误导了消费者。法院驳回了超市方面关于这些折扣代表真实储蓄的辩解。",
-      "whyImportant": "该裁决对澳大利亚大型零售商的定价策略构成了重大法律打击，并引发了对消费者权益保护的关注。",
+      "titleZh": "总统关于光明节的致辞",
+      "summaryZh": "美国总统与第一夫人向全球庆祝光明节的犹太社区致以节日问候。光明节作为“灯光节”，象征着犹太民族的韧性与信仰的力量。",
+      "whyImportant": "这是美国总统对犹太传统节日及相关社区的例行礼节性致辞。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9238e81a4dca2507",
-      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-      "publishedAt": "2026-12-03T20:06:58.000Z",
-      "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offered no meaningful relief to Palestinians enduring a fourth winter of displacement under attack. The US president, Donald Trump, is pushing for progress on his stalled “peace plan” for Gaza. Over a year after a nominal ceasefire agreement, Israeli attacks have killed more than 1,400 Palestinians, reconstruction has not begun, and Israeli limits on aid shipments are causing immense suffering. Continue reading...",
+      "id": "ef122db100d7f5e5",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
       "language": "",
-      "region": "international",
+      "region": "usa",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-          "publishedAt": "2026-12-03T20:06:58.000Z"
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "publishedAt": "2026-12-04T15:22:27.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "科技",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "美国"
+      ],
+      "fingerprint": "8403d45d0b79c5fce7e88d1b",
+      "isContinuation": false,
+      "titleZh": "NASA与意大利将更新月球基地计划",
+      "summaryZh": "NASA将于12月8日参加意大利空间日活动，分享与国际及商业伙伴在月球表面建立长期驻留点的进展。NASA局长贾里德·艾萨克曼将率团出席。",
+      "whyImportant": "此举展示了美国在月球探索领域与国际伙伴的持续合作与进展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "248cc652dbac4a0f",
+      "title": "US judge allows Kennedy Centre to close for Trump’s renovations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+      "publishedAt": "2026-12-04T18:16:23.000Z",
+      "summary": "A ⁠federal judge in Washington on ⁠Friday allowed the board of the ⁠John F. Kennedy Centre for the Performing Arts to close the venue’s main building for renovations, a victory for US President Donald Trump as he seeks to leave a lasting architectural mark on the nation’s capital. The proposed Kennedy Centre renovation is one of Trump’s ‌many efforts to reshape Washington, including a huge White House ballroom, a proposed 250-foot (76-metre) “triumphal arch” near Arlington National Cemetery and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+          "publishedAt": "2026-12-04T18:16:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "f08ff886b5dc9870935de906",
+      "isContinuation": false,
+      "titleZh": "美国法官允许肯尼迪中心因特朗普的翻新工程而关闭",
+      "summaryZh": "华盛顿联邦法官裁定，肯尼迪表演艺术中心董事会有权关闭主楼进行翻新。这是特朗普总统重塑华盛顿建筑景观计划的一部分。",
+      "whyImportant": "该裁决为特朗普在华盛顿推进其建筑改造项目扫清了法律障碍。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    }
+  ],
+  "watch": [
+    {
+      "id": "5cf3da91e65c00c2",
+      "title": "Is it me or do young Chinese talk like psychologists now?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3376801/it-me-or-do-young-chinese-talk-psychologists-now",
+      "publishedAt": "2026-12-05T01:30:09.000Z",
+      "summary": "One evening, over Sichuan hotpot, between mouthfuls of spicy beef and tofu puffs, my friend explained to me why the man she was seeing had disappeared. They met on a dating app, went out several times and then, rather abruptly, he ghosted her. My diagnosis was simple: he probably wasn’t that into her. He was also, I would say, a coward. But my friend had a more elaborate theory. Maybe he was afraid of intimacy because he had unresolved childhood issues or some sort of trauma. Perhaps it had...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3376801/it-me-or-do-young-chinese-talk-psychologists-now",
+          "publishedAt": "2026-12-05T01:30:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
         "军事与安全"
       ],
-      "score": 63,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "4d71b3c28bc8ee9282895e51",
+      "fingerprint": "6263c9f2db4508530ccd06de",
       "isContinuation": false,
-      "titleZh": "美国计划向加沙派遣500名国际部队，但巴勒斯坦人仍面临严冬困境",
-      "summaryZh": "美国军方计划于明年1月底前向加沙地带部署500名国际部队，旨在建立安全与控制。然而，该任务缺乏实质性的救济措施，当地巴勒斯坦人仍处于流离失所和物资匮乏的困境中。",
-      "whyImportant": "此举反映了美国试图推动加沙和平计划，但因缺乏人道主义援助而受到质疑。",
+      "titleZh": "是我错觉吗？现在的中国年轻人说话像心理学家一样",
+      "summaryZh": "文章探讨了中国年轻人日益倾向于使用心理学术语来解释人际关系和个人行为的现象。这种趋势反映了心理学概念在社交生活中的普及与应用。",
+      "whyImportant": "该文反映了当代中国社会心理健康意识提升及语言表达习惯的演变。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "79e6a29c5f8fce1f",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "id": "21a6cb4d89512710",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T19:10:57.000Z",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T18:19:52.000Z",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T19:10:57.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T18:19:52.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1750,73 +1185,395 @@
       "tags": [
         "全球焦点",
         "突发",
-        "国际组织"
+        "能源"
       ],
-      "score": 63,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "4117d2d5c0a4b2bf4197f714",
+      "fingerprint": "36528d75c2772ce0f70261cc",
       "isContinuation": false,
-      "titleZh": "叙利亚称海军将领在沙特演习中丧生，胡塞武装声称对此负责",
-      "summaryZh": "叙利亚官员向路透社证实，一名海军将领在袭击中丧生。也门胡塞武装声称对此次袭击两处沙特基地的行动负责。",
-      "whyImportant": "该事件加剧了地区紧张局势，并引发了对跨国军事冲突升级的担忧。",
+      "titleZh": "官员称俄罗斯核中心发生爆炸，造成五人死亡",
+      "summaryZh": "俄罗斯一处核武器研发设施发生爆炸事故，导致五人丧生。应急部门表示，目前该事故未构成进一步威胁。",
+      "whyImportant": "核设施的安全事故引发了外界对俄罗斯核工业安全状况的关注。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "d52db6121468217c",
-      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+      "id": "90ce9eef8837356e",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "publishedAt": "2026-12-04T14:20:47.000Z",
+      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had expected job growth of 86,000, building on a strong employment report the previous month. The Bureau of Labour Statistics (BLS) also revised down the previous two months’ job growth figures by a combined 78,000, indicating...",
       "language": "",
-      "region": "middle-east",
+      "region": "china",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+          "publishedAt": "2026-12-04T14:20:47.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "军事与安全",
-        "能源"
+        "美国重点",
+        "经济",
+        "专题·美国政策与全球影响"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ad2e7309ae49e341dfbd4aa2",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "1892f1e5cbe66f69e286b3f5",
       "isContinuation": false,
-      "titleZh": "伊朗战争直播：德黑兰称更多油轮在霍尔木兹海峡触碰水雷",
-      "summaryZh": "伊朗伊斯兰革命卫队表示，一艘油轮在霍尔木兹海峡秘密航行时触碰水雷并起火。目前该地区局势持续紧张。",
-      "whyImportant": "霍尔木兹海峡的安全问题直接威胁全球能源供应，引发国际市场对油价波动的担忧。",
+      "titleZh": "美国11月就业岗位减少6000个，不及预期",
+      "summaryZh": "美国11月就业岗位意外减少6000个，失业率降至4.0%，且前两个月的数据被大幅下修。这一疲软的就业数据发布于美联储利率决策会议前夕。",
+      "whyImportant": "就业数据的意外下滑可能影响美联储对未来货币政策的决策。",
       "summaryMode": "ai",
       "translationStatus": "translated"
-    },
+    }
+  ],
+  "more": [],
+  "metadata": {
+    "fetched": 152,
+    "deduplicated": 144,
+    "selected": 23,
+    "translated": 23,
+    "untranslated": 0,
+    "minimumRequired": 21,
+    "featured": 7,
+    "dryRun": true,
+    "sampleData": false
+  },
+  "items": [
     {
-      "id": "be0f6bd83bf5feec",
-      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "id": "f71ba9ad3f6ba9d2",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-      "publishedAt": "2026-12-03T23:53:49.000Z",
-      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "publishedAt": "2026-12-05T06:59:57.000Z",
+      "summary": "The US ambassador to the UN ‘has been outstanding at every level’, says Donald Trump in announcing new role Michael Waltz, the ⁠US ambassador ⁠to ​the ‌United Nations, ‌will be the next White House press secretary, starting ‌on 1 January, Donald Trump said in ⁠a social media post ​late on ​Friday. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,” the president wrote in a Truth Social post on Friday night. Continue reading...",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-          "publishedAt": "2026-12-03T23:53:49.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "publishedAt": "2026-12-05T06:59:57.000Z"
+        },
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+          "publishedAt": "2026-12-05T06:57:50.000Z"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T05:25:10.000Z"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
+          "publishedAt": "2026-12-05T05:17:26.000Z"
+        }
+      ],
+      "sourceCount": 4,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "国际组织",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 87,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "ca8563153d742a2591ed6be8",
+      "isContinuation": false,
+      "titleZh": "特朗普任命美国驻联合国大使迈克·沃尔兹为白宫新闻秘书",
+      "summaryZh": "特朗普在社交媒体上宣布，现任美国驻联合国大使迈克·沃尔兹将于明年1月1日起出任白宫新闻秘书。特朗普对其在联合国的工作表现给予了高度评价。",
+      "whyImportant": "此项人事任命是特朗普新政府核心团队构建的重要组成部分。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f81279d2be65ba6",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-05T06:25:00.000Z",
+      "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-05T06:25:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 70,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "84517b17d983a461027089df",
+      "isContinuation": false,
+      "titleZh": "美国：特朗普任命联合国大使迈克·沃尔兹为新闻秘书",
+      "summaryZh": "前国家安全顾问迈克·沃尔兹被任命为新任白宫发言人。美国总统称该职位为全球最负盛名的职位之一。",
+      "whyImportant": "此项任命标志着特朗普政府核心新闻团队的人事变动。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "fdfc066c120053f4",
+      "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+      "publishedAt": "2026-12-04T13:00:13.000Z",
+      "summary": "A mysterious craft described in UFO files released by the US government appears similar in design to a compact aircraft unveiled by Chinese researchers. According to the files, the object climbed vertically without tilting and hovered before accelerating silently away at the speed of a fighter jet. Witness accounts of the encounter between federal agents and the unidentified flying object in the western United States in June were among documents released by the Pentagon on October 23. Those who...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+          "publishedAt": "2026-12-04T13:00:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "国际组织",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 61,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "a51c7b5227ca789c25b5dfd5",
+      "isContinuation": false,
+      "titleZh": "中国测试类似五角大楼文件中提到的UFO空心飞行器",
+      "summaryZh": "美国政府近期解密的UFO文件中描述了一种飞行器，其外观与中国研究人员展示的一款紧凑型飞行器相似。该飞行器具备垂直起降和高速静默飞行能力。",
+      "whyImportant": "该发现引发了关于先进飞行器技术研发及相关目击事件的广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e07eb4efb8c4d4a3",
+      "title": "Presidential Message on Hanukkah",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+      "publishedAt": "2026-12-04T20:00:00.000Z",
+      "summary": "The First Lady and I send our best wishes to the Jewish communities in the United States and around the world celebrating Hanukkah. Known as the Festival of Lights, Hanukkah stands as a treasured testament to the resilience of the Jewish people and the unstoppable power of faith. More than 2,000 years ago, in the […] The post Presidential Message on Hanukkah appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
+          "publishedAt": "2026-12-04T20:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "c4297b2cfc497387a5429b42",
+      "isContinuation": false,
+      "titleZh": "总统关于光明节的致辞",
+      "summaryZh": "美国总统与第一夫人向全球庆祝光明节的犹太社区致以节日问候。光明节作为“灯光节”，象征着犹太民族的韧性与信仰的力量。",
+      "whyImportant": "这是美国总统对犹太传统节日及相关社区的例行礼节性致辞。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ef122db100d7f5e5",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "publishedAt": "2026-12-04T15:22:27.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "科技",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "美国"
+      ],
+      "fingerprint": "8403d45d0b79c5fce7e88d1b",
+      "isContinuation": false,
+      "titleZh": "NASA与意大利将更新月球基地计划",
+      "summaryZh": "NASA将于12月8日参加意大利空间日活动，分享与国际及商业伙伴在月球表面建立长期驻留点的进展。NASA局长贾里德·艾萨克曼将率团出席。",
+      "whyImportant": "此举展示了美国在月球探索领域与国际伙伴的持续合作与进展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "248cc652dbac4a0f",
+      "title": "US judge allows Kennedy Centre to close for Trump’s renovations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+      "publishedAt": "2026-12-04T18:16:23.000Z",
+      "summary": "A ⁠federal judge in Washington on ⁠Friday allowed the board of the ⁠John F. Kennedy Centre for the Performing Arts to close the venue’s main building for renovations, a victory for US President Donald Trump as he seeks to leave a lasting architectural mark on the nation’s capital. The proposed Kennedy Centre renovation is one of Trump’s ‌many efforts to reshape Washington, including a huge White House ballroom, a proposed 250-foot (76-metre) “triumphal arch” near Arlington National Cemetery and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376934/us-judge-allows-kennedy-centre-close-trumps-renovations",
+          "publishedAt": "2026-12-04T18:16:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "washington",
+        "white house",
+        "美国"
+      ],
+      "fingerprint": "f08ff886b5dc9870935de906",
+      "isContinuation": false,
+      "titleZh": "美国法官允许肯尼迪中心因特朗普的翻新工程而关闭",
+      "summaryZh": "华盛顿联邦法官裁定，肯尼迪表演艺术中心董事会有权关闭主楼进行翻新。这是特朗普总统重塑华盛顿建筑景观计划的一部分。",
+      "whyImportant": "该裁决为特朗普在华盛顿推进其建筑改造项目扫清了法律障碍。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "90ce9eef8837356e",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "publishedAt": "2026-12-04T14:20:47.000Z",
+      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had expected job growth of 86,000, building on a strong employment report the previous month. The Bureau of Labour Statistics (BLS) also revised down the previous two months’ job growth figures by a combined 78,000, indicating...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+          "publishedAt": "2026-12-04T14:20:47.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "经济",
+        "专题·美国政策与全球影响"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": true,
+      "topicKeywords": [
+        "united states",
+        "美国"
+      ],
+      "fingerprint": "1892f1e5cbe66f69e286b3f5",
+      "isContinuation": false,
+      "titleZh": "美国11月就业岗位减少6000个，不及预期",
+      "summaryZh": "美国11月就业岗位意外减少6000个，失业率降至4.0%，且前两个月的数据被大幅下修。这一疲软的就业数据发布于美联储利率决策会议前夕。",
+      "whyImportant": "就业数据的意外下滑可能影响美联储对未来货币政策的决策。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4bab67a34ad7f988",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "publishedAt": "2026-12-05T04:46:18.000Z",
+      "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several ⁠people hostage, including foreign nationals, ⁠the province’s chief ​minister, Sarfraz Bugti, said on Saturday. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+          "publishedAt": "2026-12-05T04:46:18.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1827,33 +1584,70 @@
         "全球焦点",
         "突发"
       ],
-      "score": 61,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "6dfce9bec0ace280b2b0ea33",
+      "fingerprint": "847c357154126d993021aaaf",
       "isContinuation": false,
-      "titleZh": "泽连斯基呼吁提供拦截导弹，俄罗斯袭击加剧",
-      "summaryZh": "随着俄罗斯袭击频率增加，乌克兰面临拦截导弹短缺问题。美国国务卿卢比奥表示，美方正寻求欧洲国家协助向乌克兰提供支持。",
-      "whyImportant": "防空能力的短缺直接影响乌克兰在冲突中的防御能力，并促使西方盟友重新评估援助策略。",
+      "titleZh": "至少两名澳大利亚人在巴基斯坦被武装分子扣为人质",
+      "summaryZh": "巴基斯坦俾路支省巴里克黄金公司的矿区遭到分裂主义武装分子袭击，约30人被扣为人质。其中包括至少两名澳大利亚公民，省长已证实了这一消息。",
+      "whyImportant": "该事件涉及外国公民在巴基斯坦的安全问题，可能引发外交紧张并影响当地矿业项目的运营。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "a30267cdbcdf6dcb",
-      "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-      "publishedAt": "2026-12-03T22:27:45.000Z",
-      "summary": "Records show Jacob Hillhouse, Canadian content creator who took raft into fast-moving LA river, taken into custody Jacob Hillhouse, a Canadian content creator who took an ill-conceived rafting trip down the Los Angeles river during Tuesday’s powerful storm, has been taken into Immigration and Customs Enforcement (ICE) custody, according to online records. “In January 2026, Hillhouse lawfully entered the country with permission to stay for a period. He chose to overstay his welcome in violation of our nation’s laws,” the Department of Homeland Security wrote in a statement, according to Fox News. Continue reading...",
+      "id": "efd2fa7f05b7a083",
+      "title": "Hong Kong governor Sir Edward Youde dies in Beijing in 1986 – SCMP archive",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive",
+      "publishedAt": "2026-12-05T03:15:06.000Z",
+      "summary": "This article was first published on December 5, 1986. Governor dead Sir Edward Youde dies in his sleep by Michael Chugani The Governor of Hongkong, Sir Edward Youde, died in his sleep early this morning (December 5, 1986) at the British Ambassador’s residence in Beijing. He was 62. Sir Edward was due to have returned to Hongkong today. News of Sir Edward’s sudden death was announced by the Acting Governor, Sir David Akers-Jones, at 9.25 this morning. Sir David said he was grieved to announce...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-          "publishedAt": "2026-12-03T22:27:45.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/article/3376704/hong-kong-governor-sir-edward-youde-dies-beijing-1986-scmp-archive",
+          "publishedAt": "2026-12-05T03:15:06.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "bde7f6075cc24bcb07172bed",
+      "isContinuation": false,
+      "titleZh": "香港总督尤德爵士于1986年在北京逝世——南华早报档案",
+      "summaryZh": "1986年12月5日，时任香港总督尤德爵士在访问北京期间于睡梦中逝世，享年62岁。代理总督大卫·阿克斯-琼斯爵士随后宣布了这一消息。",
+      "whyImportant": "尤德爵士的突然离世是香港殖民地时期的一项重大历史事件，对当时的政局产生了深远影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6b405632c4f9f917",
+      "title": "Myanmar’s generals woo foreign capitals, but legitimacy eludes them",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/opinion/article/3376876/myanmars-generals-woo-foreign-capitals-legitimacy-eludes-them",
+      "publishedAt": "2026-12-05T04:00:09.000Z",
+      "summary": "In 2021, when Myanmar’s military commander staged a coup, many of the country’s democratically elected leaders fled. Forming a civilian government-in-exile called the National Unity Government, they called on the international community not to recognise the military regime. The United Nations’ expert on human rights in Myanmar recently reiterated this call, saying that recognising the military regime may make it more legitimate. And in recent weeks, the International Court of Justice (ICJ) found...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/opinion/article/3376876/myanmars-generals-woo-foreign-capitals-legitimacy-eludes-them",
+          "publishedAt": "2026-12-05T04:00:09.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1863,219 +1657,300 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "环境",
         "国际组织"
       ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "3a40d44d593805fcb2a5b5d2",
+      "fingerprint": "431223e2e0953c2dc8bd14bb",
       "isContinuation": false,
-      "titleZh": "因暴风雨中鲁莽漂流引发大规模救援，网红被美国移民及海关执法局拘留",
-      "summaryZh": "加拿大内容创作者雅各布·希尔豪斯在洛杉矶暴风雨期间进行危险的河流漂流，引发大规模救援行动。目前他因签证逾期滞留，已被美国移民及海关执法局拘留。",
-      "whyImportant": "该事件引发了关于社交媒体内容创作风险及移民法规执行的讨论。",
+      "titleZh": "缅甸军政府试图争取国际认可，但合法性依然缺失",
+      "summaryZh": "自2021年政变以来，缅甸军政府一直面临流亡政府及国际社会的合法性挑战。联合国人权专家及国际法院近期均强调了不应承认军政府合法地位的立场。",
+      "whyImportant": "缅甸军政府的合法性危机持续影响该国的国际关系及国内局势的稳定。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ddb7b0fac154d385",
-      "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+      "id": "19db551c46dfc218",
+      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "publishedAt": "2026-12-05T03:10:28.000Z",
+      "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+          "publishedAt": "2026-12-05T03:10:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "97baf85c05ab7f6ed8d57c9b",
+      "isContinuation": false,
+      "titleZh": "武装分子在巴基斯坦巴里克铜金矿扣押外国人员",
+      "summaryZh": "俾路支解放阵线（BLF）已宣布对此次袭击负责。该组织在巴基斯坦矿区扣押了包括外国人在内的多名人员。",
+      "whyImportant": "武装组织对关键矿产项目的袭击凸显了巴基斯坦俾路支省的安全风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0fc5ce94676e5f3c",
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-      "publishedAt": "2026-12-03T23:43:50.000Z",
-      "summary": "Critics say anti-trans Initiative 638 may be unconstitutional and does not clarify how doctors must examine athletes A county judge in Seattle has ordered a pause on the enforcement of Initiative 638, a statewide ban on transgender girls’ participation in girls’ school sports. Approved by nearly 56% of Washington voters in November, the ballot initiative was set to go into effect Thursday, requiring all girls in the state to “verify” their “biological sex” through a medical professional’s attestation in order to participate in girls’ school sports. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "publishedAt": "2026-12-05T02:32:25.000Z",
+      "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email, free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideally one emblazoned with her favourite toy: Barbie. So Lauren googled “Barbie smart watch for kids” and found an Amazon listing of a seemingly perfect gift, enshrouded in pink silicone and multicoloured stars. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-          "publishedAt": "2026-12-03T23:43:50.000Z"
+          "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+          "publishedAt": "2026-12-05T02:32:25.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点"
+        "全球焦点",
+        "突发"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "30d6ae45a808e81d182505e1",
+      "isContinuation": false,
+      "titleZh": "带有卡路里计数功能的儿童智能手表引发饮食失调担忧",
+      "summaryZh": "健康专家警告称，儿童不应追踪卡路里摄入量，此类智能设备可能导致儿童产生强迫性行为。家长在为孩子选购智能手表时，应警惕其对儿童心理健康的影响。",
+      "whyImportant": "该议题反映了科技产品对儿童心理健康和饮食习惯可能产生的负面影响，引发了社会关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9974e3fc486ba0c1",
+      "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "publishedAt": "2026-12-05T02:04:44.000Z",
+      "summary": "Singer, who in 1947 pleaded guilty to drugs charges, among dozens of people president has pardoned this week Donald Trump issued a posthumous presidential pardon of Billie Holiday, the jazz luminary who sang of lynching’s horrors in her haunting record Strange Fruit. The 1939 protest anthem, arriving years before the formation of the civil rights movement, rankled law enforcement. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "publishedAt": "2026-12-05T02:04:44.000Z"
+        },
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T21:55:57.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "国际组织"
+      ],
+      "score": 58,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "923b375634ed5753b56967e0",
+      "isContinuation": false,
+      "titleZh": "唐纳德·特朗普追赦爵士乐传奇比莉·哈乐黛",
+      "summaryZh": "特朗普总统本周签署了一系列赦免令，其中包括对1947年因毒品指控认罪的爵士乐名伶比莉·哈乐黛进行追授赦免。哈乐黛曾以抗议歌曲《奇异果实》闻名。",
+      "whyImportant": "此举是对历史人物的政治性平反，在社会和文化层面引发了广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "99abb4c6dcdf5fa3",
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+      "publishedAt": "2026-12-05T07:31:48.000Z",
+      "summary": "Massive fire engulfs St. Louis warehouse in US",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+          "publishedAt": "2026-12-05T07:31:48.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全"
       ],
       "score": 57,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "9521dc7362ca5dfa1bdcd0f0",
+      "fingerprint": "d11ce55dca9fd04f97c00cc7",
       "isContinuation": false,
-      "titleZh": "华盛顿州法官下令暂停执行针对女子体育的性别验证法",
-      "summaryZh": "华盛顿州一项禁止跨性别女孩参加女子学校体育运动的法案被法官下令暂停执行。批评者认为该法案违宪，且缺乏关于医生如何验证运动员生理性别的明确指导。",
-      "whyImportant": "该裁决暂时缓解了关于跨性别者参与体育运动权利的法律争议，并引发了对相关政策执行细节的进一步审视。",
+      "titleZh": "美国圣路易斯市一座仓库发生大火",
+      "summaryZh": "美国圣路易斯市的一座仓库遭遇严重火灾。目前暂无详细伤亡报告。",
+      "whyImportant": "大型仓库火灾通常会造成严重的财产损失并对周边环境安全构成威胁。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "6916d8990dbe2e6b",
-      "title": "Presidential Message on National Impaired Driving Prevention Month",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-      "publishedAt": "2026-12-03T22:45:13.000Z",
-      "summary": "The freedom to travel our Nation’s roadways is one of the great privileges of American life, and it carries the solemn responsibility of every driver to protect their fellow citizens traveling alongside them. During National Impaired Driving Prevention Month, we renew our commitment to enforcing safe driving practices that protect the American People from drivers […] The post Presidential Message on National Impaired Driving Prevention Month appeared first on The White House.",
+      "id": "015b76a64ee3d963",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:57:02.000Z",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "language": "",
-      "region": "usa",
+      "region": "international",
       "crossSources": [
         {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-          "publishedAt": "2026-12-03T22:45:13.000Z"
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T06:57:02.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点"
+        "全球焦点",
+        "军事与安全",
+        "科技"
       ],
-      "score": 56,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "f804b08573e50438d00819b7",
+      "fingerprint": "d01b987cd6c6481eec5e0372",
       "isContinuation": false,
-      "titleZh": "总统关于全国预防酒驾月致辞",
-      "summaryZh": "美国总统在全国预防酒驾月发表致辞，强调驾驶员在道路上保护他人生命安全的责任。政府重申将致力于执行安全驾驶规范，以保障民众出行安全。",
-      "whyImportant": "此举旨在通过官方倡导提升公众对交通安全的重视，减少因酒驾导致的交通事故。",
+      "titleZh": "Anthropic投资者警告：若不将人工智能置于人类控制之下，恐面临灭绝风险",
+      "summaryZh": "亿万富翁贾安·塔林向英国广播公司表示，如果各国政府不对人工智能采取有效监管，他预计人类将在未来几年内面临灭绝风险。",
+      "whyImportant": "该警告强调了人工智能发展过程中潜在的生存风险，呼吁加强全球监管力度。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "4654a5f3d71bd7ff",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "publishedAt": "2026-12-03T21:14:28.000Z",
-      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "id": "7849b54dd8f5e5e3",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T06:05:38.000Z",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
       "language": "",
-      "region": "usa",
+      "region": "international",
       "crossSources": [
         {
-          "source": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-          "publishedAt": "2026-12-03T21:14:28.000Z"
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T06:05:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "08717e16d95d88ccf371c5c8",
+      "isContinuation": false,
+      "titleZh": "中国一高速公路隧道发生火灾，据官媒报道造成26人死亡",
+      "summaryZh": "据中国官媒报道，中国南方省份的一条高速公路隧道内发生了一起货车起火事故。该事故造成了严重的人员伤亡。",
+      "whyImportant": "此事件引发了公众对高速公路隧道交通安全及应急救援能力的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9c234114a19ed1f4",
+      "title": "Pakistan app SheDrives offers women, transgender community safer rides",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
+      "publishedAt": "2026-12-05T02:22:19.000Z",
+      "summary": "Motorbikes, tuk-tuks and minibuses zipped down a tree-lined thoroughfare in northwest Lahore as transgender driver Fari Ayaz received a call through a specialised ride-hailing app in Pakistan, where women often struggle to find safe transport. The app SheDrives connects women drivers with women passengers, including those who are transgender, offering them greater freedom and security. Ayaz, 28, is one of around 20 transgender drivers working with SheDrives in Lahore, alongside more than 600...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376950/pakistan-app-shedrives-offers-women-transgender-community-safer-rides",
+          "publishedAt": "2026-12-05T02:22:19.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "科技",
-        "环境"
+        "全球焦点",
+        "军事与安全",
+        "国际组织"
       ],
-      "score": 56,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "743fa724ffe83f7d1541b68e",
+      "fingerprint": "79b047b113aa0e65ca557957",
       "isContinuation": false,
-      "titleZh": "NASA载人航天负责人洛里·格莱兹将于任职19年后退休",
-      "summaryZh": "NASA载人航天任务理事会副局长洛里·格莱兹博士宣布将于12月31日退休。她在NASA任职超过19年，并在美国重返月球环境的关键时期领导了载人航天工作。",
-      "whyImportant": "作为NASA载人航天项目的核心领导者，其离职标志着该机构高层人事的重要变动。",
+      "titleZh": "巴基斯坦打车软件SheDrives为女性及跨性别群体提供更安全的出行服务",
+      "summaryZh": "巴基斯坦推出了一款名为SheDrives的打车软件，专门连接女性司机与女性及跨性别乘客。该平台旨在解决当地女性出行难的问题，并为跨性别群体提供更安全的工作机会。",
+      "whyImportant": "该应用通过技术手段改善了特定群体的出行安全与就业环境。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "02c90cf479aa109b",
-      "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-      "publishedAt": "2026-12-03T20:17:30.000Z",
-      "summary": "FASTER PERMITS, LOWER COSTS AND MORE AMERICAN JOBS: Today, President Donald J. Trump signed into law the historic Bipartisan American Affordability and Jobs Act (BAAJA), a generational law that will restore our country’s legacy as a Nation of Builders. After decades of failed attempts, President Trump has delivered what no one thought was possible: monumental, bipartisan […] The post Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law appeared first on The White House.",
+      "id": "97fef7be21e7c9f3",
+      "title": "EU battery passport rules raise costs, data security risks for Chinese makers: analysts",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+      "publishedAt": "2026-12-05T07:00:08.000Z",
+      "summary": "Europe’s looming battery passport mandate could expose Chinese battery makers to data security risks and higher compliance costs, analysts say, adding pressure on an industry already grappling with overcapacity concerns. From February 18 next year, every individual battery in electric vehicles (EVs), light means of transport and some industrial equipment placed on the European Union market must carry a “Digital Battery Passport”, regardless of where it is produced. The electronic record requires...",
       "language": "",
-      "region": "usa",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-          "publishedAt": "2026-12-03T20:17:30.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 54,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e7e0f530cc917d05009f0df6",
-      "isContinuation": false,
-      "titleZh": "事实清单：特朗普总统签署《两党美国负担能力与就业法案》",
-      "summaryZh": "特朗普总统签署了《两党美国负担能力与就业法案》，旨在通过简化审批流程降低成本并创造就业机会。政府称该法案是恢复美国作为“建设者之国”地位的重要立法。",
-      "whyImportant": "该法案的签署标志着美国在基础设施建设和经济政策方面迈出了重大且具有两党共识的一步。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5189c4b9f0ea988f",
-      "title": "Congressional Bill H.R. 2347 Signed into Law",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-      "publishedAt": "2026-12-03T20:09:01.000Z",
-      "summary": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the “Bipartisan American Affordability and Jobs Act of 2026,” which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority […] The post Congressional Bill H.R. 2347 Signed into Law appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-          "publishedAt": "2026-12-03T20:09:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "环境"
-      ],
-      "score": 54,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3cddb6eaa8c22329cbdcf425",
-      "isContinuation": false,
-      "titleZh": "国会法案H.R. 2347正式签署成为法律",
-      "summaryZh": "总统签署了《2026年两党美国负担能力与就业法案》，该法案改革了联邦审批流程。新法案简化了《国家环境政策法》等相关法律下的要求，并扩大了联邦政府的审批权限。",
-      "whyImportant": "此项立法通过精简行政审批程序，旨在加速国家重点项目的建设进程。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9ccd2febe3ad2c22",
-      "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-      "source": "DW",
-      "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
-      "publishedAt": "2026-12-03T14:57:00.000Z",
-      "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\"",
-      "language": "en",
-      "region": "europe",
-      "crossSources": [
-        {
-          "source": "DW",
-          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
-          "publishedAt": "2026-12-03T14:57:00.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/china-evs/article/3376589/eu-battery-passport-rules-raise-costs-data-security-risks-chinese-makers-analysts",
+          "publishedAt": "2026-12-05T07:00:08.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2084,39 +1959,184 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "专题·中国与世界"
+        "金融",
+        "军事与安全"
       ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "chinese",
-        "中国"
-      ],
-      "fingerprint": "1177e1d3c07867bddccab8bd",
+      "score": 67,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "be9d5cfe64b898e85d191aea",
       "isContinuation": false,
-      "titleZh": "英伟达CEO黄仁勋向参议院承认芯片供应链存在“泄露”",
-      "summaryZh": "黄仁勋在首次就其与疑似中国情报人员的关联进行公开作证时表示，他认为部分受限的英伟达芯片确实通过供应链“泄露”流入了中国。这是他首次公开承认此类违规流向。",
-      "whyImportant": "此证词引发了关于美国对华高科技出口管制有效性的广泛关注与讨论。",
+      "titleZh": "分析师：欧盟电池护照规定增加了中国制造商的成本与数据安全风险",
+      "summaryZh": "欧盟即将实施的电池护照强制规定要求所有进入市场的电动汽车电池必须具备电子记录。分析人士指出，这不仅增加了中国电池制造商的合规成本，还可能带来数据安全方面的挑战。",
+      "whyImportant": "此项新规对中国电池出口企业在欧洲市场的运营合规性提出了更高要求。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e79e1d658c731d7a",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "id": "1a52e192264a6325",
+      "title": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+      "publishedAt": "2026-12-05T04:37:37.000Z",
+      "summary": "US President Donald Trump on Friday doubled down on his US$1.5 trillion defence budget request for the 2027 financial year, justifying it as a countermeasure against China as he compared his second presidential term to the “revolution” presided over by former president Ronald Reagan. During his keynote speech opening the Reagan National Defence Forum, Trump said that while the US has the “strongest military in the history of the world” with cutting-edge weapons systems, its defence industrial...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+          "publishedAt": "2026-12-05T04:37:37.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 60,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "41b136d2107e733dcd899357",
+      "isContinuation": false,
+      "titleZh": "特朗普推动批准1.5万亿美元国防预算以对抗中国及其他国家",
+      "summaryZh": "美国总统特朗普重申了其2027财年1.5万亿美元的国防预算请求，旨在通过加强军事实力来应对中国等国家的竞争。他强调美国需要保持军事领先地位以维护国家安全。",
+      "whyImportant": "此举显示了美国政府在国防开支上的强硬立场，将对全球地缘政治格局产生深远影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "38f9c18bd7daf918",
+      "title": "3 suspects wanted by police for allegedly robbing man of HK$200,000 watch and cash",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
+      "publishedAt": "2026-12-05T04:23:38.000Z",
+      "summary": "Hong Kong police are on the hunt for three suspects who robbed a man of a HK$200,000 (US$25,500) luxury watch and HK$6,000 in cash while threatening him with a knife and hammer. The force said it received a report on Friday night at around 7pm, with the 25-year-old victim saying he had arranged to meet two online buyers in Tsing Yi promenade to sell them the watch. The victim was led by the two suspects to a park near the promenade, where they threatened him with a 20cm-long (8-inch) knife and a...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376955/3-suspects-wanted-police-allegedly-robbing-man-hk200000-watch-and-cash",
+          "publishedAt": "2026-12-05T04:23:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
+      ],
+      "score": 60,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "cfc3e77e7dd156b25cdeb935",
+      "isContinuation": false,
+      "titleZh": "三名嫌疑人涉嫌抢劫一名男子价值20万港元的名表及现金，警方正展开搜捕",
+      "summaryZh": "香港警方正在搜捕三名嫌疑人，他们涉嫌在青衣海滨公园持刀和锤子抢劫一名男子。受害者此前通过网络约定买家进行名表交易，不料遭遇抢劫。",
+      "whyImportant": "此案凸显了通过网络平台进行高价值物品线下交易的安全风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7e57c5d20e785b5b",
+      "title": "How Chinese suppliers are helping African countries develop domestic defence industries",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+      "publishedAt": "2026-12-05T04:00:11.000Z",
+      "summary": "African governments are increasingly turning to Chinese military suppliers to help develop their defence industries, with deals ranging from maintenance plants, producing ammunition and equipment to plans for building warships. But some analysts have warned that despite the push to localise their defence industries, African countries risked becoming overreliant on Chinese designs, components and technical support. In Uganda, for example, a recently opened plant that was built and equipped by...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+          "publishedAt": "2026-12-05T04:00:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 59,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "715c622c332fdd02f439d882",
+      "isContinuation": false,
+      "titleZh": "中国供应商如何助力非洲国家发展本土国防工业",
+      "summaryZh": "非洲国家正越来越多地寻求中国军事供应商的帮助，以建立本土国防工业，合作范围涵盖设备维护、弹药生产及战舰建造。然而，分析人士警告称，过度依赖中国技术可能带来长期风险。",
+      "whyImportant": "中非在国防领域的合作深化，反映了非洲国家提升自主防务能力的意愿及中国在相关领域的影响力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "5cf3da91e65c00c2",
+      "title": "Is it me or do young Chinese talk like psychologists now?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3376801/it-me-or-do-young-chinese-talk-psychologists-now",
+      "publishedAt": "2026-12-05T01:30:09.000Z",
+      "summary": "One evening, over Sichuan hotpot, between mouthfuls of spicy beef and tofu puffs, my friend explained to me why the man she was seeing had disappeared. They met on a dating app, went out several times and then, rather abruptly, he ghosted her. My diagnosis was simple: he probably wasn’t that into her. He was also, I would say, a coward. But my friend had a more elaborate theory. Maybe he was afraid of intimacy because he had unresolved childhood issues or some sort of trauma. Perhaps it had...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3376801/it-me-or-do-young-chinese-talk-psychologists-now",
+          "publishedAt": "2026-12-05T01:30:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "6263c9f2db4508530ccd06de",
+      "isContinuation": false,
+      "titleZh": "是我错觉吗？现在的中国年轻人说话像心理学家一样",
+      "summaryZh": "文章探讨了中国年轻人日益倾向于使用心理学术语来解释人际关系和个人行为的现象。这种趋势反映了心理学概念在社交生活中的普及与应用。",
+      "whyImportant": "该文反映了当代中国社会心理健康意识提升及语言表达习惯的演变。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "21a6cb4d89512710",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-03T14:55:41.000Z",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T18:19:52.000Z",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-03T14:55:41.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T18:19:52.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2126,60 +2146,18 @@
       "tags": [
         "全球焦点",
         "突发",
-        "军事与安全",
-        "科技"
+        "能源"
       ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
+      "score": 57,
+      "topic": "usa",
+      "topicName": "美国政策与全球影响",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "933002ad37d6661de0037222",
+      "fingerprint": "36528d75c2772ce0f70261cc",
       "isContinuation": false,
-      "titleZh": "科技公司针对人工智能威胁发出紧急升级安全措施的呼吁",
-      "summaryZh": "在收到美国国家安全局（NSA）的警告后，多家大型科技公司呼吁进行加密升级。此举旨在应对人工智能技术带来的潜在安全威胁。",
-      "whyImportant": "随着AI技术的发展，加强数据加密和网络安全已成为科技行业应对新兴安全风险的迫切需求。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2a2f33624a6b2ab5",
-      "title": "China unveils life-size humanoid combat support robot",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-      "publishedAt": "2026-12-03T12:28:50.000Z",
-      "summary": "China has unveiled a new humanoid robot designed to support frontline combat units. On Thursday, state broadcaster CCTV’s military channel aired footage of the helmeted, armour-clad prototype operating on an ordnance testing ground days ahead of its appearance at the country’s largest air show. Developed by state-owned defence contractor China North Industries Group Corporation (Norinco), the life-sized robot was filmed dropping into a low crawl, gripping a dummy explosive tube and placing a...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-          "publishedAt": "2026-12-03T12:28:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "专题·中国与世界"
-      ],
-      "score": 60,
-      "topic": "china",
-      "topicName": "中国与世界",
-      "topicMatch": true,
-      "topicKeywords": [
-        "china",
-        "中国"
-      ],
-      "fingerprint": "9fd24bc61468ac2a758c7ca4",
-      "isContinuation": false,
-      "titleZh": "中国展示真人大小的人形战斗支援机器人",
-      "summaryZh": "中国展示了一款由北方工业集团研发的人形机器人，旨在为前线作战部队提供支援。该机器人具备低姿态爬行和搬运爆炸物等功能，将在航展上亮相。",
-      "whyImportant": "该机器人的公开展示反映了中国在军事自动化和机器人技术领域的最新进展。",
+      "titleZh": "官员称俄罗斯核中心发生爆炸，造成五人死亡",
+      "summaryZh": "俄罗斯一处核武器研发设施发生爆炸事故，导致五人丧生。应急部门表示，目前该事故未构成进一步威胁。",
+      "whyImportant": "核设施的安全事故引发了外界对俄罗斯核工业安全状况的关注。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
