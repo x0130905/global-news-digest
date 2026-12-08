@@ -1,134 +1,131 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T08:03:08.332Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T10:54:13.049Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "security",
-    "name": "军事、安全与突发事件",
-    "description": "追踪冲突、军备、公共安全和仍在发展的重大事件",
-    "query": "military security conflict breaking crisis",
+    "slug": "technology-energy",
+    "name": "科技、能源与产业",
+    "description": "关注人工智能、芯片、太空、能源转型与关键产业",
+    "query": "technology artificial intelligence semiconductor energy industry",
     "keywords": [
-      "military",
-      "war",
-      "missile",
-      "security",
-      "attack",
-      "ceasefire",
-      "军事",
-      "战争",
-      "导弹",
-      "袭击",
-      "停火",
-      "突发"
+      "technology",
+      "artificial intelligence",
+      "semiconductor",
+      "space",
+      "energy",
+      "科技",
+      "人工智能",
+      "芯片",
+      "太空",
+      "能源"
     ],
-    "accent": "#f97316"
+    "accent": "#06b6d4"
   },
-  "overview": "今日专题“军事、安全与突发事件”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“科技、能源与产业”。共筛选 21 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "95aeb400ef183382",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T07:41:57.000Z",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "id": "e60a986a5eec696e",
+      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "publishedAt": "2026-12-08T10:29:11.000Z",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell, says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T07:41:57.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+          "publishedAt": "2026-12-08T10:29:11.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
+      "isChina": true,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
+        "美国重点",
+        "经济",
         "金融",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "能源",
+        "专题·科技、能源与产业"
       ],
-      "score": 82,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 86,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "energy",
+        "科技",
+        "能源"
       ],
-      "fingerprint": "73b89a3f37643336690a8d22",
+      "fingerprint": "af4075fb72f72af0475114ce",
       "isContinuation": false,
-      "titleZh": "泽连斯基警告英国：俄罗斯“憎恨你们”",
-      "summaryZh": "乌克兰总统在访问英国期间表示，俄罗斯将增加混合攻击并针对金融市场。他提醒英国需警惕来自俄方的威胁。",
-      "whyImportant": "此言论凸显了乌克兰对俄罗斯全球破坏意图的担忧，并可能影响英国的国防与金融安全政策。",
+      "titleZh": "富时100指数创历史新高；人工智能需求推动中国贸易顺差创新高",
+      "summaryZh": "尽管市场对人工智能的数字安全存在担忧，但欧洲股市普遍上涨，富时100指数创下历史新高。与此同时，人工智能需求推动了中国贸易顺差达到创纪录水平。",
+      "whyImportant": "全球金融市场表现出对年底经济前景的乐观情绪，同时反映了人工智能对全球贸易格局的影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "61ca971bdfd8b756",
-      "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
+      "id": "de6f74db94404a69",
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-      "publishedAt": "2026-12-07T06:32:18.000Z",
-      "summary": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hacks. In South ‌Korea, Tesla supplier LG Energy Solution said on Monday it had shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3 per cent. The company said it detected a cyberattack in the early hours...",
+      "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "publishedAt": "2026-12-08T10:00:17.000Z",
+      "summary": "China continues to dominate global drone patent activity, with military and defence-affiliated universities leading the way, according to research released on Monday by British intellectual property law firm Mathys & Squire. More than 75 per cent of all drone patents granted worldwide last year went to Chinese entities, which secured 5,857 of the 7,750 total. The United States ranked second, with 803, it said. The findings were released as China’s biggest air show opened on Monday in Zhuhai in...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-          "publishedAt": "2026-12-07T06:32:18.000Z"
+          "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+          "publishedAt": "2026-12-08T10:00:17.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
+      "isChina": true,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
+        "美国重点",
         "军事与安全",
-        "能源",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "专题·科技、能源与产业"
       ],
-      "score": 80,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 74,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "科技"
       ],
-      "fingerprint": "6944cd3e98505c6f524bb663",
+      "fingerprint": "dc6bb6115def83559b835084",
       "isContinuation": false,
-      "titleZh": "亚洲企业难以应对人工智能驱动的黑客攻击，运营与上市计划受阻",
-      "summaryZh": "受人工智能驱动的黑客攻击影响，亚洲多家企业运营受阻，包括韩国电池制造商LG能源解决方案被迫停产。此外，日本一家软件公司因安全担忧推迟了上市计划。",
-      "whyImportant": "这反映了人工智能技术被用于网络犯罪后，企业面临的安全防御挑战日益严峻，对区域经济稳定性构成威胁。",
+      "titleZh": "中国占据全球无人机专利75%，国防相关高校领先",
+      "summaryZh": "英国知识产权律师事务所的研究显示，中国去年在全球无人机专利申请中占据主导地位，获得了全球75%以上的专利授权。其中，军事和国防相关高校在技术研发中发挥了核心作用。",
+      "whyImportant": "这表明中国在无人机技术领域已建立起显著的全球领先优势，且与国防工业深度融合。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c3e2bcaa90f1a5f2",
-      "title": "Hong Kong logs second straight December minimum record at 25.5 degrees Celsius",
+      "id": "18f07061b26ead91",
+      "title": "China park’s tree obituary moves netizens, spotlights dignity of non-human life, sparks debate",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-      "publishedAt": "2026-12-07T06:37:13.000Z",
-      "summary": "Hong Kong’s unseasonably warm December continued on Monday morning, with the city’s weather forecaster logging another record-high minimum for the month of 25.5 degrees Celsius (78 Fahrenheit). The reading was taken at 11.30am, a day after the overnight low of 24.4 degrees. Temperatures reached 28.9 degrees last Thursday, capping an unseasonably warm start to winter. The Observatory forecast a few showers along the southern Chinese coast on Tuesday because of a humid southerly airstream, with...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+      "publishedAt": "2026-12-08T10:00:32.000Z",
+      "summary": "A Shanghai park’s poetic obituary for a tree has moved many online, reminding people of the dignity of non-human life. In October, a cedar tree that had stood tall in Shanghai’s Zhongshan Park for half a century died. Rather than let it perish unnoticed, the park decided to write an obituary for it. The park printed and laminated the notice before placing it near the spot where the cedar once stood. In poetic language, the obituary recalled that the tree “used to have lush canopies and dancing...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-          "publishedAt": "2026-12-07T06:37:13.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+          "publishedAt": "2026-12-08T10:00:32.000Z"
         }
       ],
       "sourceCount": 1,
@@ -137,39 +134,38 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "专题·科技、能源与产业"
       ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 63,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "军事"
+        "科技"
       ],
-      "fingerprint": "59e04245cd3ca0d811f9c3a7",
+      "fingerprint": "221ddf3c0f089501d72dbadd",
       "isContinuation": false,
-      "titleZh": "香港录得25.5摄氏度，连续两天打破12月最低气温纪录",
-      "summaryZh": "香港12月持续出现反常高温，天文台录得12月最低气温纪录为25.5摄氏度。此前一天夜间最低气温也达到24.4摄氏度，显示出今年冬季开局异常温暖。",
-      "whyImportant": "持续的异常高温天气引发了公众对气候变化影响的关注，并可能对当地季节性气候模式产生影响。",
+      "titleZh": "上海公园为树木撰写讣告感动网友，引发关于非人类生命尊严的讨论",
+      "summaryZh": "上海中山公园为一棵生长了半个世纪后枯死的雪松撰写了充满诗意的讣告，并将其张贴在原址。这一举动在网上引发热议，促使人们重新思考非人类生命的尊严。",
+      "whyImportant": "该事件体现了城市公共空间对自然生命的尊重，引发了公众对生态伦理的广泛共鸣。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "069c5c1f62734775",
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "publishedAt": "2026-12-07T07:20:56.000Z",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have then injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
+      "id": "cdf3927db191c568",
+      "title": "Viral video of baggage-tossing at Thailand’s Bangkok airport stirs debate",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+      "publishedAt": "2026-12-08T10:10:02.000Z",
+      "summary": "A Thai ground handling company at Bangkok’s Suvarnabhumi Airport has apologised for the “unacceptable” behaviour of an employee who was caught on camera throwing bags. The video, which began circulating over the weekend, shows a baggage handler roughly grabbing bags off the carousel and throwing them on the ground. In some cases, the bags fall on other bags, causing all to topple. Digital creator Phuri Phatara, who uploaded the video on Saturday, captioned it: “I have been to many countries, I...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-          "publishedAt": "2026-12-07T07:20:56.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+          "publishedAt": "2026-12-08T10:10:02.000Z"
         }
       ],
       "sourceCount": 1,
@@ -178,164 +174,80 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "556ed696e4780f4b41b5856f",
-      "isContinuation": false,
-      "titleZh": "布里斯班市中心一名男子被控谋杀23岁伴侣，该男子此前受家暴令限制",
-      "summaryZh": "昆士兰警方称，一名22岁男子在谋杀其23岁伴侣后试图逃离现场，并在车祸中导致另一名女性受伤。该男子此前已受到家庭暴力保护令的限制。",
-      "whyImportant": "此案引发了公众对家庭暴力保护令有效性及相关暴力犯罪预防措施的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "00588daaecfc9bdc",
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-      "publishedAt": "2026-12-07T07:06:04.000Z",
-      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-          "publishedAt": "2026-12-07T07:06:04.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "cd0803395e27e1a6b0ab42e3",
-      "isContinuation": false,
-      "titleZh": "印度南部发布尼帕病毒警报，出现新感染病例",
-      "summaryZh": "特伦甘纳邦当局发布警告，称出现了与食用受污染棕榈汁有关的新病例。相关部门正在采取措施防止病毒进一步传播。",
-      "whyImportant": "尼帕病毒具有高致死率，新病例的出现对当地公共卫生安全构成了潜在威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f71350d85ef66e8f",
-      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "publishedAt": "2026-12-06T09:43:22.000Z",
-      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-          "publishedAt": "2026-12-06T09:43:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
+        "科技",
         "国际组织",
-        "专题·军事、安全与突发事件"
+        "专题·科技、能源与产业"
       ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
+        "科技"
       ],
-      "fingerprint": "e0d4bb226082465e228bedbc",
+      "fingerprint": "41cdb4cc87e96ce21a414f26",
       "isContinuation": false,
-      "titleZh": "前士兵被确认为在巴基斯坦矿区被武装分子杀害的澳大利亚人质",
-      "summaryZh": "巴基斯坦外交部证实，在针对巴里克黄金公司雷科迪克铜金矿项目的袭击中，有八人丧生，其中包括三名外籍人士。遇难者中包括一名前澳大利亚陆军士兵。",
-      "whyImportant": "此次针对国际矿业项目的袭击造成多国人员伤亡，加剧了该地区的安全局势担忧。",
+      "titleZh": "泰国曼谷机场行李搬运工粗暴扔行李的视频引发争议",
+      "summaryZh": "一段显示曼谷素万那普机场地勤人员粗暴扔行李的视频在网上流传，引发公众不满。涉事公司已就员工的“不可接受”行为公开道歉。",
+      "whyImportant": "该事件引发了公众对机场服务质量和行李处理流程的广泛讨论。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "99d0684715961830",
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-      "publishedAt": "2026-12-07T06:18:48.000Z",
-      "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "id": "c38a7392740705a5",
+      "title": "Solina Chau charity gives HK$150 million to back aspiring female doctors in Hong Kong",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+      "publishedAt": "2026-12-08T06:26:42.000Z",
+      "summary": "Hong Kong businesswoman Solina Chau Hoi-shuen, a long-time associate of tycoon Li Ka-shing, will donate HK$150 million (US$19.1 million) through her foundation to help female graduates become doctors and improve healthcare for women in the city. The H.S. Chau Foundation, led by Chau, announced on Tuesday that the donation would be made to the University of Hong Kong (HKU), the Chinese University of Hong Kong (CUHK) and Hong Kong University of Science and Technology (HKUST) to fund...",
       "language": "",
-      "region": "middle-east",
+      "region": "china",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-          "publishedAt": "2026-12-07T06:18:48.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+          "publishedAt": "2026-12-08T06:26:42.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
+        "中国重点",
+        "科技",
+        "专题·科技、能源与产业"
       ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "军事"
+        "technology",
+        "科技"
       ],
-      "fingerprint": "4160dd1cb64bb9d6c30fda72",
+      "fingerprint": "2643bd61894d745e5f9b0e2f",
       "isContinuation": false,
-      "titleZh": "马来西亚将移民遣返回战火纷飞的缅甸",
-      "summaryZh": "马来西亚已启动第二轮针对缅甸移民的遣返行动。尽管缅甸国内局势动荡，遣返工作仍在继续进行。",
-      "whyImportant": "此举引发了国际社会对被遣返者人权及安全状况的关注。",
+      "titleZh": "周凯旋慈善基金捐赠1.5亿港元支持香港女性医学生",
+      "summaryZh": "香港企业家周凯旋通过其基金会捐赠1.5亿港元，旨在资助香港三所大学的女性毕业生攻读医学。此举旨在提升女性在医疗领域的参与度并改善城市女性医疗服务。",
+      "whyImportant": "这笔大额捐赠将显著推动香港医疗人才培养及女性医疗事业的发展。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8d5cfa332ad34096",
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "id": "b4d2e71bddf7cde3",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "publishedAt": "2026-12-07T05:58:28.000Z",
-      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "publishedAt": "2026-12-07T23:36:26.000Z",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "publishedAt": "2026-12-07T05:58:28.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "publishedAt": "2026-12-07T23:36:26.000Z"
         }
       ],
       "sourceCount": 1,
@@ -345,40 +257,84 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "国际组织",
+        "专题·科技、能源与产业"
       ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "军事"
+        "artificial intelligence",
+        "科技"
       ],
-      "fingerprint": "927ab69caebaba3897236f82",
+      "fingerprint": "fb01f2e6916cef56b1d2a3df",
       "isContinuation": false,
-      "titleZh": "朝鲜呼吁公民众筹建造军舰",
-      "summaryZh": "朝鲜国家电视台播放了民众通过手机应用程序为国家项目捐款的画面。此举旨在支持金正恩扩大海军力量的计划。",
-      "whyImportant": "这显示了朝鲜在经济压力下试图通过动员民间资源来推进其军事扩张目标。",
+      "titleZh": "从医疗保健到人工智能：舒默概述民主党下一届国会优先事项",
+      "summaryZh": "即将上任的参议院多数党领袖舒默宣布了民主党明年的立法重点，包括修订税法、结束伊朗战争及监管人工智能。此外，舒默已确认不会在2028年寻求连任。",
+      "whyImportant": "这些优先事项将决定美国未来在经济、外交及科技监管领域的政策走向。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b18f5af80b223271",
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "publishedAt": "2026-12-08T07:44:51.000Z",
+      "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the relaunch in October 2025, compared with 685m the previous year, ABC news reported. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+          "publishedAt": "2026-12-08T07:44:51.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "科技",
+        "环境",
+        "专题·科技、能源与产业"
+      ],
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "93e483789b6fcc5e1e5854d5",
+      "isContinuation": false,
+      "titleZh": "耗资9650万澳元的争议性改版后，澳大利亚气象局网站访问量减半",
+      "summaryZh": "自去年10月耗资9650万澳元的网站改版以来，澳大利亚气象局的网站访问量下降了近一半。气象局局长表示，这反映了用户转向使用移动应用程序及获取信息方式的改变。",
+      "whyImportant": "该数据引发了公众对政府大型数字化项目投资效益及用户体验设计的讨论。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "95aeb400ef183382",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T07:41:57.000Z",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "id": "11fd761510c8509a",
+      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "publishedAt": "2026-12-08T09:26:48.000Z",
+      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email, free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T07:41:57.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "publishedAt": "2026-12-08T09:26:48.000Z"
         }
       ],
       "sourceCount": 1,
@@ -388,375 +344,155 @@
       "tags": [
         "全球焦点",
         "突发",
-        "金融",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 82,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "73b89a3f37643336690a8d22",
-      "isContinuation": false,
-      "titleZh": "泽连斯基警告英国：俄罗斯“憎恨你们”",
-      "summaryZh": "乌克兰总统在访问英国期间表示，俄罗斯将增加混合攻击并针对金融市场。他提醒英国需警惕来自俄方的威胁。",
-      "whyImportant": "此言论凸显了乌克兰对俄罗斯全球破坏意图的担忧，并可能影响英国的国防与金融安全政策。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "61ca971bdfd8b756",
-      "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-      "publishedAt": "2026-12-07T06:32:18.000Z",
-      "summary": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hacks. In South ‌Korea, Tesla supplier LG Energy Solution said on Monday it had shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3 per cent. The company said it detected a cyberattack in the early hours...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-          "publishedAt": "2026-12-07T06:32:18.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "能源",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 80,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "6944cd3e98505c6f524bb663",
-      "isContinuation": false,
-      "titleZh": "亚洲企业难以应对人工智能驱动的黑客攻击，运营与上市计划受阻",
-      "summaryZh": "受人工智能驱动的黑客攻击影响，亚洲多家企业运营受阻，包括韩国电池制造商LG能源解决方案被迫停产。此外，日本一家软件公司因安全担忧推迟了上市计划。",
-      "whyImportant": "这反映了人工智能技术被用于网络犯罪后，企业面临的安全防御挑战日益严峻，对区域经济稳定性构成威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "069c5c1f62734775",
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "publishedAt": "2026-12-07T07:20:56.000Z",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have then injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-          "publishedAt": "2026-12-07T07:20:56.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "556ed696e4780f4b41b5856f",
-      "isContinuation": false,
-      "titleZh": "布里斯班市中心一名男子被控谋杀23岁伴侣，该男子此前受家暴令限制",
-      "summaryZh": "昆士兰警方称，一名22岁男子在谋杀其23岁伴侣后试图逃离现场，并在车祸中导致另一名女性受伤。该男子此前已受到家庭暴力保护令的限制。",
-      "whyImportant": "此案引发了公众对家庭暴力保护令有效性及相关暴力犯罪预防措施的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "00588daaecfc9bdc",
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-      "publishedAt": "2026-12-07T07:06:04.000Z",
-      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-          "publishedAt": "2026-12-07T07:06:04.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "cd0803395e27e1a6b0ab42e3",
-      "isContinuation": false,
-      "titleZh": "印度南部发布尼帕病毒警报，出现新感染病例",
-      "summaryZh": "特伦甘纳邦当局发布警告，称出现了与食用受污染棕榈汁有关的新病例。相关部门正在采取措施防止病毒进一步传播。",
-      "whyImportant": "尼帕病毒具有高致死率，新病例的出现对当地公共卫生安全构成了潜在威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f71350d85ef66e8f",
-      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "publishedAt": "2026-12-06T09:43:22.000Z",
-      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-          "publishedAt": "2026-12-06T09:43:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "e0d4bb226082465e228bedbc",
-      "isContinuation": false,
-      "titleZh": "前士兵被确认为在巴基斯坦矿区被武装分子杀害的澳大利亚人质",
-      "summaryZh": "巴基斯坦外交部证实，在针对巴里克黄金公司雷科迪克铜金矿项目的袭击中，有八人丧生，其中包括三名外籍人士。遇难者中包括一名前澳大利亚陆军士兵。",
-      "whyImportant": "此次针对国际矿业项目的袭击造成多国人员伤亡，加剧了该地区的安全局势担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "99d0684715961830",
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-      "publishedAt": "2026-12-07T06:18:48.000Z",
-      "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-          "publishedAt": "2026-12-07T06:18:48.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "4160dd1cb64bb9d6c30fda72",
-      "isContinuation": false,
-      "titleZh": "马来西亚将移民遣返回战火纷飞的缅甸",
-      "summaryZh": "马来西亚已启动第二轮针对缅甸移民的遣返行动。尽管缅甸国内局势动荡，遣返工作仍在继续进行。",
-      "whyImportant": "此举引发了国际社会对被遣返者人权及安全状况的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8d5cfa332ad34096",
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "publishedAt": "2026-12-07T05:58:28.000Z",
-      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "publishedAt": "2026-12-07T05:58:28.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "927ab69caebaba3897236f82",
-      "isContinuation": false,
-      "titleZh": "朝鲜呼吁公民众筹建造军舰",
-      "summaryZh": "朝鲜国家电视台播放了民众通过手机应用程序为国家项目捐款的画面。此举旨在支持金正恩扩大海军力量的计划。",
-      "whyImportant": "这显示了朝鲜在经济压力下试图通过动员民间资源来推进其军事扩张目标。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b8ecc8b11b2145e2",
-      "title": "Who is Gadi Eisenkot, the ex-general ready for power in Israel?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
-      "publishedAt": "2026-12-06T20:33:37.000Z",
-      "summary": "Reserved, media-shy ⁠and a relative political newcomer, Israel’s former military chief Gadi Eisenkot presents a clear contrast to Benjamin Netanyahu, the veteran leader he is poised to unseat. His image as a straight-talking security hawk from humble roots resonated among voters at the polls in October. The 66-year-old served in the Israeli military for four decades, rising through the ranks to become chief of staff from 2015 to 2019. Eisenkot’s public standing is also bound up with the personal...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
-          "publishedAt": "2026-12-06T20:33:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "security",
-        "军事"
-      ],
-      "fingerprint": "d5446731772862f88f8cf9bc",
-      "isContinuation": false,
-      "titleZh": "加迪·埃森科特是谁？这位准备在以色列掌权的前将军是何许人也？",
-      "summaryZh": "以色列前军事参谋长加迪·埃森科特是一位低调的政治新人，与内塔尼亚胡形成鲜明对比。他凭借务实的安全鹰派形象在十月选举中赢得了选民支持。",
-      "whyImportant": "埃森科特的崛起标志着以色列政坛可能出现重大领导层更迭，其政策倾向将影响该国未来的安全与外交走向。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d91dc6caf7bc3a25",
-      "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-      "publishedAt": "2026-12-07T06:00:19.000Z",
-      "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’ Get our daily political email, free app or daily news podcast This week’s mid-year budget update will predict only slightly higher unemployment next year despite a slowing economy, as the New South Wales premier, Chris Minns, says his state is “open to taking a haircut” as part of federal spending cuts to curb high inflation. As the Reserve Bank held its final two-day board meeting for 2026, Jim Chalmers on Monday said “responsible economic management” would be “the defining characteristic” of Friday’s mid-year economic and fiscal outlook, or Myefo. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-          "publishedAt": "2026-12-07T06:00:19.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
         "经济",
-        "金融"
+        "金融",
+        "军事与安全"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 74,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "743dffd563592709728b9aa0",
+      "fingerprint": "1ba5bd953751167ac14fb6a9",
       "isContinuation": false,
-      "titleZh": "澳大利亚年中预算更新预测：尽管经济“相当疲软”，失业率仅会小幅上升",
-      "summaryZh": "澳大利亚财长吉姆·查尔默斯表示，即将发布的年中预算报告将强调“负责任的经济管理”以应对通胀。尽管经济增长放缓，但预计明年失业率仅会小幅上升，新南威尔士州州长克里斯·明斯也表示愿意配合联邦政府削减开支。",
-      "whyImportant": "此举反映了澳大利亚政府在经济放缓背景下，试图通过财政紧缩政策来平衡通胀压力与就业市场稳定。",
+      "titleZh": "澳大利亚储备银行利率：尽管董事会决定维持现金利率不变，行长仍称未来一年将是“艰难的一年”",
+      "summaryZh": "澳大利亚储备银行在2026年最后一次会议上将官方现金利率维持在4.85%，避免了年内第六次加息。行长米歇尔·布洛克警告称，通胀依然过高，利率需保持在高位，2027年对许多澳大利亚人来说将是艰难的一年。",
+      "whyImportant": "此举反映了澳大利亚在抑制通胀与维持经济稳定之间面临的持续压力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9de02738265b4828",
-      "title": "Hong Kong to penalise Po Pin Chau no-shows as paid reservation plan nears",
+      "id": "c37b2fed0a582b12",
+      "title": "Girl injured in Southport attack while protecting others awarded George Cross",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+      "publishedAt": "2026-12-08T09:36:17.000Z",
+      "summary": "Child A, one of three children recognised for outstanding bravery, is thought to be youngest ever to receive award A girl who sustained life-threatening injuries in the Southport attack while protecting others has been awarded the George Cross, the UK’s highest civilian honour for bravery. The girl, known as Child A, is one of three “extraordinary” children to receive top gallantry awards after showing outstanding bravery while being attacked by a knifeman at a dance class on 29 July 2024. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+          "publishedAt": "2026-12-08T09:36:17.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 71,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "388f18610fc6981c8d1be621",
+      "isContinuation": false,
+      "titleZh": "南港袭击事件中保护他人的受伤女孩被授予乔治十字勋章",
+      "summaryZh": "在2024年7月的南港袭击事件中，一名女孩因保护他人身受重伤，被授予英国最高平民勇气奖——乔治十字勋章。她是三名获得最高英勇奖章的儿童之一，被认为是该奖项有史以来最年轻的获得者。",
+      "whyImportant": "该奖项表彰了受害者在极端危险情况下的非凡勇气。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e7f822d4c3b3d576",
+      "title": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377086/hong-kong-penalise-po-pin-chau-no-shows-paid-reservation-plan-nears",
-      "publishedAt": "2026-12-07T05:31:46.000Z",
-      "summary": "Visitors who fail to show up for booked slots at a popular geological attraction in Hong Kong’s Sai Kung will face a six-month booking ban from Christmas, as authorities plan to amend the law by mid-2027 to introduce a paid reservation system costing less than HK$100. Following a real-name reservation trial at the Sai Kung East Dam and Po Pin Chau section from September 5 to October 7, authorities announced on Monday that a second phase will begin on December 25 and run until April. It will...",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+      "publishedAt": "2026-12-08T08:30:12.000Z",
+      "summary": "Pakistan confirmed on Tuesday that it had carried out an overnight strike on a site in Afghanistan’s southwest border province of Nimroz, killing “more than three dozen” people. The “precisely targeted” attack caused the deaths of several “high-value targets”, Information Minister Attaullah Tarar said, calling the site a “terrorist planning and facilitation complex”. Afghan authorities said earlier on Tuesday that Pakistan had conducted air strikes on a security post in Nimroz, killing three...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377086/hong-kong-penalise-po-pin-chau-no-shows-paid-reservation-plan-nears",
-          "publishedAt": "2026-12-07T05:31:46.000Z"
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+          "publishedAt": "2026-12-08T08:30:12.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 64,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "a3a8b487c2cc791892bb1f99",
+      "isContinuation": false,
+      "titleZh": "巴基斯坦证实对阿富汗发动空袭，称造成“三十多人”死亡",
+      "summaryZh": "巴基斯坦证实对阿富汗尼姆鲁兹省的一处目标进行了空袭，称击毙了三十多名“高价值目标”。巴方称该地点为恐怖分子策划和协助的综合设施，而阿富汗当局则表示空袭造成了人员伤亡。",
+      "whyImportant": "此次跨境军事行动加剧了巴基斯坦与阿富汗塔利班政府之间的紧张关系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cdf3927db191c568",
+      "title": "Viral video of baggage-tossing at Thailand’s Bangkok airport stirs debate",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+      "publishedAt": "2026-12-08T10:10:02.000Z",
+      "summary": "A Thai ground handling company at Bangkok’s Suvarnabhumi Airport has apologised for the “unacceptable” behaviour of an employee who was caught on camera throwing bags. The video, which began circulating over the weekend, shows a baggage handler roughly grabbing bags off the carousel and throwing them on the ground. In some cases, the bags fall on other bags, causing all to topple. Digital creator Phuri Phatara, who uploaded the video on Saturday, captioned it: “I have been to many countries, I...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+          "publishedAt": "2026-12-08T10:10:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "科技",
+        "国际组织",
+        "专题·科技、能源与产业"
+      ],
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "41cdb4cc87e96ce21a414f26",
+      "isContinuation": false,
+      "titleZh": "泰国曼谷机场行李搬运工粗暴扔行李的视频引发争议",
+      "summaryZh": "一段显示曼谷素万那普机场地勤人员粗暴扔行李的视频在网上流传，引发公众不满。涉事公司已就员工的“不可接受”行为公开道歉。",
+      "whyImportant": "该事件引发了公众对机场服务质量和行李处理流程的广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c38a7392740705a5",
+      "title": "Solina Chau charity gives HK$150 million to back aspiring female doctors in Hong Kong",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+      "publishedAt": "2026-12-08T06:26:42.000Z",
+      "summary": "Hong Kong businesswoman Solina Chau Hoi-shuen, a long-time associate of tycoon Li Ka-shing, will donate HK$150 million (US$19.1 million) through her foundation to help female graduates become doctors and improve healthcare for women in the city. The H.S. Chau Foundation, led by Chau, announced on Tuesday that the donation would be made to the University of Hong Kong (HKU), the Chinese University of Hong Kong (CUHK) and Hong Kong University of Science and Technology (HKUST) to fund...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+          "publishedAt": "2026-12-08T06:26:42.000Z"
         }
       ],
       "sourceCount": 1,
@@ -766,646 +502,321 @@
       "tags": [
         "中国重点",
         "科技",
-        "国际组织"
+        "专题·科技、能源与产业"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "technology",
+        "科技"
+      ],
+      "fingerprint": "2643bd61894d745e5f9b0e2f",
+      "isContinuation": false,
+      "titleZh": "周凯旋慈善基金捐赠1.5亿港元支持香港女性医学生",
+      "summaryZh": "香港企业家周凯旋通过其基金会捐赠1.5亿港元，旨在资助香港三所大学的女性毕业生攻读医学。此举旨在提升女性在医疗领域的参与度并改善城市女性医疗服务。",
+      "whyImportant": "这笔大额捐赠将显著推动香港医疗人才培养及女性医疗事业的发展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4492aaef22d775fa",
+      "title": "How Malaysia’s central bank warning to BigPay exposes deeper strains across AirAsia brand",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+      "publishedAt": "2026-12-08T10:10:52.000Z",
+      "summary": "A warning by Malaysia’s central bank to troubled fintech firm BigPay after some customers were locked out of their e-wallets for over a week has spotlighted the snowballing challenges faced by businesses associated with the AirAsia brand. On Monday, Bank Negara Malaysia (BNM) told BigPay it should speedily address a disruption stopping some customers from transferring or withdrawing money since December 1. The central bank said it “will take supervisory and enforcement actions where financial...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+          "publishedAt": "2026-12-08T10:10:52.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "金融",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "30bd35170fd96d59da407896",
+      "fingerprint": "7fcfa0e87092b0f2fd38e75e",
       "isContinuation": false,
-      "titleZh": "香港拟对破边洲预约爽约者实施惩罚，付费预约计划即将推出",
-      "summaryZh": "香港当局宣布，针对西贡破边洲等热门地质景点的预约，爽约者自圣诞节起将面临六个月的禁订期。此外，政府计划在2027年中期前引入收费预约系统，费用将低于100港元。",
-      "whyImportant": "该措施旨在通过行政手段规范热门景点的游客流量，并为未来实施付费预约制度铺平道路。",
+      "titleZh": "马来西亚央行对BigPay的警告揭示了亚航品牌面临的深层压力",
+      "summaryZh": "马来西亚国家银行因BigPay电子钱包服务中断问题对其发出警告，要求其迅速解决客户无法转账或取款的问题。这一事件凸显了亚航相关业务目前所面临的运营挑战。",
+      "whyImportant": "监管机构的介入反映了亚航生态系统在金融服务领域面临的合规与运营风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b0356c81f9aa257e",
+      "title": "Double-decker bus collision with light goods vehicle in Hong Kong injures more than 10",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
+      "publishedAt": "2026-12-08T09:21:37.000Z",
+      "summary": "At least 10 people have sustained minor injuries after a KMB double-decker bus collided with a light goods vehicle and mounted a concrete barrier at the exit of Hong Kong’s Tseung Kwan O Tunnel. The incident occurred at around 2.37pm on Tuesday along Tseung Kwan O Tunnel Road heading towards Po Lam, just outside the tunnel exit. The crash left at least seven men and three women with minor injuries, including both the bus driver and the driver of the light goods vehicle. Photos and reports from...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
+          "publishedAt": "2026-12-08T09:21:37.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0d06516526f650dd1ff888f6",
+      "isContinuation": false,
+      "titleZh": "香港双层巴士与轻型货车相撞，造成十余人受伤",
+      "summaryZh": "一辆九巴双层巴士在将军澳隧道出口处与一辆轻型货车相撞并冲上路边护栏。事故造成至少10人受轻伤，其中包括两名司机。",
+      "whyImportant": "此次交通事故对香港繁忙交通枢纽的通行造成了影响，并引发了对道路安全的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "34b338f716c6ebe5",
+      "title": "Hong Kong civic groups call for heat action plan, warn against ‘Band-Aid approach’",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377281/hong-kong-civic-groups-call-heat-action-plan-warn-against-band-aid-approach",
+      "publishedAt": "2026-12-08T09:09:21.000Z",
+      "summary": "Eleven civic groups and three experts have urged Hong Kong authorities to adopt a heat action plan before next summer, including an interdepartmental task force and heat maps of high-risk areas for vulnerable residents. Their appeal, made on Tuesday, covers nine policy recommendations and follows earlier criticism that the city’s first five-year plan lacked systematic heat adaptation. “Under the double blow of climate change and a super El Nino, the extreme heat we experienced this year could...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377281/hong-kong-civic-groups-call-heat-action-plan-warn-against-band-aid-approach",
+          "publishedAt": "2026-12-08T09:09:21.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "7d103c0f3af05b233c86c75c",
+      "isContinuation": false,
+      "titleZh": "香港民间团体呼吁制定高温行动计划，警惕“创可贴式”应对措施",
+      "summaryZh": "多个民间团体和专家敦促香港政府在明年夏季前制定全面的高温行动计划，包括建立跨部门工作组和绘制高风险地区热图。他们批评政府现有的五年计划缺乏系统性的气候适应能力。",
+      "whyImportant": "随着极端高温天气频发，社会各界对政府提升城市气候韧性的要求日益迫切。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "2bda359513765688",
+      "title": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+      "publishedAt": "2026-12-08T09:00:07.000Z",
+      "summary": "Taiwan has incorporated drone strikes into its annual eastern defence drills for the first time as the island accelerates efforts to counter a potential amphibious assault by the People’s Liberation Army. The live-fire exercise in Taitung county on Tuesday came as increasingly frequent PLA activities in the western Pacific have transformed the eastern side of the island from what was once considered a relatively secure rear area into a potential frontline. It also followed a series of reported...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+          "publishedAt": "2026-12-08T09:00:07.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b1a0a48c2ae1154a41118225",
+      "isContinuation": false,
+      "titleZh": "台湾在实弹演习中首次引入无人机，应对解放军东部压力",
+      "summaryZh": "台湾首次将无人机打击纳入年度东部防御演习，以应对解放军潜在的两栖攻击。随着解放军在西太平洋活动日益频繁，台湾东部已从相对安全的后方转变为潜在的前线。",
+      "whyImportant": "此举反映了台湾为应对解放军日益增长的军事压力而进行的防御战略调整。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d0bc363362d5b844",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+      "publishedAt": "2026-12-08T08:50:12.000Z",
+      "summary": "More than 3,600 people were ⁠evacuated from a city ⁠in Indonesia’s restive Papua following riots ⁠that left over 60 people dead, an air force spokesperson said, as tensions lingered after the region’s deadliest outbreak of violence in years. Protests turned into riots last week in Indonesia’s easternmost region amid rumours that Papuan students on Sulawesi island had been killed ‌while marking the anniversary of Papua’s 1961 declaration of independence. Rioters torched buildings and vehicles and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+          "publishedAt": "2026-12-08T08:50:12.000Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+          "publishedAt": "2026-12-08T07:51:31.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "df60b75574a7eaddcca207d0",
+      "isContinuation": false,
+      "titleZh": "印尼军方称已从骚乱严重的巴布亚城市撤离超过3600人",
+      "summaryZh": "印尼巴布亚地区发生近年来最严重的暴力事件，导致超过60人死亡。印尼空军表示，目前已从该地区撤离了超过3600名民众。",
+      "whyImportant": "该事件凸显了印尼巴布亚地区长期存在的民族与社会紧张局势。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "c3e2bcaa90f1a5f2",
-      "title": "Hong Kong logs second straight December minimum record at 25.5 degrees Celsius",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-      "publishedAt": "2026-12-07T06:37:13.000Z",
-      "summary": "Hong Kong’s unseasonably warm December continued on Monday morning, with the city’s weather forecaster logging another record-high minimum for the month of 25.5 degrees Celsius (78 Fahrenheit). The reading was taken at 11.30am, a day after the overnight low of 24.4 degrees. Temperatures reached 28.9 degrees last Thursday, capping an unseasonably warm start to winter. The Observatory forecast a few showers along the southern Chinese coast on Tuesday because of a humid southerly airstream, with...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-          "publishedAt": "2026-12-07T06:37:13.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "59e04245cd3ca0d811f9c3a7",
-      "isContinuation": false,
-      "titleZh": "香港录得25.5摄氏度，连续两天打破12月最低气温纪录",
-      "summaryZh": "香港12月持续出现反常高温，天文台录得12月最低气温纪录为25.5摄氏度。此前一天夜间最低气温也达到24.4摄氏度，显示出今年冬季开局异常温暖。",
-      "whyImportant": "持续的异常高温天气引发了公众对气候变化影响的关注，并可能对当地季节性气候模式产生影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5fa91ade91e4b9a1",
-      "title": "China’s quant funds face tighter scrutiny under new CSRC non-public data rules",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-      "publishedAt": "2026-12-07T07:00:06.000Z",
-      "summary": "China’s fast-growing quant funds appear to have landed in regulators’ crosshairs as Beijing widens its crackdown against trading on confidential data amid market volatility and weak investor sentiment. In a draft rule released on Friday for public consultation, the China Securities Regulatory Commission (CSRC) made clear that protected non-public information included factor model parameters, algorithmic trading logic and risk-control thresholds used in quantitative trading, while setting out...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-          "publishedAt": "2026-12-07T07:00:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "0d22378028e20565fdd05f67",
-      "isContinuation": false,
-      "titleZh": "中国证监会拟出台新规，量化基金面临更严监管",
-      "summaryZh": "中国证监会发布征求意见稿，明确将量化交易中的因子模型参数、算法逻辑及风控阈值等纳入非公开信息保护范围。此举旨在加强对量化基金的监管，打击利用敏感数据进行交易的行为。",
-      "whyImportant": "监管力度的加强旨在维护市场公平性，减少量化交易对市场波动的影响，保护投资者利益。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ed64ca88cc3c6cb6",
-      "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
-      "publishedAt": "2026-12-07T06:41:46.000Z",
-      "summary": "China has defended its use of a water cannon in a confrontation with the Philippine coastguard over the weekend and condemned the US for making “baseless accusations” against what it called legitimate marine scientific research. This came after the Philippines lodged a formal diplomatic protest against China on Sunday over the incident in which the China Coast Guard used a water cannon and conducted what Manila described as “dangerous manoeuvres” against a Philippine Coast Guard vessel off...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
-          "publishedAt": "2026-12-07T06:41:46.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "外交"
-      ],
-      "score": 61,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e4be33045faedd925c097975",
-      "isContinuation": false,
-      "titleZh": "中国驳斥美国“毫无根据”的指责，为水炮驱离菲律宾海警船辩护",
-      "summaryZh": "中国外交部回应近期南海冲突，指责美国对中方正常的海洋科研活动进行无端指责。中方强调其海警船使用水炮是针对菲律宾船只危险动作的合法维权行动。",
-      "whyImportant": "此事件进一步加剧了南海地区的紧张局势，并凸显了中美在区域海洋主权争议上的立场分歧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c4dc287b2c4b18c3",
-      "title": "Chinese apparel brand Tanboer seeks US$78 million in long-awaited Hong Kong IPO",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-      "publishedAt": "2026-12-07T06:33:40.000Z",
-      "summary": "Chinese outdoor apparel maker Tanboer Group has opened books for a Hong Kong IPO of up to HK$613.4 million (US$78.3 million), finally bringing the deal to market nearly six months after passing its listing hearing as issuers take advantage of the year-end window. Known for its down jacket, Tanboer is offering 55.77 million H-shares at between HK$9 (US$1.14) and HK$11 per share, according to its prospectus published on Monday. By Monday noon, the retail tranche had attracted HK$98.6 million in...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-          "publishedAt": "2026-12-07T06:33:40.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 61,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ccf72b3be19a686908481b72",
-      "isContinuation": false,
-      "titleZh": "中国服装品牌坦博尔寻求在香港进行7800万美元的IPO",
-      "summaryZh": "中国户外服装品牌坦博尔集团正式启动香港IPO，计划筹集最多6.134亿港元。该交易在通过上市聆讯近六个月后终于落地，利用年底窗口期进入市场。",
-      "whyImportant": "该IPO的推进显示出部分中国企业在市场环境波动下，仍试图通过香港资本市场寻求融资机会。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "957f8debdfd6fe01",
-      "title": "Hong Kong Baptist University’s sole president candidate urges ‘selective ambition’",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3377090/hong-kong-baptist-universitys-sole-president-candidate-urges-selective-ambition",
-      "publishedAt": "2026-12-07T05:38:59.000Z",
-      "summary": "A veteran medical scientist has been named the sole candidate for president of Hong Kong Baptist University (HKBU), saying it should build on its focused excellence and synergy rather than pursue “indiscriminate expansion” to imitate larger local rivals. Francis Chan Ka-leung, a former dean of the Chinese University of Hong Kong’s (CUHK) Faculty of Medicine and a world-renowned clinician scientist in gastroenterology, made the remarks on Monday morning at a meeting with HKBU staff and alumni....",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/education/article/3377090/hong-kong-baptist-universitys-sole-president-candidate-urges-selective-ambition",
-          "publishedAt": "2026-12-07T05:38:59.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "能源"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c0a2ea11cd87815e4074fb03",
-      "isContinuation": false,
-      "titleZh": "香港浸会大学唯一校长候选人主张“选择性卓越”",
-      "summaryZh": "香港浸会大学校长唯一候选人陈家亮表示，学校应专注于自身优势领域，而非盲目追求规模扩张。他强调通过协同效应提升学术质量，而非模仿其他大型院校。",
-      "whyImportant": "这一主张预示着浸会大学未来可能采取更具针对性的发展战略，以提升其在高等教育界的竞争力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "usa": [
-    {
-      "id": "b63b6f075d1367e5",
-      "title": "US military says downed F-16 ‘incorrectly targeted’ by own side near Iran",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-      "publishedAt": "2026-12-06T22:08:05.000Z",
-      "summary": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether it had been shot down. The American fighter jet went down on Friday and the pilot was rescued. “CENTCOM’s preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,” US Central Command said on Sunday, referencing its...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-          "publishedAt": "2026-12-06T22:08:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "军事"
-      ],
-      "fingerprint": "13a710212d60c2369b32fef4",
-      "isContinuation": false,
-      "titleZh": "美军称坠毁的F-16战机系被己方“错误锁定”",
-      "summaryZh": "美国中央司令部表示，日前在伊朗附近坠毁的F-16战机初步评估显示，该机是被另一架美军飞机错误锁定导致飞行员紧急弹射。美方未明确说明该机是否被击落。",
-      "whyImportant": "此次误伤事件暴露了美军在复杂作战环境下的协调与识别问题，引发了对军事行动安全性的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d2af4602ec2266c2",
-      "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
-      "publishedAt": "2026-12-06T21:30:07.000Z",
-      "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots. Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022. “Who is [the] boss in the room? Putin or Trump?” Zelensky said...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
-          "publishedAt": "2026-12-06T21:30:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "外交",
-        "国际组织"
-      ],
-      "score": 59,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c2feca1f41471f2ee311be5d",
-      "isContinuation": false,
-      "titleZh": "回应G20峰会未获邀请，泽连斯基质疑特朗普对普京的态度",
-      "summaryZh": "乌克兰总统泽连斯基确认未受邀参加在美国举行的G20峰会，并公开质疑特朗普与普京之间谁在主导局势。此番言论可能进一步加剧他与特朗普本已紧张的关系，尤其是在美国寻求与俄罗斯进行和平谈判的背景下。",
-      "whyImportant": "泽连斯基的言论凸显了乌克兰对美国未来对俄政策及其外交独立性的深切担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0851ba76c2dd65b0",
-      "title": "American detained by Israel, US Embassy refused to help",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-      "publishedAt": "2026-12-07T02:42:51.000Z",
-      "summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-          "publishedAt": "2026-12-07T02:42:51.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 54,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "62013d9ce2c49fb55a86b8a2",
-      "isContinuation": false,
-      "titleZh": "一名美国人在以色列被拘留，美国大使馆拒绝提供帮助",
-      "summaryZh": "美国天主教援助工作者莱克斯·普利奥特称，她在前往伯利恒的途中被以色列官员扣留了七个小时。她表示在此期间未能获得美国大使馆的协助。",
-      "whyImportant": "此事件引发了关于美国政府在保护海外公民权益方面立场及美以关系处理方式的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5cfd1510494004aa",
-      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "id": "e60a986a5eec696e",
+      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-      "publishedAt": "2026-12-06T20:20:17.000Z",
-      "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel. Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him with an uphill battle. Continue reading...",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "publishedAt": "2026-12-08T10:29:11.000Z",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell, says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-          "publishedAt": "2026-12-06T20:20:17.000Z"
+          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+          "publishedAt": "2026-12-08T10:29:11.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": true,
       "isNoise": false,
       "tags": [
+        "中国重点",
         "美国重点",
-        "国际组织"
-      ],
-      "score": 53,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ead0fafcb9384a595981a4a2",
-      "isContinuation": false,
-      "titleZh": "加迪·艾森科特面临修复以色列与美国受损关系的艰巨任务",
-      "summaryZh": "以色列反对派领导人加迪·艾森科特有望取代内塔尼亚胡出任总理。尽管他试图摆脱内塔尼亚胡留下的负面政治遗产，但华盛顿方面对以色列的信任度已大幅下降，修复双边关系面临巨大挑战。",
-      "whyImportant": "以色列领导层的更迭可能标志着美以关系进入调整期，但长期积累的政治裂痕难以在短期内弥合。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "4be836117e0b4554",
-      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-      "publishedAt": "2026-12-06T23:41:50.000Z",
-      "summary": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump’s historic record straight to the American people on the Sunday shows. Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is bringing industry home and showing strength abroad. Attorney General Blanche made clear that […] The post Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-          "publishedAt": "2026-12-06T23:41:50.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 52,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "22deb788ba0ac4d9fa5c8216",
-      "isContinuation": false,
-      "titleZh": "大使沃尔兹与司法部长布兰奇在周日节目中宣传特朗普总统的政绩",
-      "summaryZh": "联合国大使迈克·沃尔兹和司法部长托德·布兰奇在周日电视节目中宣传特朗普政府的执政记录。沃尔兹强调了政府在推动产业回流和展示外交实力方面的举措。",
-      "whyImportant": "此举反映了特朗普政府通过媒体渠道积极塑造执政形象并巩固公众支持的策略。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "watch": [
-    {
-      "id": "14a8d807763dc51d",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T01:32:32.000Z",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T01:32:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "军事"
-      ],
-      "fingerprint": "e07f3dd4115298dd4362ea09",
-      "isContinuation": false,
-      "titleZh": "艾森科特称已组建政府以取代内塔尼亚胡担任以色列总理",
-      "summaryZh": "以色列前军事首长艾森科特表示，在继续扩大执政联盟谈判之前，他别无选择，只能先组建一个“紧急政府”。这一举措旨在正式结束内塔尼亚胡的执政时期。",
-      "whyImportant": "以色列政府的更迭将对该国的国内政策及中东地区的地缘政治格局产生深远影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cc7e915e9ff7abc1",
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T01:20:04.000Z",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T01:20:04.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "5f9a52f16bd16781d9506941",
-      "isContinuation": false,
-      "titleZh": "新剧情与霍格沃茨的新角落——《哈利·波特》演员谈论新剧集",
-      "summaryZh": "BBC采访了新版《哈利·波特》电视剧的演员阵容。剧组分享了关于新剧集剧情发展及霍格沃茨魔法世界新场景的细节。",
-      "whyImportant": "作为全球知名IP的重启项目，该剧集的制作动态备受影迷和文化产业关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0921ca5d1d13d8c4",
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-          "publishedAt": "2026-12-06T12:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "e3475779609867cc8f67da51",
-      "isContinuation": false,
-      "titleZh": "致命冲突阻碍刚果民主共和国的埃博拉疫情应对工作",
-      "summaryZh": "世界卫生组织表示，刚果民主共和国东部的暴力冲突升级，导致两名援助车队司机在袭击中丧生。安全局势恶化已严重干扰了当地针对埃博拉病毒的防控工作。",
-      "whyImportant": "地区冲突不仅造成人道主义危机，还直接威胁到公共卫生安全，阻碍了国际社会的防疫努力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "more": [],
-  "metadata": {
-    "fetched": 129,
-    "deduplicated": 125,
-    "selected": 23,
-    "translated": 23,
-    "untranslated": 0,
-    "minimumRequired": 21,
-    "featured": 8,
-    "dryRun": true,
-    "sampleData": false
-  },
-  "items": [
-    {
-      "id": "95aeb400ef183382",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T07:41:57.000Z",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T07:41:57.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
+        "经济",
         "金融",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "能源",
+        "专题·科技、能源与产业"
       ],
-      "score": 82,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 86,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "energy",
+        "科技",
+        "能源"
       ],
-      "fingerprint": "73b89a3f37643336690a8d22",
+      "fingerprint": "af4075fb72f72af0475114ce",
       "isContinuation": false,
-      "titleZh": "泽连斯基警告英国：俄罗斯“憎恨你们”",
-      "summaryZh": "乌克兰总统在访问英国期间表示，俄罗斯将增加混合攻击并针对金融市场。他提醒英国需警惕来自俄方的威胁。",
-      "whyImportant": "此言论凸显了乌克兰对俄罗斯全球破坏意图的担忧，并可能影响英国的国防与金融安全政策。",
+      "titleZh": "富时100指数创历史新高；人工智能需求推动中国贸易顺差创新高",
+      "summaryZh": "尽管市场对人工智能的数字安全存在担忧，但欧洲股市普遍上涨，富时100指数创下历史新高。与此同时，人工智能需求推动了中国贸易顺差达到创纪录水平。",
+      "whyImportant": "全球金融市场表现出对年底经济前景的乐观情绪，同时反映了人工智能对全球贸易格局的影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "61ca971bdfd8b756",
-      "title": "Asian businesses struggle to contain AI-enabled hacks as operations, listings stall",
+      "id": "de6f74db94404a69",
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-      "publishedAt": "2026-12-07T06:32:18.000Z",
-      "summary": "Cyberattacks are hindering operations at companies across Asia, from a South Korean battery maker halting plant operations globally to a Japanese software firm that pulled listing plans, as company defences struggle against AI-enabled hacks. In South ‌Korea, Tesla supplier LG Energy Solution said on Monday it had shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3 per cent. The company said it detected a cyberattack in the early hours...",
+      "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "publishedAt": "2026-12-08T10:00:17.000Z",
+      "summary": "China continues to dominate global drone patent activity, with military and defence-affiliated universities leading the way, according to research released on Monday by British intellectual property law firm Mathys & Squire. More than 75 per cent of all drone patents granted worldwide last year went to Chinese entities, which secured 5,857 of the 7,750 total. The United States ranked second, with 803, it said. The findings were released as China’s biggest air show opened on Monday in Zhuhai in...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall",
-          "publishedAt": "2026-12-07T06:32:18.000Z"
+          "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+          "publishedAt": "2026-12-08T10:00:17.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
+      "isChina": true,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
+        "美国重点",
         "军事与安全",
-        "能源",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "专题·科技、能源与产业"
       ],
-      "score": 80,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 74,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "科技"
       ],
-      "fingerprint": "6944cd3e98505c6f524bb663",
+      "fingerprint": "dc6bb6115def83559b835084",
       "isContinuation": false,
-      "titleZh": "亚洲企业难以应对人工智能驱动的黑客攻击，运营与上市计划受阻",
-      "summaryZh": "受人工智能驱动的黑客攻击影响，亚洲多家企业运营受阻，包括韩国电池制造商LG能源解决方案被迫停产。此外，日本一家软件公司因安全担忧推迟了上市计划。",
-      "whyImportant": "这反映了人工智能技术被用于网络犯罪后，企业面临的安全防御挑战日益严峻，对区域经济稳定性构成威胁。",
+      "titleZh": "中国占据全球无人机专利75%，国防相关高校领先",
+      "summaryZh": "英国知识产权律师事务所的研究显示，中国去年在全球无人机专利申请中占据主导地位，获得了全球75%以上的专利授权。其中，军事和国防相关高校在技术研发中发挥了核心作用。",
+      "whyImportant": "这表明中国在无人机技术领域已建立起显著的全球领先优势，且与国防工业深度融合。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c3e2bcaa90f1a5f2",
-      "title": "Hong Kong logs second straight December minimum record at 25.5 degrees Celsius",
+      "id": "cdfe0e7e506bdc4f",
+      "title": "Hong Kong temperatures to fall to 16 degrees after record December warmth",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-      "publishedAt": "2026-12-07T06:37:13.000Z",
-      "summary": "Hong Kong’s unseasonably warm December continued on Monday morning, with the city’s weather forecaster logging another record-high minimum for the month of 25.5 degrees Celsius (78 Fahrenheit). The reading was taken at 11.30am, a day after the overnight low of 24.4 degrees. Temperatures reached 28.9 degrees last Thursday, capping an unseasonably warm start to winter. The Observatory forecast a few showers along the southern Chinese coast on Tuesday because of a humid southerly airstream, with...",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+      "publishedAt": "2026-12-08T10:14:34.000Z",
+      "summary": "Hong Kong temperatures will drop to around 16 degrees Celsius (60.8 Fahrenheit) on Thursday and Friday under the influence of a cold front, following two unusually warm, record-breaking minimum readings in December. The Hong Kong Observatory said on Tuesday that the cold front over the northern part of Guangdong province would move across the coastal areas on Wednesday, bringing increasing showers – heavy at times – and a chance of thunderstorms during the day. “Temperatures will fall...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377099/record-december-minimum-255-degrees-celsius-logged-warm-spell-lingers",
-          "publishedAt": "2026-12-07T06:37:13.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+          "publishedAt": "2026-12-08T10:14:34.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1414,327 +825,37 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "59e04245cd3ca0d811f9c3a7",
-      "isContinuation": false,
-      "titleZh": "香港录得25.5摄氏度，连续两天打破12月最低气温纪录",
-      "summaryZh": "香港12月持续出现反常高温，天文台录得12月最低气温纪录为25.5摄氏度。此前一天夜间最低气温也达到24.4摄氏度，显示出今年冬季开局异常温暖。",
-      "whyImportant": "持续的异常高温天气引发了公众对气候变化影响的关注，并可能对当地季节性气候模式产生影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "069c5c1f62734775",
-      "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-      "publishedAt": "2026-12-07T07:20:56.000Z",
-      "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domestic violence protection order, police say. He is alleged to have then injured a 56-year-old woman in a car crash while attempting to flee the scene. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-          "publishedAt": "2026-12-07T07:20:56.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "556ed696e4780f4b41b5856f",
-      "isContinuation": false,
-      "titleZh": "布里斯班市中心一名男子被控谋杀23岁伴侣，该男子此前受家暴令限制",
-      "summaryZh": "昆士兰警方称，一名22岁男子在谋杀其23岁伴侣后试图逃离现场，并在车祸中导致另一名女性受伤。该男子此前已受到家庭暴力保护令的限制。",
-      "whyImportant": "此案引发了公众对家庭暴力保护令有效性及相关暴力犯罪预防措施的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "00588daaecfc9bdc",
-      "title": "Nipah virus alert issued in southern India amid new infections",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-      "publishedAt": "2026-12-07T07:06:04.000Z",
-      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-          "publishedAt": "2026-12-07T07:06:04.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "cd0803395e27e1a6b0ab42e3",
-      "isContinuation": false,
-      "titleZh": "印度南部发布尼帕病毒警报，出现新感染病例",
-      "summaryZh": "特伦甘纳邦当局发布警告，称出现了与食用受污染棕榈汁有关的新病例。相关部门正在采取措施防止病毒进一步传播。",
-      "whyImportant": "尼帕病毒具有高致死率，新病例的出现对当地公共卫生安全构成了潜在威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f71350d85ef66e8f",
-      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-      "publishedAt": "2026-12-06T09:43:22.000Z",
-      "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-          "publishedAt": "2026-12-06T09:43:22.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
         "突发",
         "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
+        "环境"
       ],
-      "score": 64,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "e0d4bb226082465e228bedbc",
-      "isContinuation": false,
-      "titleZh": "前士兵被确认为在巴基斯坦矿区被武装分子杀害的澳大利亚人质",
-      "summaryZh": "巴基斯坦外交部证实，在针对巴里克黄金公司雷科迪克铜金矿项目的袭击中，有八人丧生，其中包括三名外籍人士。遇难者中包括一名前澳大利亚陆军士兵。",
-      "whyImportant": "此次针对国际矿业项目的袭击造成多国人员伤亡，加剧了该地区的安全局势担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "99d0684715961830",
-      "title": "Malaysia sends migrants back to war-torn Myanmar",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-      "publishedAt": "2026-12-07T06:18:48.000Z",
-      "summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-          "publishedAt": "2026-12-07T06:18:48.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "4160dd1cb64bb9d6c30fda72",
-      "isContinuation": false,
-      "titleZh": "马来西亚将移民遣返回战火纷飞的缅甸",
-      "summaryZh": "马来西亚已启动第二轮针对缅甸移民的遣返行动。尽管缅甸国内局势动荡，遣返工作仍在继续进行。",
-      "whyImportant": "此举引发了国际社会对被遣返者人权及安全状况的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8d5cfa332ad34096",
-      "title": "North Korea calls on its citizens to crowdfund warship construction",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-      "publishedAt": "2026-12-07T05:58:28.000Z",
-      "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "publishedAt": "2026-12-07T05:58:28.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 63,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "927ab69caebaba3897236f82",
-      "isContinuation": false,
-      "titleZh": "朝鲜呼吁公民众筹建造军舰",
-      "summaryZh": "朝鲜国家电视台播放了民众通过手机应用程序为国家项目捐款的画面。此举旨在支持金正恩扩大海军力量的计划。",
-      "whyImportant": "这显示了朝鲜在经济压力下试图通过动员民间资源来推进其军事扩张目标。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b8ecc8b11b2145e2",
-      "title": "Who is Gadi Eisenkot, the ex-general ready for power in Israel?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
-      "publishedAt": "2026-12-06T20:33:37.000Z",
-      "summary": "Reserved, media-shy ⁠and a relative political newcomer, Israel’s former military chief Gadi Eisenkot presents a clear contrast to Benjamin Netanyahu, the veteran leader he is poised to unseat. His image as a straight-talking security hawk from humble roots resonated among voters at the polls in October. The 66-year-old served in the Israeli military for four decades, rising through the ranks to become chief of staff from 2015 to 2019. Eisenkot’s public standing is also bound up with the personal...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377044/israels-gadi-eisenkot-ex-military-chief-set-unseat-netanyahu",
-          "publishedAt": "2026-12-06T20:33:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "security",
-        "军事"
-      ],
-      "fingerprint": "d5446731772862f88f8cf9bc",
-      "isContinuation": false,
-      "titleZh": "加迪·埃森科特是谁？这位准备在以色列掌权的前将军是何许人也？",
-      "summaryZh": "以色列前军事参谋长加迪·埃森科特是一位低调的政治新人，与内塔尼亚胡形成鲜明对比。他凭借务实的安全鹰派形象在十月选举中赢得了选民支持。",
-      "whyImportant": "埃森科特的崛起标志着以色列政坛可能出现重大领导层更迭，其政策倾向将影响该国未来的安全与外交走向。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d91dc6caf7bc3a25",
-      "title": "Australia’s unemployment rate to creep only slightly higher, Myefo predicts – despite ‘pretty soft’ economy",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-      "publishedAt": "2026-12-07T06:00:19.000Z",
-      "summary": "Jim Chalmers flags ‘focus on savings’ to fight inflation in mid-year budget update, as Chris Minns says NSW is ‘open to taking a haircut’ Get our daily political email, free app or daily news podcast This week’s mid-year budget update will predict only slightly higher unemployment next year despite a slowing economy, as the New South Wales premier, Chris Minns, says his state is “open to taking a haircut” as part of federal spending cuts to curb high inflation. As the Reserve Bank held its final two-day board meeting for 2026, Jim Chalmers on Monday said “responsible economic management” would be “the defining characteristic” of Friday’s mid-year economic and fiscal outlook, or Myefo. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
-          "publishedAt": "2026-12-07T06:00:19.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "金融"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 72,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "743dffd563592709728b9aa0",
+      "fingerprint": "920962165c16e8cb9a6de27a",
       "isContinuation": false,
-      "titleZh": "澳大利亚年中预算更新预测：尽管经济“相当疲软”，失业率仅会小幅上升",
-      "summaryZh": "澳大利亚财长吉姆·查尔默斯表示，即将发布的年中预算报告将强调“负责任的经济管理”以应对通胀。尽管经济增长放缓，但预计明年失业率仅会小幅上升，新南威尔士州州长克里斯·明斯也表示愿意配合联邦政府削减开支。",
-      "whyImportant": "此举反映了澳大利亚政府在经济放缓背景下，试图通过财政紧缩政策来平衡通胀压力与就业市场稳定。",
+      "titleZh": "香港气温将降至16度，此前曾创下12月高温纪录",
+      "summaryZh": "受冷锋影响，香港气温将在周四和周五降至约16摄氏度。此前香港经历了异常温暖的12月，气温多次打破最低温纪录。",
+      "whyImportant": "气温的剧烈波动反映了近期气候异常对城市生活的影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9de02738265b4828",
-      "title": "Hong Kong to penalise Po Pin Chau no-shows as paid reservation plan nears",
+      "id": "18f07061b26ead91",
+      "title": "China park’s tree obituary moves netizens, spotlights dignity of non-human life, sparks debate",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377086/hong-kong-penalise-po-pin-chau-no-shows-paid-reservation-plan-nears",
-      "publishedAt": "2026-12-07T05:31:46.000Z",
-      "summary": "Visitors who fail to show up for booked slots at a popular geological attraction in Hong Kong’s Sai Kung will face a six-month booking ban from Christmas, as authorities plan to amend the law by mid-2027 to introduce a paid reservation system costing less than HK$100. Following a real-name reservation trial at the Sai Kung East Dam and Po Pin Chau section from September 5 to October 7, authorities announced on Monday that a second phase will begin on December 25 and run until April. It will...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+      "publishedAt": "2026-12-08T10:00:32.000Z",
+      "summary": "A Shanghai park’s poetic obituary for a tree has moved many online, reminding people of the dignity of non-human life. In October, a cedar tree that had stood tall in Shanghai’s Zhongshan Park for half a century died. Rather than let it perish unnoticed, the park decided to write an obituary for it. The park printed and laminated the notice before placing it near the spot where the cedar once stood. In poetic language, the obituary recalled that the tree “used to have lush canopies and dancing...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377086/hong-kong-penalise-po-pin-chau-no-shows-paid-reservation-plan-nears",
-          "publishedAt": "2026-12-07T05:31:46.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+          "publishedAt": "2026-12-08T10:00:32.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1744,262 +865,76 @@
       "tags": [
         "中国重点",
         "科技",
-        "国际组织"
+        "专题·科技、能源与产业"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "30bd35170fd96d59da407896",
-      "isContinuation": false,
-      "titleZh": "香港拟对破边洲预约爽约者实施惩罚，付费预约计划即将推出",
-      "summaryZh": "香港当局宣布，针对西贡破边洲等热门地质景点的预约，爽约者自圣诞节起将面临六个月的禁订期。此外，政府计划在2027年中期前引入收费预约系统，费用将低于100港元。",
-      "whyImportant": "该措施旨在通过行政手段规范热门景点的游客流量，并为未来实施付费预约制度铺平道路。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5fa91ade91e4b9a1",
-      "title": "China’s quant funds face tighter scrutiny under new CSRC non-public data rules",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-      "publishedAt": "2026-12-07T07:00:06.000Z",
-      "summary": "China’s fast-growing quant funds appear to have landed in regulators’ crosshairs as Beijing widens its crackdown against trading on confidential data amid market volatility and weak investor sentiment. In a draft rule released on Friday for public consultation, the China Securities Regulatory Commission (CSRC) made clear that protected non-public information included factor model parameters, algorithmic trading logic and risk-control thresholds used in quantitative trading, while setting out...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
-          "publishedAt": "2026-12-07T07:00:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "0d22378028e20565fdd05f67",
-      "isContinuation": false,
-      "titleZh": "中国证监会拟出台新规，量化基金面临更严监管",
-      "summaryZh": "中国证监会发布征求意见稿，明确将量化交易中的因子模型参数、算法逻辑及风控阈值等纳入非公开信息保护范围。此举旨在加强对量化基金的监管，打击利用敏感数据进行交易的行为。",
-      "whyImportant": "监管力度的加强旨在维护市场公平性，减少量化交易对市场波动的影响，保护投资者利益。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ed64ca88cc3c6cb6",
-      "title": "China slams ‘baseless’ US, defends water cannon clash with Philippine coastguard",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
-      "publishedAt": "2026-12-07T06:41:46.000Z",
-      "summary": "China has defended its use of a water cannon in a confrontation with the Philippine coastguard over the weekend and condemned the US for making “baseless accusations” against what it called legitimate marine scientific research. This came after the Philippines lodged a formal diplomatic protest against China on Sunday over the incident in which the China Coast Guard used a water cannon and conducted what Manila described as “dangerous manoeuvres” against a Philippine Coast Guard vessel off...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377103/china-slams-baseless-us-defends-water-cannon-clash-philippine-coastguard",
-          "publishedAt": "2026-12-07T06:41:46.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "外交"
-      ],
-      "score": 61,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e4be33045faedd925c097975",
-      "isContinuation": false,
-      "titleZh": "中国驳斥美国“毫无根据”的指责，为水炮驱离菲律宾海警船辩护",
-      "summaryZh": "中国外交部回应近期南海冲突，指责美国对中方正常的海洋科研活动进行无端指责。中方强调其海警船使用水炮是针对菲律宾船只危险动作的合法维权行动。",
-      "whyImportant": "此事件进一步加剧了南海地区的紧张局势，并凸显了中美在区域海洋主权争议上的立场分歧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c4dc287b2c4b18c3",
-      "title": "Chinese apparel brand Tanboer seeks US$78 million in long-awaited Hong Kong IPO",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-      "publishedAt": "2026-12-07T06:33:40.000Z",
-      "summary": "Chinese outdoor apparel maker Tanboer Group has opened books for a Hong Kong IPO of up to HK$613.4 million (US$78.3 million), finally bringing the deal to market nearly six months after passing its listing hearing as issuers take advantage of the year-end window. Known for its down jacket, Tanboer is offering 55.77 million H-shares at between HK$9 (US$1.14) and HK$11 per share, according to its prospectus published on Monday. By Monday noon, the retail tranche had attracted HK$98.6 million in...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-          "publishedAt": "2026-12-07T06:33:40.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 61,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ccf72b3be19a686908481b72",
-      "isContinuation": false,
-      "titleZh": "中国服装品牌坦博尔寻求在香港进行7800万美元的IPO",
-      "summaryZh": "中国户外服装品牌坦博尔集团正式启动香港IPO，计划筹集最多6.134亿港元。该交易在通过上市聆讯近六个月后终于落地，利用年底窗口期进入市场。",
-      "whyImportant": "该IPO的推进显示出部分中国企业在市场环境波动下，仍试图通过香港资本市场寻求融资机会。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "957f8debdfd6fe01",
-      "title": "Hong Kong Baptist University’s sole president candidate urges ‘selective ambition’",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3377090/hong-kong-baptist-universitys-sole-president-candidate-urges-selective-ambition",
-      "publishedAt": "2026-12-07T05:38:59.000Z",
-      "summary": "A veteran medical scientist has been named the sole candidate for president of Hong Kong Baptist University (HKBU), saying it should build on its focused excellence and synergy rather than pursue “indiscriminate expansion” to imitate larger local rivals. Francis Chan Ka-leung, a former dean of the Chinese University of Hong Kong’s (CUHK) Faculty of Medicine and a world-renowned clinician scientist in gastroenterology, made the remarks on Monday morning at a meeting with HKBU staff and alumni....",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/education/article/3377090/hong-kong-baptist-universitys-sole-president-candidate-urges-selective-ambition",
-          "publishedAt": "2026-12-07T05:38:59.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "能源"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c0a2ea11cd87815e4074fb03",
-      "isContinuation": false,
-      "titleZh": "香港浸会大学唯一校长候选人主张“选择性卓越”",
-      "summaryZh": "香港浸会大学校长唯一候选人陈家亮表示，学校应专注于自身优势领域，而非盲目追求规模扩张。他强调通过协同效应提升学术质量，而非模仿其他大型院校。",
-      "whyImportant": "这一主张预示着浸会大学未来可能采取更具针对性的发展战略，以提升其在高等教育界的竞争力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b63b6f075d1367e5",
-      "title": "US military says downed F-16 ‘incorrectly targeted’ by own side near Iran",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-      "publishedAt": "2026-12-06T22:08:05.000Z",
-      "summary": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether it had been shot down. The American fighter jet went down on Friday and the pilot was rescued. “CENTCOM’s preliminary assessment indicates that a US Air Force F-16 pilot conducted an emergency ejection on December 4 due to incorrect targeting by another US aircraft,” US Central Command said on Sunday, referencing its...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-          "publishedAt": "2026-12-06T22:08:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 62,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 63,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "military",
-        "军事"
+        "科技"
       ],
-      "fingerprint": "13a710212d60c2369b32fef4",
+      "fingerprint": "221ddf3c0f089501d72dbadd",
       "isContinuation": false,
-      "titleZh": "美军称坠毁的F-16战机系被己方“错误锁定”",
-      "summaryZh": "美国中央司令部表示，日前在伊朗附近坠毁的F-16战机初步评估显示，该机是被另一架美军飞机错误锁定导致飞行员紧急弹射。美方未明确说明该机是否被击落。",
-      "whyImportant": "此次误伤事件暴露了美军在复杂作战环境下的协调与识别问题，引发了对军事行动安全性的担忧。",
+      "titleZh": "上海公园为树木撰写讣告感动网友，引发关于非人类生命尊严的讨论",
+      "summaryZh": "上海中山公园为一棵生长了半个世纪后枯死的雪松撰写了充满诗意的讣告，并将其张贴在原址。这一举动在网上引发热议，促使人们重新思考非人类生命的尊严。",
+      "whyImportant": "该事件体现了城市公共空间对自然生命的尊重，引发了公众对生态伦理的广泛共鸣。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "d2af4602ec2266c2",
-      "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
+      "id": "6ebd46bd3102dc6c",
+      "title": "Hong Kong regulator plans platform to close mental health insurance gaps",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
-      "publishedAt": "2026-12-06T21:30:07.000Z",
-      "summary": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots. Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022. “Who is [the] boss in the room? Putin or Trump?” Zelensky said...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+      "publishedAt": "2026-12-08T10:15:53.000Z",
+      "summary": "People with mental health conditions in Hong Kong could gain wider coverage as the city’s insurance regulator plans to create a platform connecting doctors and insurers to close awareness gaps that have suppressed demand for such policies. The Insurance Authority on Tuesday released the report of a study conducted between 2023 and this year, examining mental health insurance coverage in Hong Kong. The study focused on four conditions: anxiety, depression, autism spectrum disorder and attention...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
-          "publishedAt": "2026-12-06T21:30:07.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+          "publishedAt": "2026-12-08T10:15:53.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
+      "isChina": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "外交",
-        "国际组织"
+        "中国重点",
+        "军事与安全"
       ],
-      "score": 59,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "c2feca1f41471f2ee311be5d",
+      "fingerprint": "617b298cad4b81e415cbafa9",
       "isContinuation": false,
-      "titleZh": "回应G20峰会未获邀请，泽连斯基质疑特朗普对普京的态度",
-      "summaryZh": "乌克兰总统泽连斯基确认未受邀参加在美国举行的G20峰会，并公开质疑特朗普与普京之间谁在主导局势。此番言论可能进一步加剧他与特朗普本已紧张的关系，尤其是在美国寻求与俄罗斯进行和平谈判的背景下。",
-      "whyImportant": "泽连斯基的言论凸显了乌克兰对美国未来对俄政策及其外交独立性的深切担忧。",
+      "titleZh": "香港监管机构计划建立平台以弥补心理健康保险缺口",
+      "summaryZh": "香港保险业监管局计划建立一个连接医生与保险公司的平台，旨在解决心理健康保险覆盖不足的问题。该计划重点关注焦虑、抑郁、自闭症谱系障碍和注意力不足过动症等四类病症。",
+      "whyImportant": "此举旨在改善香港心理健康服务的可负担性，填补医疗保险体系中的重要保障空白。",
       "summaryMode": "ai",
       "translationStatus": "translated"
-    },
+    }
+  ],
+  "usa": [
     {
-      "id": "0851ba76c2dd65b0",
-      "title": "American detained by Israel, US Embassy refused to help",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-      "publishedAt": "2026-12-07T02:42:51.000Z",
-      "summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+      "id": "0c0ef9233989a508",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T20:59:09.000Z",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
       "language": "",
-      "region": "middle-east",
+      "region": "international",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-          "publishedAt": "2026-12-07T02:42:51.000Z"
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T20:59:09.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2009,106 +944,461 @@
       "tags": [
         "美国重点"
       ],
-      "score": 54,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 47,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "62013d9ce2c49fb55a86b8a2",
+      "fingerprint": "b67fdba03eb88ea34cb2641f",
       "isContinuation": false,
-      "titleZh": "一名美国人在以色列被拘留，美国大使馆拒绝提供帮助",
-      "summaryZh": "美国天主教援助工作者莱克斯·普利奥特称，她在前往伯利恒的途中被以色列官员扣留了七个小时。她表示在此期间未能获得美国大使馆的协助。",
-      "whyImportant": "此事件引发了关于美国政府在保护海外公民权益方面立场及美以关系处理方式的讨论。",
+      "titleZh": "白宫动用3亿美元和解资金用于特朗普的华盛顿特区项目",
+      "summaryZh": "副总统万斯表示，这笔资金的使用是为了“造福”美国人民。然而，一些专家对将和解资金用于特定项目提出了质疑。",
+      "whyImportant": "该资金的使用方式引发了关于政府资金分配透明度与合规性的争议。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    }
+  ],
+  "watch": [
+    {
+      "id": "7e885eda722ded23",
+      "title": "Hong Kong bus fares to increase by up to 9% in 2027 as fuel costs surge",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377275/hong-kong-bus-fares-increase-9-cent-2027-fuel-costs-surge",
+      "publishedAt": "2026-12-08T08:50:11.000Z",
+      "summary": "Hong Kong authorities have approved franchised bus fare rises of up to 9 per cent from January 2027, noting that soaring diesel prices caused by war in the Middle East and low patronage put substantial financial pressure on the operators. The Chief Executive in Council on Tuesday approved weighted average increases of 9 per cent for Citybus, 7.3 per cent for KMB and 8.5 per cent for New Lantao Bus Company, effective from January 3 next year. It turned down an application from Long Win Bus to...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/transport/article/3377275/hong-kong-bus-fares-increase-9-cent-2027-fuel-costs-surge",
+          "publishedAt": "2026-12-08T08:50:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2b7bfb3b1ce523f5201bcc1c",
+      "isContinuation": false,
+      "titleZh": "受燃油成本飙升影响，香港巴士票价将于2027年上涨最高9%",
+      "summaryZh": "香港政府批准专营巴士公司自2027年1月起上调票价，涨幅最高达9%。此举旨在应对中东局势导致的柴油价格上涨及客流量不足带来的财务压力。",
+      "whyImportant": "此次票价调整将直接增加香港市民的日常通勤成本。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "5cfd1510494004aa",
-      "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+      "id": "b4d2e71bddf7cde3",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-      "publishedAt": "2026-12-06T20:20:17.000Z",
-      "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrated successive US administrations and increasingly turned American public opinion against Israel. Netanyahu’s exit, if it comes, will give Eisenkot an opportunity to distance Israel from the ex-prime minister’s toxic legacy, but the damage done to US support for Israel, once a bedrock of US foreign policy, will leave him with an uphill battle. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "publishedAt": "2026-12-07T23:36:26.000Z",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-          "publishedAt": "2026-12-06T20:20:17.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "publishedAt": "2026-12-07T23:36:26.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "科技",
+        "国际组织",
+        "专题·科技、能源与产业"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "artificial intelligence",
+        "科技"
+      ],
+      "fingerprint": "fb01f2e6916cef56b1d2a3df",
+      "isContinuation": false,
+      "titleZh": "从医疗保健到人工智能：舒默概述民主党下一届国会优先事项",
+      "summaryZh": "即将上任的参议院多数党领袖舒默宣布了民主党明年的立法重点，包括修订税法、结束伊朗战争及监管人工智能。此外，舒默已确认不会在2028年寻求连任。",
+      "whyImportant": "这些优先事项将决定美国未来在经济、外交及科技监管领域的政策走向。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cb4531b614a65565",
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "publishedAt": "2026-12-08T08:05:41.000Z",
+      "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email, free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural engineers determine whether chainsaw wounds have left the 36-metre giant too unstable to remain standing. Western Australian police say they continue to investigate last month’s chainsaw attack on the jarrah tree in Wellington national park, about 150km south of Perth. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+          "publishedAt": "2026-12-08T08:05:41.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0030e8b133c3df2b0f7f339c",
+      "isContinuation": false,
+      "titleZh": "西澳遭破坏的“国王贾拉”树存活，但因倒塌风险面临砍伐可能",
+      "summaryZh": "西澳大利亚州一棵500年树龄的贾拉树此前遭电锯破坏，目前结构工程师正在评估其稳定性。若评估显示受损严重，这棵36米高的古树可能面临被砍伐的命运。",
+      "whyImportant": "该事件引发了公众对保护自然遗产及严惩环境破坏行为的广泛关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    }
+  ],
+  "more": [
+    {
+      "id": "b18f5af80b223271",
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "publishedAt": "2026-12-08T07:44:51.000Z",
+      "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the relaunch in October 2025, compared with 685m the previous year, ABC news reported. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+          "publishedAt": "2026-12-08T07:44:51.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "科技",
+        "环境",
+        "专题·科技、能源与产业"
+      ],
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "93e483789b6fcc5e1e5854d5",
+      "isContinuation": false,
+      "titleZh": "耗资9650万澳元的争议性改版后，澳大利亚气象局网站访问量减半",
+      "summaryZh": "自去年10月耗资9650万澳元的网站改版以来，澳大利亚气象局的网站访问量下降了近一半。气象局局长表示，这反映了用户转向使用移动应用程序及获取信息方式的改变。",
+      "whyImportant": "该数据引发了公众对政府大型数字化项目投资效益及用户体验设计的讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f30154dd7804d14",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "publishedAt": "2026-12-08T06:37:18.000Z",
+      "summary": "Australian police charged a man with allegedly gathering information for Beijing’s spy agency on Tuesday, saying he had sought details on pro-Hong Kong democracy activists, religious leaders and government officials. The man, 40, was arrested in Sydney’s central business district and charged with intentional foreign interference and knowingly supporting a foreign intelligence agency, court documents show. Those crimes are punishable by up to 20 years and 15 years in prison in Australia. An...",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+          "publishedAt": "2026-12-08T06:37:18.000Z"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+          "publishedAt": "2026-12-08T02:17:51.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点"
+      ],
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "8cd1a5bce3ab935158ccbdf1",
+      "isContinuation": false,
+      "titleZh": "一名澳大利亚男子因涉嫌为中国从事间谍活动被捕",
+      "summaryZh": "澳大利亚警方逮捕了一名40岁男子，指控其为中国情报机构搜集有关香港民主活动人士、宗教领袖及政府官员的信息。该男子面临外国干预及支持外国情报机构的指控，最高可判处20年监禁。",
+      "whyImportant": "此案凸显了澳大利亚在应对外国干预及维护国家安全方面的严厉立场。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    }
+  ],
+  "metadata": {
+    "fetched": 151,
+    "deduplicated": 146,
+    "selected": 21,
+    "translated": 21,
+    "untranslated": 0,
+    "minimumRequired": 21,
+    "featured": 7,
+    "dryRun": true,
+    "sampleData": false
+  },
+  "items": [
+    {
+      "id": "e60a986a5eec696e",
+      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "publishedAt": "2026-12-08T10:29:11.000Z",
+      "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell, says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street. “The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fell after Worldpanel data implied sluggish sales volumes in the lead up to Christmas. The prospect of a sharp rise in energy prices next month is likely to be weighing on consumers’ minds and they might be tightening their purse strings in advance. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+          "publishedAt": "2026-12-08T10:29:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
       "isUsa": true,
       "isNoise": false,
       "tags": [
+        "中国重点",
         "美国重点",
-        "国际组织"
+        "经济",
+        "金融",
+        "军事与安全",
+        "科技",
+        "能源",
+        "专题·科技、能源与产业"
       ],
-      "score": 53,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ead0fafcb9384a595981a4a2",
+      "score": 86,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "energy",
+        "科技",
+        "能源"
+      ],
+      "fingerprint": "af4075fb72f72af0475114ce",
       "isContinuation": false,
-      "titleZh": "加迪·艾森科特面临修复以色列与美国受损关系的艰巨任务",
-      "summaryZh": "以色列反对派领导人加迪·艾森科特有望取代内塔尼亚胡出任总理。尽管他试图摆脱内塔尼亚胡留下的负面政治遗产，但华盛顿方面对以色列的信任度已大幅下降，修复双边关系面临巨大挑战。",
-      "whyImportant": "以色列领导层的更迭可能标志着美以关系进入调整期，但长期积累的政治裂痕难以在短期内弥合。",
+      "titleZh": "富时100指数创历史新高；人工智能需求推动中国贸易顺差创新高",
+      "summaryZh": "尽管市场对人工智能的数字安全存在担忧，但欧洲股市普遍上涨，富时100指数创下历史新高。与此同时，人工智能需求推动了中国贸易顺差达到创纪录水平。",
+      "whyImportant": "全球金融市场表现出对年底经济前景的乐观情绪，同时反映了人工智能对全球贸易格局的影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "4be836117e0b4554",
-      "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-      "publishedAt": "2026-12-06T23:41:50.000Z",
-      "summary": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump’s historic record straight to the American people on the Sunday shows. Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is bringing industry home and showing strength abroad. Attorney General Blanche made clear that […] The post Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows appeared first on The White House.",
+      "id": "de6f74db94404a69",
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "publishedAt": "2026-12-08T10:00:17.000Z",
+      "summary": "China continues to dominate global drone patent activity, with military and defence-affiliated universities leading the way, according to research released on Monday by British intellectual property law firm Mathys & Squire. More than 75 per cent of all drone patents granted worldwide last year went to Chinese entities, which secured 5,857 of the 7,750 total. The United States ranked second, with 803, it said. The findings were released as China’s biggest air show opened on Monday in Zhuhai in...",
       "language": "",
-      "region": "usa",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
-          "publishedAt": "2026-12-06T23:41:50.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+          "publishedAt": "2026-12-08T10:00:17.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": true,
       "isNoise": false,
       "tags": [
-        "美国重点"
+        "中国重点",
+        "美国重点",
+        "军事与安全",
+        "科技",
+        "专题·科技、能源与产业"
       ],
-      "score": 52,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "22deb788ba0ac4d9fa5c8216",
+      "score": 74,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "dc6bb6115def83559b835084",
       "isContinuation": false,
-      "titleZh": "大使沃尔兹与司法部长布兰奇在周日节目中宣传特朗普总统的政绩",
-      "summaryZh": "联合国大使迈克·沃尔兹和司法部长托德·布兰奇在周日电视节目中宣传特朗普政府的执政记录。沃尔兹强调了政府在推动产业回流和展示外交实力方面的举措。",
-      "whyImportant": "此举反映了特朗普政府通过媒体渠道积极塑造执政形象并巩固公众支持的策略。",
+      "titleZh": "中国占据全球无人机专利75%，国防相关高校领先",
+      "summaryZh": "英国知识产权律师事务所的研究显示，中国去年在全球无人机专利申请中占据主导地位，获得了全球75%以上的专利授权。其中，军事和国防相关高校在技术研发中发挥了核心作用。",
+      "whyImportant": "这表明中国在无人机技术领域已建立起显著的全球领先优势，且与国防工业深度融合。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "14a8d807763dc51d",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T01:32:32.000Z",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "id": "18f07061b26ead91",
+      "title": "China park’s tree obituary moves netizens, spotlights dignity of non-human life, sparks debate",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+      "publishedAt": "2026-12-08T10:00:32.000Z",
+      "summary": "A Shanghai park’s poetic obituary for a tree has moved many online, reminding people of the dignity of non-human life. In October, a cedar tree that had stood tall in Shanghai’s Zhongshan Park for half a century died. Rather than let it perish unnoticed, the park decided to write an obituary for it. The park printed and laminated the notice before placing it near the spot where the cedar once stood. In poetic language, the obituary recalled that the tree “used to have lush canopies and dancing...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+          "publishedAt": "2026-12-08T10:00:32.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "科技",
+        "专题·科技、能源与产业"
+      ],
+      "score": 63,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "221ddf3c0f089501d72dbadd",
+      "isContinuation": false,
+      "titleZh": "上海公园为树木撰写讣告感动网友，引发关于非人类生命尊严的讨论",
+      "summaryZh": "上海中山公园为一棵生长了半个世纪后枯死的雪松撰写了充满诗意的讣告，并将其张贴在原址。这一举动在网上引发热议，促使人们重新思考非人类生命的尊严。",
+      "whyImportant": "该事件体现了城市公共空间对自然生命的尊重，引发了公众对生态伦理的广泛共鸣。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cdf3927db191c568",
+      "title": "Viral video of baggage-tossing at Thailand’s Bangkok airport stirs debate",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+      "publishedAt": "2026-12-08T10:10:02.000Z",
+      "summary": "A Thai ground handling company at Bangkok’s Suvarnabhumi Airport has apologised for the “unacceptable” behaviour of an employee who was caught on camera throwing bags. The video, which began circulating over the weekend, shows a baggage handler roughly grabbing bags off the carousel and throwing them on the ground. In some cases, the bags fall on other bags, causing all to topple. Digital creator Phuri Phatara, who uploaded the video on Saturday, captioned it: “I have been to many countries, I...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377304/viral-video-baggage-tossing-thailands-bangkok-airport-stirs-debate",
+          "publishedAt": "2026-12-08T10:10:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "科技",
+        "国际组织",
+        "专题·科技、能源与产业"
+      ],
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "科技"
+      ],
+      "fingerprint": "41cdb4cc87e96ce21a414f26",
+      "isContinuation": false,
+      "titleZh": "泰国曼谷机场行李搬运工粗暴扔行李的视频引发争议",
+      "summaryZh": "一段显示曼谷素万那普机场地勤人员粗暴扔行李的视频在网上流传，引发公众不满。涉事公司已就员工的“不可接受”行为公开道歉。",
+      "whyImportant": "该事件引发了公众对机场服务质量和行李处理流程的广泛讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c38a7392740705a5",
+      "title": "Solina Chau charity gives HK$150 million to back aspiring female doctors in Hong Kong",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+      "publishedAt": "2026-12-08T06:26:42.000Z",
+      "summary": "Hong Kong businesswoman Solina Chau Hoi-shuen, a long-time associate of tycoon Li Ka-shing, will donate HK$150 million (US$19.1 million) through her foundation to help female graduates become doctors and improve healthcare for women in the city. The H.S. Chau Foundation, led by Chau, announced on Tuesday that the donation would be made to the University of Hong Kong (HKU), the Chinese University of Hong Kong (CUHK) and Hong Kong University of Science and Technology (HKUST) to fund...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+          "publishedAt": "2026-12-08T06:26:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "科技",
+        "专题·科技、能源与产业"
+      ],
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": true,
+      "topicKeywords": [
+        "technology",
+        "科技"
+      ],
+      "fingerprint": "2643bd61894d745e5f9b0e2f",
+      "isContinuation": false,
+      "titleZh": "周凯旋慈善基金捐赠1.5亿港元支持香港女性医学生",
+      "summaryZh": "香港企业家周凯旋通过其基金会捐赠1.5亿港元，旨在资助香港三所大学的女性毕业生攻读医学。此举旨在提升女性在医疗领域的参与度并改善城市女性医疗服务。",
+      "whyImportant": "这笔大额捐赠将显著推动香港医疗人才培养及女性医疗事业的发展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b4d2e71bddf7cde3",
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "publishedAt": "2026-12-07T23:36:26.000Z",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AI The incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences. Schumer debuted his plans in a speech on the Senate floor, just over a month after Democrats won decisive victories in the midterm elections, where voters handed them their largest Senate majority in years and their biggest margin in the House of Representatives since the 1990s. It came a day after Schumer, who has faced growing criticism from the Democratic base culminating in an unsuccessful challenge to his role as Senate leader, announced he would not seek re-election in 2028, ending nearly three decades in the upper chamber. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T01:32:32.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+          "publishedAt": "2026-12-07T23:36:26.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2118,38 +1408,40 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "国际组织",
+        "专题·科技、能源与产业"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "military",
-        "军事"
+        "artificial intelligence",
+        "科技"
       ],
-      "fingerprint": "e07f3dd4115298dd4362ea09",
+      "fingerprint": "fb01f2e6916cef56b1d2a3df",
       "isContinuation": false,
-      "titleZh": "艾森科特称已组建政府以取代内塔尼亚胡担任以色列总理",
-      "summaryZh": "以色列前军事首长艾森科特表示，在继续扩大执政联盟谈判之前，他别无选择，只能先组建一个“紧急政府”。这一举措旨在正式结束内塔尼亚胡的执政时期。",
-      "whyImportant": "以色列政府的更迭将对该国的国内政策及中东地区的地缘政治格局产生深远影响。",
+      "titleZh": "从医疗保健到人工智能：舒默概述民主党下一届国会优先事项",
+      "summaryZh": "即将上任的参议院多数党领袖舒默宣布了民主党明年的立法重点，包括修订税法、结束伊朗战争及监管人工智能。此外，舒默已确认不会在2028年寻求连任。",
+      "whyImportant": "这些优先事项将决定美国未来在经济、外交及科技监管领域的政策走向。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "cc7e915e9ff7abc1",
-      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-07T01:20:04.000Z",
-      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "id": "b18f5af80b223271",
+      "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "publishedAt": "2026-12-08T07:44:51.000Z",
+      "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings. The BoM website received about 359m clicks in the year since the relaunch in October 2025, compared with 685m the previous year, ABC news reported. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-07T01:20:04.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+          "publishedAt": "2026-12-08T07:44:51.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2159,38 +1451,39 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "科技",
+        "环境",
+        "专题·科技、能源与产业"
       ],
       "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "军事"
+        "科技"
       ],
-      "fingerprint": "5f9a52f16bd16781d9506941",
+      "fingerprint": "93e483789b6fcc5e1e5854d5",
       "isContinuation": false,
-      "titleZh": "新剧情与霍格沃茨的新角落——《哈利·波特》演员谈论新剧集",
-      "summaryZh": "BBC采访了新版《哈利·波特》电视剧的演员阵容。剧组分享了关于新剧集剧情发展及霍格沃茨魔法世界新场景的细节。",
-      "whyImportant": "作为全球知名IP的重启项目，该剧集的制作动态备受影迷和文化产业关注。",
+      "titleZh": "耗资9650万澳元的争议性改版后，澳大利亚气象局网站访问量减半",
+      "summaryZh": "自去年10月耗资9650万澳元的网站改版以来，澳大利亚气象局的网站访问量下降了近一半。气象局局长表示，这反映了用户转向使用移动应用程序及获取信息方式的改变。",
+      "whyImportant": "该数据引发了公众对政府大型数字化项目投资效益及用户体验设计的讨论。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "0921ca5d1d13d8c4",
-      "title": "Deadly fighting derails Ebola response in DR Congo",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-      "publishedAt": "2026-12-06T12:00:00.000Z",
-      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
+      "id": "11fd761510c8509a",
+      "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "publishedAt": "2026-12-08T09:26:48.000Z",
+      "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email, free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”. “Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-          "publishedAt": "2026-12-06T12:00:00.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "publishedAt": "2026-12-08T09:26:48.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2200,22 +1493,516 @@
       "tags": [
         "全球焦点",
         "突发",
-        "国际组织",
-        "专题·军事、安全与突发事件"
+        "经济",
+        "金融",
+        "军事与安全"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
+      "score": 74,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "1ba5bd953751167ac14fb6a9",
+      "isContinuation": false,
+      "titleZh": "澳大利亚储备银行利率：尽管董事会决定维持现金利率不变，行长仍称未来一年将是“艰难的一年”",
+      "summaryZh": "澳大利亚储备银行在2026年最后一次会议上将官方现金利率维持在4.85%，避免了年内第六次加息。行长米歇尔·布洛克警告称，通胀依然过高，利率需保持在高位，2027年对许多澳大利亚人来说将是艰难的一年。",
+      "whyImportant": "此举反映了澳大利亚在抑制通胀与维持经济稳定之间面临的持续压力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c37b2fed0a582b12",
+      "title": "Girl injured in Southport attack while protecting others awarded George Cross",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+      "publishedAt": "2026-12-08T09:36:17.000Z",
+      "summary": "Child A, one of three children recognised for outstanding bravery, is thought to be youngest ever to receive award A girl who sustained life-threatening injuries in the Southport attack while protecting others has been awarded the George Cross, the UK’s highest civilian honour for bravery. The girl, known as Child A, is one of three “extraordinary” children to receive top gallantry awards after showing outstanding bravery while being attacked by a knifeman at a dance class on 29 July 2024. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/08/girl-injured-southport-attack-george-cross-bravery",
+          "publishedAt": "2026-12-08T09:36:17.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 71,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "388f18610fc6981c8d1be621",
+      "isContinuation": false,
+      "titleZh": "南港袭击事件中保护他人的受伤女孩被授予乔治十字勋章",
+      "summaryZh": "在2024年7月的南港袭击事件中，一名女孩因保护他人身受重伤，被授予英国最高平民勇气奖——乔治十字勋章。她是三名获得最高英勇奖章的儿童之一，被认为是该奖项有史以来最年轻的获得者。",
+      "whyImportant": "该奖项表彰了受害者在极端危险情况下的非凡勇气。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e7f822d4c3b3d576",
+      "title": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+      "publishedAt": "2026-12-08T08:30:12.000Z",
+      "summary": "Pakistan confirmed on Tuesday that it had carried out an overnight strike on a site in Afghanistan’s southwest border province of Nimroz, killing “more than three dozen” people. The “precisely targeted” attack caused the deaths of several “high-value targets”, Information Minister Attaullah Tarar said, calling the site a “terrorist planning and facilitation complex”. Afghan authorities said earlier on Tuesday that Pakistan had conducted air strikes on a security post in Nimroz, killing three...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+          "publishedAt": "2026-12-08T08:30:12.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 64,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "a3a8b487c2cc791892bb1f99",
+      "isContinuation": false,
+      "titleZh": "巴基斯坦证实对阿富汗发动空袭，称造成“三十多人”死亡",
+      "summaryZh": "巴基斯坦证实对阿富汗尼姆鲁兹省的一处目标进行了空袭，称击毙了三十多名“高价值目标”。巴方称该地点为恐怖分子策划和协助的综合设施，而阿富汗当局则表示空袭造成了人员伤亡。",
+      "whyImportant": "此次跨境军事行动加剧了巴基斯坦与阿富汗塔利班政府之间的紧张关系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4492aaef22d775fa",
+      "title": "How Malaysia’s central bank warning to BigPay exposes deeper strains across AirAsia brand",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+      "publishedAt": "2026-12-08T10:10:52.000Z",
+      "summary": "A warning by Malaysia’s central bank to troubled fintech firm BigPay after some customers were locked out of their e-wallets for over a week has spotlighted the snowballing challenges faced by businesses associated with the AirAsia brand. On Monday, Bank Negara Malaysia (BNM) told BigPay it should speedily address a disruption stopping some customers from transferring or withdrawing money since December 1. The central bank said it “will take supervisory and enforcement actions where financial...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377305/how-malaysias-central-bank-warning-bigpay-exposes-deeper-strains-across-airasia-brand",
+          "publishedAt": "2026-12-08T10:10:52.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "金融",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "7fcfa0e87092b0f2fd38e75e",
+      "isContinuation": false,
+      "titleZh": "马来西亚央行对BigPay的警告揭示了亚航品牌面临的深层压力",
+      "summaryZh": "马来西亚国家银行因BigPay电子钱包服务中断问题对其发出警告，要求其迅速解决客户无法转账或取款的问题。这一事件凸显了亚航相关业务目前所面临的运营挑战。",
+      "whyImportant": "监管机构的介入反映了亚航生态系统在金融服务领域面临的合规与运营风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b0356c81f9aa257e",
+      "title": "Double-decker bus collision with light goods vehicle in Hong Kong injures more than 10",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
+      "publishedAt": "2026-12-08T09:21:37.000Z",
+      "summary": "At least 10 people have sustained minor injuries after a KMB double-decker bus collided with a light goods vehicle and mounted a concrete barrier at the exit of Hong Kong’s Tseung Kwan O Tunnel. The incident occurred at around 2.37pm on Tuesday along Tseung Kwan O Tunnel Road heading towards Po Lam, just outside the tunnel exit. The crash left at least seven men and three women with minor injuries, including both the bus driver and the driver of the light goods vehicle. Photos and reports from...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
+          "publishedAt": "2026-12-08T09:21:37.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0d06516526f650dd1ff888f6",
+      "isContinuation": false,
+      "titleZh": "香港双层巴士与轻型货车相撞，造成十余人受伤",
+      "summaryZh": "一辆九巴双层巴士在将军澳隧道出口处与一辆轻型货车相撞并冲上路边护栏。事故造成至少10人受轻伤，其中包括两名司机。",
+      "whyImportant": "此次交通事故对香港繁忙交通枢纽的通行造成了影响，并引发了对道路安全的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "34b338f716c6ebe5",
+      "title": "Hong Kong civic groups call for heat action plan, warn against ‘Band-Aid approach’",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377281/hong-kong-civic-groups-call-heat-action-plan-warn-against-band-aid-approach",
+      "publishedAt": "2026-12-08T09:09:21.000Z",
+      "summary": "Eleven civic groups and three experts have urged Hong Kong authorities to adopt a heat action plan before next summer, including an interdepartmental task force and heat maps of high-risk areas for vulnerable residents. Their appeal, made on Tuesday, covers nine policy recommendations and follows earlier criticism that the city’s first five-year plan lacked systematic heat adaptation. “Under the double blow of climate change and a super El Nino, the extreme heat we experienced this year could...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377281/hong-kong-civic-groups-call-heat-action-plan-warn-against-band-aid-approach",
+          "publishedAt": "2026-12-08T09:09:21.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "7d103c0f3af05b233c86c75c",
+      "isContinuation": false,
+      "titleZh": "香港民间团体呼吁制定高温行动计划，警惕“创可贴式”应对措施",
+      "summaryZh": "多个民间团体和专家敦促香港政府在明年夏季前制定全面的高温行动计划，包括建立跨部门工作组和绘制高风险地区热图。他们批评政府现有的五年计划缺乏系统性的气候适应能力。",
+      "whyImportant": "随着极端高温天气频发，社会各界对政府提升城市气候韧性的要求日益迫切。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "2bda359513765688",
+      "title": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+      "publishedAt": "2026-12-08T09:00:07.000Z",
+      "summary": "Taiwan has incorporated drone strikes into its annual eastern defence drills for the first time as the island accelerates efforts to counter a potential amphibious assault by the People’s Liberation Army. The live-fire exercise in Taitung county on Tuesday came as increasingly frequent PLA activities in the western Pacific have transformed the eastern side of the island from what was once considered a relatively secure rear area into a potential frontline. It also followed a series of reported...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+          "publishedAt": "2026-12-08T09:00:07.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b1a0a48c2ae1154a41118225",
+      "isContinuation": false,
+      "titleZh": "台湾在实弹演习中首次引入无人机，应对解放军东部压力",
+      "summaryZh": "台湾首次将无人机打击纳入年度东部防御演习，以应对解放军潜在的两栖攻击。随着解放军在西太平洋活动日益频繁，台湾东部已从相对安全的后方转变为潜在的前线。",
+      "whyImportant": "此举反映了台湾为应对解放军日益增长的军事压力而进行的防御战略调整。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d0bc363362d5b844",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+      "publishedAt": "2026-12-08T08:50:12.000Z",
+      "summary": "More than 3,600 people were ⁠evacuated from a city ⁠in Indonesia’s restive Papua following riots ⁠that left over 60 people dead, an air force spokesperson said, as tensions lingered after the region’s deadliest outbreak of violence in years. Protests turned into riots last week in Indonesia’s easternmost region amid rumours that Papuan students on Sulawesi island had been killed ‌while marking the anniversary of Papua’s 1961 declaration of independence. Rioters torched buildings and vehicles and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+          "publishedAt": "2026-12-08T08:50:12.000Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+          "publishedAt": "2026-12-08T07:51:31.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "df60b75574a7eaddcca207d0",
+      "isContinuation": false,
+      "titleZh": "印尼军方称已从骚乱严重的巴布亚城市撤离超过3600人",
+      "summaryZh": "印尼巴布亚地区发生近年来最严重的暴力事件，导致超过60人死亡。印尼空军表示，目前已从该地区撤离了超过3600名民众。",
+      "whyImportant": "该事件凸显了印尼巴布亚地区长期存在的民族与社会紧张局势。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cdfe0e7e506bdc4f",
+      "title": "Hong Kong temperatures to fall to 16 degrees after record December warmth",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+      "publishedAt": "2026-12-08T10:14:34.000Z",
+      "summary": "Hong Kong temperatures will drop to around 16 degrees Celsius (60.8 Fahrenheit) on Thursday and Friday under the influence of a cold front, following two unusually warm, record-breaking minimum readings in December. The Hong Kong Observatory said on Tuesday that the cold front over the northern part of Guangdong province would move across the coastal areas on Wednesday, bringing increasing showers – heavy at times – and a chance of thunderstorms during the day. “Temperatures will fall...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+          "publishedAt": "2026-12-08T10:14:34.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "突发",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 72,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "920962165c16e8cb9a6de27a",
+      "isContinuation": false,
+      "titleZh": "香港气温将降至16度，此前曾创下12月高温纪录",
+      "summaryZh": "受冷锋影响，香港气温将在周四和周五降至约16摄氏度。此前香港经历了异常温暖的12月，气温多次打破最低温纪录。",
+      "whyImportant": "气温的剧烈波动反映了近期气候异常对城市生活的影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6ebd46bd3102dc6c",
+      "title": "Hong Kong regulator plans platform to close mental health insurance gaps",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+      "publishedAt": "2026-12-08T10:15:53.000Z",
+      "summary": "People with mental health conditions in Hong Kong could gain wider coverage as the city’s insurance regulator plans to create a platform connecting doctors and insurers to close awareness gaps that have suppressed demand for such policies. The Insurance Authority on Tuesday released the report of a study conducted between 2023 and this year, examining mental health insurance coverage in Hong Kong. The study focused on four conditions: anxiety, depression, autism spectrum disorder and attention...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+          "publishedAt": "2026-12-08T10:15:53.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 62,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "617b298cad4b81e415cbafa9",
+      "isContinuation": false,
+      "titleZh": "香港监管机构计划建立平台以弥补心理健康保险缺口",
+      "summaryZh": "香港保险业监管局计划建立一个连接医生与保险公司的平台，旨在解决心理健康保险覆盖不足的问题。该计划重点关注焦虑、抑郁、自闭症谱系障碍和注意力不足过动症等四类病症。",
+      "whyImportant": "此举旨在改善香港心理健康服务的可负担性，填补医疗保险体系中的重要保障空白。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0c0ef9233989a508",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-07T20:59:09.000Z",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T20:59:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点"
+      ],
+      "score": 47,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b67fdba03eb88ea34cb2641f",
+      "isContinuation": false,
+      "titleZh": "白宫动用3亿美元和解资金用于特朗普的华盛顿特区项目",
+      "summaryZh": "副总统万斯表示，这笔资金的使用是为了“造福”美国人民。然而，一些专家对将和解资金用于特定项目提出了质疑。",
+      "whyImportant": "该资金的使用方式引发了关于政府资金分配透明度与合规性的争议。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7e885eda722ded23",
+      "title": "Hong Kong bus fares to increase by up to 9% in 2027 as fuel costs surge",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3377275/hong-kong-bus-fares-increase-9-cent-2027-fuel-costs-surge",
+      "publishedAt": "2026-12-08T08:50:11.000Z",
+      "summary": "Hong Kong authorities have approved franchised bus fare rises of up to 9 per cent from January 2027, noting that soaring diesel prices caused by war in the Middle East and low patronage put substantial financial pressure on the operators. The Chief Executive in Council on Tuesday approved weighted average increases of 9 per cent for Citybus, 7.3 per cent for KMB and 8.5 per cent for New Lantao Bus Company, effective from January 3 next year. It turned down an application from Long Win Bus to...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/transport/article/3377275/hong-kong-bus-fares-increase-9-cent-2027-fuel-costs-surge",
+          "publishedAt": "2026-12-08T08:50:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2b7bfb3b1ce523f5201bcc1c",
+      "isContinuation": false,
+      "titleZh": "受燃油成本飙升影响，香港巴士票价将于2027年上涨最高9%",
+      "summaryZh": "香港政府批准专营巴士公司自2027年1月起上调票价，涨幅最高达9%。此举旨在应对中东局势导致的柴油价格上涨及客流量不足带来的财务压力。",
+      "whyImportant": "此次票价调整将直接增加香港市民的日常通勤成本。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cb4531b614a65565",
+      "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+      "publishedAt": "2026-12-08T08:05:41.000Z",
+      "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email, free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural engineers determine whether chainsaw wounds have left the 36-metre giant too unstable to remain standing. Western Australian police say they continue to investigate last month’s chainsaw attack on the jarrah tree in Wellington national park, about 150km south of Perth. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+          "publishedAt": "2026-12-08T08:05:41.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
         "突发"
       ],
-      "fingerprint": "e3475779609867cc8f67da51",
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0030e8b133c3df2b0f7f339c",
       "isContinuation": false,
-      "titleZh": "致命冲突阻碍刚果民主共和国的埃博拉疫情应对工作",
-      "summaryZh": "世界卫生组织表示，刚果民主共和国东部的暴力冲突升级，导致两名援助车队司机在袭击中丧生。安全局势恶化已严重干扰了当地针对埃博拉病毒的防控工作。",
-      "whyImportant": "地区冲突不仅造成人道主义危机，还直接威胁到公共卫生安全，阻碍了国际社会的防疫努力。",
+      "titleZh": "西澳遭破坏的“国王贾拉”树存活，但因倒塌风险面临砍伐可能",
+      "summaryZh": "西澳大利亚州一棵500年树龄的贾拉树此前遭电锯破坏，目前结构工程师正在评估其稳定性。若评估显示受损严重，这棵36米高的古树可能面临被砍伐的命运。",
+      "whyImportant": "该事件引发了公众对保护自然遗产及严惩环境破坏行为的广泛关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f30154dd7804d14",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "publishedAt": "2026-12-08T06:37:18.000Z",
+      "summary": "Australian police charged a man with allegedly gathering information for Beijing’s spy agency on Tuesday, saying he had sought details on pro-Hong Kong democracy activists, religious leaders and government officials. The man, 40, was arrested in Sydney’s central business district and charged with intentional foreign interference and knowingly supporting a foreign intelligence agency, court documents show. Those crimes are punishable by up to 20 years and 15 years in prison in Australia. An...",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+          "publishedAt": "2026-12-08T06:37:18.000Z"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+          "publishedAt": "2026-12-08T02:17:51.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点"
+      ],
+      "score": 60,
+      "topic": "technology-energy",
+      "topicName": "科技、能源与产业",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "8cd1a5bce3ab935158ccbdf1",
+      "isContinuation": false,
+      "titleZh": "一名澳大利亚男子因涉嫌为中国从事间谍活动被捕",
+      "summaryZh": "澳大利亚警方逮捕了一名40岁男子，指控其为中国情报机构搜集有关香港民主活动人士、宗教领袖及政府官员的信息。该男子面临外国干预及支持外国情报机构的指控，最高可判处20年监禁。",
+      "whyImportant": "此案凸显了澳大利亚在应对外国干预及维护国家安全方面的严厉立场。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
