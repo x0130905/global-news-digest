@@ -1,132 +1,368 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T11:15:19.648Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:00:15.619Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "climate-safety",
-    "name": "气候、环境与公共安全",
-    "description": "追踪极端天气、灾害、公共卫生与环境政策",
-    "query": "climate environment disaster public safety health emergency",
+    "slug": "china",
+    "name": "中国与世界",
+    "description": "关注中国经济、外交、安全、产业链与海外利益",
+    "query": "China economy diplomacy security trade",
     "keywords": [
-      "climate",
-      "environment",
-      "wildfire",
-      "flood",
-      "disaster",
-      "health emergency",
-      "气候",
-      "环境",
-      "山火",
-      "洪水",
-      "灾害",
-      "公共安全"
+      "china",
+      "chinese",
+      "beijing",
+      "中国",
+      "北京",
+      "中美",
+      "人民币",
+      "产业链"
     ],
-    "accent": "#84cc16"
+    "accent": "#ef4444"
   },
-  "overview": "今日专题“气候、环境与公共安全”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“中国与世界”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "f610d1c572f9530b",
-      "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
+      "id": "285572ce098d35ba",
+      "title": "What does China want to achieve at Trump's G20 summit?",
+      "source": "DW",
+      "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-11T13:29:00.000Z",
+      "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T13:29:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "外交",
+        "经济",
+        "专题·中国与世界"
+      ],
+      "score": 75,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "b73548583a0bd875ae9b4a1d",
+      "isContinuation": false,
+      "titleZh": "中国希望在特朗普主持的G20峰会上实现什么目标？",
+      "summaryZh": "下周在迈阿密举行的G20峰会上，中国将拥有一个重要平台来阐述其对全球经济秩序未来的愿景。此次峰会为中国展示其国际经济主张提供了契机。",
+      "whyImportant": "这标志着中国正积极寻求在全球经济治理中发挥更具影响力的作用。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "93d0c999f8e758a5",
+      "title": "Geologists now believe China’s rare earth reserves are ‘enough to last thousands of years’",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-      "publishedAt": "2026-12-09T10:11:09.000Z",
-      "summary": "Asian-American celebrities like Eileen Gu and Lucy Liu have faced mounting calls to speak out over the killing of a Chinese chef in New York, as internet users urge them to demand justice. On the Instagram account of Eileen Gu, a three-time Olympic gold medallist freestyle skier whose mother is Chinese, her latest post drew a flood of comments calling on her to respond to the tragedy of Jacky Liang Jiecai, who died on Friday, nine days after a preteen and two teenagers attacked him on a subway...",
+      "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+      "publishedAt": "2026-12-11T14:00:09.000Z",
+      "summary": "Kenya has named a US-led consortium its preferred bidder for the Mrima Hill rare earth project, after two shortlisted Chinese companies withdrew from the bidding. Preliminary estimates put the overall deposits at more than 105 million tonnes, including both niobium and rare earth mineralisation, potentially worth up to 8.18 trillion Kenyan shillings (about US$63 billion). Australian miner RareX challenged the November 19 announcement, which resulted in the tender process being suspended over...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-          "publishedAt": "2026-12-09T10:11:09.000Z"
+          "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+          "publishedAt": "2026-12-11T14:00:09.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "美国重点",
-        "突发",
-        "环境",
-        "国际组织",
-        "专题·气候、环境与公共安全"
+        "专题·中国与世界"
       ],
-      "score": 86,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 67,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": true,
       "topicKeywords": [
-        "flood",
-        "环境"
+        "china",
+        "chinese",
+        "中国"
       ],
-      "fingerprint": "0d5a812f7a6a493f1153fd83",
+      "fingerprint": "ace530053e642b41d9964742",
       "isContinuation": false,
-      "titleZh": "亚裔明星面临为纽约华裔厨师梁杰才遇害案发声的压力",
-      "summaryZh": "谷爱凌和刘玉玲等亚裔名人因未就华裔厨师梁杰才在纽约地铁遇袭身亡一事发声，遭到网民的强烈批评。公众呼吁这些具有影响力的亚裔公众人物应站出来要求正义。",
-      "whyImportant": "此事件反映了公众对亚裔名人利用其社会影响力关注种族相关暴力事件的期待。",
+      "titleZh": "地质学家认为中国的稀土储量“足以维持数千年”",
+      "summaryZh": "肯尼亚已将一个美国财团选为米里马山稀土项目的首选竞标者，此前两家入围的中国公司退出了竞标。该项目涉及的矿产资源估值高达630亿美元，但目前因澳大利亚矿企的挑战导致招标程序暂停。",
+      "whyImportant": "该项目招标的变动凸显了全球稀土资源开发中的地缘政治竞争与商业复杂性。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "17a146790a3af132",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "publishedAt": "2026-12-09T06:00:02.000Z",
-      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down, with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands. Continue reading...",
+      "id": "cbb10245ea17fd0a",
+      "title": "HKEX launches consultation on merging GEM with main board",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+      "publishedAt": "2026-12-11T09:12:21.000Z",
+      "summary": "The GEM board is a step closer to being merged with the main board of Hong Kong Exchanges and Clearing (HKEX), after the bourse operator on Friday issued a consultation paper on a proposal to do so. The official announcement confirms the South China Morning Post’s exclusive report in August that HKEX was exploring merging the GEM – the second board of the city’s stock market – with the main board by creating a new listing chapter, 18D. The consultation will last until February 12. “Our proposals...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-          "publishedAt": "2026-12-09T06:00:02.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+          "publishedAt": "2026-12-11T09:12:21.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "军事与安全",
-        "环境",
-        "专题·气候、环境与公共安全"
+        "中国重点",
+        "金融",
+        "专题·中国与世界"
       ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": true,
       "topicKeywords": [
-        "climate",
-        "环境"
+        "china",
+        "中国"
       ],
-      "fingerprint": "d266d80ab657f1761e247f92",
+      "fingerprint": "454bbf5e9667629cc90cf6ce",
       "isContinuation": false,
-      "titleZh": "冰岛气候部长称大西洋重要洋流崩溃是“生存威胁”",
-      "summaryZh": "冰岛气候部长警告称，大西洋经向翻转环流（Amoc）的崩溃将对西欧造成灾难性影响，呼吁各国政府严肃对待这一风险。若该洋流停止，西欧冬季将面临严寒，严重威胁人类依赖的生存环境。",
-      "whyImportant": "这一气候风险警告强调了全球海洋环流变化对区域气候稳定性的潜在毁灭性影响。",
+      "titleZh": "港交所就创业板（GEM）与主板合并事宜展开咨询",
+      "summaryZh": "港交所已发布咨询文件，提议将创业板（GEM）与主板合并，并设立新的18D上市章节。此次咨询期将持续至明年2月12日。",
+      "whyImportant": "此举旨在优化香港资本市场的上市结构，提升市场整体效率。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "02d8c28934e54fc5",
+      "title": "Minor day procedures test Hong Kong firms’ ability to fund staff medical insurance",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+      "publishedAt": "2026-12-11T10:26:43.000Z",
+      "summary": "Hong Kong workers are making more inpatient claims on their medical insurance, driven by a rise in minor day procedures, according to an index released on Friday, with researchers warning that the trend raises long-term cost pressure for employers. The Hong Kong Employee Health Insurance Index was compiled by the College of Professional and Continuing Education of Polytechnic University (PolyU) and corporate employee benefits consultant GUM. It also showed an increase in outpatient expenses from...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+          "publishedAt": "2026-12-11T10:26:43.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "912dc6099e8a78403940498c",
+      "isContinuation": false,
+      "titleZh": "小型日间手术测试香港企业资助员工医疗保险的能力",
+      "summaryZh": "根据最新指数，香港员工因小型日间手术增加而提交的住院索赔有所上升。研究人员警告称，这一趋势将给雇主带来长期的医疗保险成本压力。",
+      "whyImportant": "医疗成本的上升可能迫使香港企业重新评估其员工福利政策和财务预算。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "05dd0cb198974887",
+      "title": "Pacific power play? China gifts drones to Tonga police days after Japan FM’s visit",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+      "publishedAt": "2026-12-11T08:51:36.000Z",
+      "summary": "China has formally handed over a batch of surveillance drones and other law enforcement gear to Tonga amid an intensifying geopolitical power rivalry in the South Pacific. The uncrewed aerial vehicles and Raman spectrometers – devices that shine laser light to identify unknown substances such as narcotics or explosives without opening packages – were delivered on Thursday. The handover came days after Japanese Foreign Minister Toshimitsu Motegi visited Tonga and pledged to deepen cooperation...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+          "publishedAt": "2026-12-11T08:51:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "外交",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "1b60a4c5e17f85c2481304e6",
+      "isContinuation": false,
+      "titleZh": "太平洋权力博弈？中国在日本外相访问几天后向汤加警方赠送无人机",
+      "summaryZh": "中国向汤加移交了一批监视无人机及执法设备，以加强当地执法能力。此次移交发生在日本外相访问汤加并承诺深化合作的几天之后。",
+      "whyImportant": "此举凸显了中国与日本在南太平洋地区日益激烈的地缘政治影响力竞争。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4f8152dd28620917",
+      "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+      "publishedAt": "2026-12-11T11:22:12.000Z",
+      "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads from AI technology into a wider range of sectors, according to UBS. The Swiss bank expects IPOs in Hong Kong to raise HK$300 billion to HK$350 billion in 2027, slightly below the roughly HK$419 billion raised this year, but enough to keep the city among the world’s top three listing venues. “There may not be as many mega-sized IPOs next year as there were this year,” said John...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+          "publishedAt": "2026-12-11T11:22:12.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "科技",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "e781b9f3d6871bacdc66bff0",
+      "isContinuation": false,
+      "titleZh": "瑞银：随着投资者探索人工智能以外领域，香港IPO市场在2027年将保持稳定",
+      "summaryZh": "瑞银预计2027年香港IPO募资额将在3000亿至3500亿港元之间。尽管大型IPO数量可能减少，但投资者对人工智能以外行业的兴趣增加将支撑市场表现。",
+      "whyImportant": "这表明香港作为全球主要上市地的地位在多元化投资趋势下依然稳固。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6e962276fd1f2e0a",
+      "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+      "publishedAt": "2026-12-11T11:21:13.000Z",
+      "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) has signed a licensing agreement with the London Bullion Market Association (LBMA) to use its Good Delivery List, according to the city’s Financial Services and the Treasury Bureau (FSTB). The LBMA...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+          "publishedAt": "2026-12-11T11:21:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "22650505fb2836370f873c54",
+      "isContinuation": false,
+      "titleZh": "香港采用伦敦金银市场标准，加速打造全球黄金枢纽",
+      "summaryZh": "香港贵金属中央结算有限公司已与伦敦金银市场协会（LBMA）签署许可协议，将使用其认可的精炼商名单来管理香港的注册系统。此举旨在将国际标准融入本地基础设施，推动香港成为全球黄金交易中心。",
+      "whyImportant": "通过对接国际标准，香港正进一步提升其在全球贵金属市场中的竞争力和影响力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "324bfdd005882eca",
+      "title": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+      "publishedAt": "2026-12-11T13:00:14.000Z",
+      "summary": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:00:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "da3eae3f8cdf756e785eb4b2",
+      "isContinuation": false,
+      "titleZh": "中国展示武装人形机器人：它们会是未来的士兵吗？",
+      "summaryZh": "中国在本周的航展上展示了武装人形机器人。此外，还展出了升级版的反潜飞机以及新型无人机武器和作战能力。",
+      "whyImportant": "此举展示了中国在军事自动化和无人作战技术领域的快速发展。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "7fb2c6b91b924c6a",
-      "title": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-      "publishedAt": "2026-12-09T11:05:06.000Z",
-      "summary": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can tr",
+      "id": "f93a781746e16819",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-          "publishedAt": "2026-12-09T11:05:06.000Z"
+          "source": "联合国新闻",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "publishedAt": "2026-12-11T12:00:00.000Z"
         }
       ],
       "sourceCount": 1,
@@ -136,113 +372,36 @@
       "tags": [
         "全球焦点",
         "突发",
-        "金融",
-        "军事与安全"
-      ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fdc7955ab4903b1bf0489796",
-      "isContinuation": false,
-      "titleZh": "英国安全大臣称伊朗“极有可能”是针对英国公司夏季网络攻击的幕后黑手",
-      "summaryZh": "英国政府正通过一项包含40多项措施的网络计划来应对外部威胁。与此同时，英国改革党提出了旨在强化“硬脱欧”立场的十项准则。",
-      "whyImportant": "此事件凸显了英国在应对地缘政治网络威胁方面的紧迫性，以及国内政治对脱欧政策的持续争论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5ce8697c09ea131a",
-      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-      "publishedAt": "2026-12-09T11:00:37.000Z",
-      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état, attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-          "publishedAt": "2026-12-09T11:00:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
+        "公共安全",
         "国际组织"
       ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 71,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "99b69dc47ed7cc4f01da6aee",
+      "fingerprint": "00f1daa0bc0a9330ae9d07ca",
       "isContinuation": false,
-      "titleZh": "苏丹前总理呼吁国际社会防止苏丹沦为“比索马里更糟糕”的失败国家",
-      "summaryZh": "苏丹前总理阿卜杜拉·哈姆多克警告称，苏丹正面临国家崩溃的风险，这将对全球安全构成严重威胁。他批评冲突各方无视民众生命，并认为当前谈论和平无异于背叛。",
-      "whyImportant": "苏丹局势的恶化可能引发大规模人道主义危机，并对区域及全球安全稳定产生深远影响。",
+      "titleZh": "乌克兰：世界卫生组织在伤亡人数激增之际运送创伤急救包",
+      "summaryZh": "鉴于俄罗斯对乌克兰平民的袭击增加，世界卫生组织于周五向关键医疗机构运送了超过1100套紧急手术包。这些物资旨在帮助医疗设施应对大规模伤亡事件中的伤员救治。",
+      "whyImportant": "此举反映了乌克兰境内人道主义危机加剧，医疗资源需求迫切。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "5ce362631e00a21a",
-      "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-      "publishedAt": "2026-12-09T10:33:41.000Z",
-      "summary": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-          "publishedAt": "2026-12-09T10:33:41.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e527a94d21d9f1e408a4cf64",
-      "isContinuation": false,
-      "titleZh": "沙特阿拉伯王国塔在胡塞武装袭击后受损",
-      "summaryZh": "也门胡塞武装在夜间发动导弹袭击，导致沙特首都利雅得的地标性建筑王国塔受损。",
-      "whyImportant": "此次袭击标志着地区冲突的升级，对沙特境内的关键基础设施安全构成了直接威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6a1a50f2d4c25553",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "id": "ca9a7cd206d450f4",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:49:37.000Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T14:22:47.000Z",
+      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T09:49:37.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T14:22:47.000Z"
         }
       ],
       "sourceCount": 1,
@@ -252,36 +411,35 @@
       "tags": [
         "全球焦点",
         "突发",
-        "军事与安全",
-        "科技"
+        "军事与安全"
       ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 67,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "cfb0ed5efadb61dc675d8df8",
+      "fingerprint": "3bc24a88a3455d54b322530b",
       "isContinuation": false,
-      "titleZh": "Anthropic试图阻止Claude AI被用于破解安全系统",
-      "summaryZh": "由于担心人工智能被滥用于网络攻击，科技巨头们正敦促各组织加强网络安全防御措施。Anthropic公司正采取行动限制其AI模型在破解安全系统方面的应用。",
-      "whyImportant": "随着AI技术的发展，如何防范其被恶意利用已成为全球网络安全领域的核心议题。",
+      "titleZh": "基辅市中心发生汽车炸弹袭击，三名乌克兰高级军事官员丧生",
+      "summaryZh": "准将谢尔希·西尔琴科在基辅的一系列致命袭击中遇害。他是过去12年来在乌克兰遇袭身亡的最高级别军官。",
+      "whyImportant": "高级将领遇刺标志着乌克兰安全局势的严重恶化，可能对军事指挥体系产生影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7b9833ba1f2841a5",
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "id": "5a4dfcf8f6c731c1",
+      "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "publishedAt": "2026-12-09T10:56:29.000Z",
-      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses, in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday, and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "publishedAt": "2026-12-11T14:36:59.000Z",
+      "summary": "Serhiy Sirchenko, deputy commander of ground operations in northern Ukraine, thought to be among four dead Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "publishedAt": "2026-12-09T10:56:29.000Z"
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "publishedAt": "2026-12-11T14:36:59.000Z"
         }
       ],
       "sourceCount": 1,
@@ -290,39 +448,74 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "外交",
-        "军事与安全",
-        "能源",
-        "持续关注"
+        "突发",
+        "军事与安全"
       ],
-      "score": 65,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "9c239c5f51ecc15f9bb1acde",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "伊朗关闭政府机构和企业以节省燃料，战争导致能源供应紧张",
-      "summaryZh": "伊朗下令全国范围内的政府机构和企业临时关闭，以应对战争和制裁导致的能源短缺。预计今年冬季还将采取更多紧急措施来节约燃料。",
-      "whyImportant": "能源供应危机反映了伊朗在长期制裁和地区冲突压力下，国内经济与民生保障面临的严峻挑战。",
+      "fingerprint": "2fd05f6712236fd5a271a446",
+      "isContinuation": false,
+      "titleZh": "消息称乌克兰高级将领在基辅汽车爆炸中丧生",
+      "summaryZh": "乌克兰北部地面行动副指挥官谢尔希·西尔琴科被认为在基辅市中心的汽车爆炸中遇难，事件共造成四人死亡。乌克兰检察总长办公室已将此案定性为恐怖袭击，并由乌克兰安全局展开调查。",
+      "whyImportant": "该事件被定性为恐怖袭击，凸显了乌克兰首都当前面临的安全威胁和内部动荡。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "20e124ebaabce816",
-      "title": "NAB internet banking partially restored after customers locked out of online accounts",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-      "publishedAt": "2026-12-09T07:13:24.000Z",
-      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially restored after an outage lasting more than four hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
-      "language": "",
-      "region": "international",
+      "id": "629a5c391ff77838",
+      "title": "How strong is Hamas in Gaza after years of war?",
+      "source": "DW",
+      "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-11T13:57:00.000Z",
+      "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
+      "language": "en",
+      "region": "europe",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-          "publishedAt": "2026-12-09T07:13:24.000Z"
+          "source": "DW",
+          "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T13:57:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "dc9317fa8cdd39ec19365c2c",
+      "isContinuation": false,
+      "titleZh": "多年战争后，哈马斯在加沙的实力如何？",
+      "summaryZh": "在10月7日袭击事件发生三年多后，哈马斯损失了大部分军事领导层并遭受重创。尽管如此，该组织目前仍持有武装并控制着加沙的部分地区。",
+      "whyImportant": "这表明尽管遭受长期军事打击，哈马斯在加沙地带仍具备一定的生存能力和影响力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "42f81f969b7814ec",
+      "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+      "publishedAt": "2026-12-11T13:24:53.000Z",
+      "summary": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:24:53.000Z"
         }
       ],
       "sourceCount": 1,
@@ -334,33 +527,33 @@
         "突发",
         "金融"
       ],
-      "score": 64,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "08cfc1a4c6a6dff9d8f6b613",
+      "fingerprint": "fb2540e8a1d44618201d2c80",
       "isContinuation": false,
-      "titleZh": "澳大利亚国民银行（NAB）在客户无法登录账户后部分恢复网银服务",
-      "summaryZh": "澳大利亚国民银行的在线银行服务在中断超过四小时后已部分恢复。此前大量用户报告无法访问其账户，导致金融服务受到影响。",
-      "whyImportant": "此次大规模技术故障引发了公众对数字银行系统可靠性及金融服务连续性的关注。",
+      "titleZh": "以色列在加沙和西岸发动致命袭击，艾森科特上台",
+      "summaryZh": "以色列持续的军事行动造成了人员伤亡。外界普遍担忧，以色列领导层的更迭不太可能改善当地的局势。",
+      "whyImportant": "该报道反映了以色列新政府上台后，巴以冲突并未出现缓和迹象。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "752eb0b78ffd01f2",
-      "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "publishedAt": "2026-12-09T11:00:38.000Z",
-      "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center. Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo, a Guardian investigation found. Continue reading...",
+      "id": "a3b6fbcf9fb470d0",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:20:40.000Z",
+      "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-          "publishedAt": "2026-12-09T11:00:38.000Z"
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T12:20:40.000Z"
         }
       ],
       "sourceCount": 1,
@@ -369,36 +562,36 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "外交",
+        "突发",
         "军事与安全"
       ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "b82d5e5ccef1004fbc6c91fa",
+      "fingerprint": "68c149d4c5839409a2cfc67a",
       "isContinuation": false,
-      "titleZh": "哈佛大学称被指为叛军制作“宣传品”的经理已离职",
-      "summaryZh": "哈佛大学一名经理被指长期利用社交媒体支持受卢旺达支持的M23叛军，该组织被控在刚果民主共和国犯下战争罪。目前校方确认该员工已不再任职。",
-      "whyImportant": "此事件引发了关于学术机构员工言论自由边界及其与争议性政治组织关联的伦理讨论。",
+      "titleZh": "“没有警报，没有警告”：基辅汽车炸弹袭击现场",
+      "summaryZh": "BBC记者丹·约翰逊在基辅报道汽车爆炸事件时，当地官员下令所有人立即寻找掩体。现场情况显示袭击发生得非常突然。",
+      "whyImportant": "现场报道揭示了基辅居民在袭击发生时面临的突发危险和恐慌情绪。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ea8d32448465a86b",
-      "title": "China self-taught mechanic builds 63 ‘robot sons’ that can paint, climb walls, pull rickshaws",
+      "id": "02d8c28934e54fc5",
+      "title": "Minor day procedures test Hong Kong firms’ ability to fund staff medical insurance",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws",
-      "publishedAt": "2026-12-09T10:00:07.000Z",
-      "summary": "A man from northern China has earned the nickname “Robot Dad” for handcrafting 63 robots, whom he affectionately calls his “sons.” Wu Yulu, 64, is a farmer living in Beijing. He has only a primary-school education and, with his wife, two sons. Wu’s fascination with mechanics began in primary school, when he broke open a discarded lock to study how it worked. He soon learned to make a master key. To escape gruelling farm chores, he later converted his father’s old bicycle into a mechanical seed...",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+      "publishedAt": "2026-12-11T10:26:43.000Z",
+      "summary": "Hong Kong workers are making more inpatient claims on their medical insurance, driven by a rise in minor day procedures, according to an index released on Friday, with researchers warning that the trend raises long-term cost pressure for employers. The Hong Kong Employee Health Insurance Index was compiled by the College of Professional and Continuing Education of Polytechnic University (PolyU) and corporate employee benefits consultant GUM. It also showed an increase in outpatient expenses from...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws",
-          "publishedAt": "2026-12-09T10:00:07.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+          "publishedAt": "2026-12-11T10:26:43.000Z"
         }
       ],
       "sourceCount": 1,
@@ -407,243 +600,246 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "国际组织"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "788d0ca58e813608eb7f62bd",
-      "isContinuation": false,
-      "titleZh": "中国自学成才的机械师制造了63个能绘画、爬墙和拉人力车的“机器人儿子”",
-      "summaryZh": "北京一名64岁的农民吴玉禄凭借对机械的热爱，手工制作了63个功能各异的机器人。他因这些发明被亲切地称为“机器人爸爸”。",
-      "whyImportant": "这一故事展现了民间创新精神，并在社交媒体上引发了对个人创造力与技术热情的广泛关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cbc6a0530bfb3e6b",
-      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:31:05.000Z",
-      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T09:31:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9965adbe784125954ce45a34",
-      "isContinuation": false,
-      "titleZh": "追踪俄罗斯对乌克兰最致命袭击之一的受害者",
-      "summaryZh": "BBC记者莎拉·雷恩斯福德追踪了在俄罗斯对乌克兰最致命袭击之一中丧生者的故事。报道旨在还原这些受害者的生平与遭遇。",
-      "whyImportant": "该报道通过个体视角揭示了战争给平民带来的深重灾难。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "17a146790a3af132",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "publishedAt": "2026-12-09T06:00:02.000Z",
-      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down, with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-          "publishedAt": "2026-12-09T06:00:02.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
         "军事与安全",
-        "环境",
-        "专题·气候、环境与公共安全"
+        "专题·中国与世界"
       ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": true,
       "topicKeywords": [
-        "climate",
-        "环境"
+        "中国"
       ],
-      "fingerprint": "d266d80ab657f1761e247f92",
+      "fingerprint": "912dc6099e8a78403940498c",
       "isContinuation": false,
-      "titleZh": "冰岛气候部长称大西洋重要洋流崩溃是“生存威胁”",
-      "summaryZh": "冰岛气候部长警告称，大西洋经向翻转环流（Amoc）的崩溃将对西欧造成灾难性影响，呼吁各国政府严肃对待这一风险。若该洋流停止，西欧冬季将面临严寒，严重威胁人类依赖的生存环境。",
-      "whyImportant": "这一气候风险警告强调了全球海洋环流变化对区域气候稳定性的潜在毁灭性影响。",
+      "titleZh": "小型日间手术测试香港企业资助员工医疗保险的能力",
+      "summaryZh": "根据最新指数，香港员工因小型日间手术增加而提交的住院索赔有所上升。研究人员警告称，这一趋势将给雇主带来长期的医疗保险成本压力。",
+      "whyImportant": "医疗成本的上升可能迫使香港企业重新评估其员工福利政策和财务预算。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "05dd0cb198974887",
+      "title": "Pacific power play? China gifts drones to Tonga police days after Japan FM’s visit",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+      "publishedAt": "2026-12-11T08:51:36.000Z",
+      "summary": "China has formally handed over a batch of surveillance drones and other law enforcement gear to Tonga amid an intensifying geopolitical power rivalry in the South Pacific. The uncrewed aerial vehicles and Raman spectrometers – devices that shine laser light to identify unknown substances such as narcotics or explosives without opening packages – were delivered on Thursday. The handover came days after Japanese Foreign Minister Toshimitsu Motegi visited Tonga and pledged to deepen cooperation...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+          "publishedAt": "2026-12-11T08:51:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "外交",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "1b60a4c5e17f85c2481304e6",
+      "isContinuation": false,
+      "titleZh": "太平洋权力博弈？中国在日本外相访问几天后向汤加警方赠送无人机",
+      "summaryZh": "中国向汤加移交了一批监视无人机及执法设备，以加强当地执法能力。此次移交发生在日本外相访问汤加并承诺深化合作的几天之后。",
+      "whyImportant": "此举凸显了中国与日本在南太平洋地区日益激烈的地缘政治影响力竞争。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "324bfdd005882eca",
+      "title": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+      "publishedAt": "2026-12-11T13:00:14.000Z",
+      "summary": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:00:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "da3eae3f8cdf756e785eb4b2",
+      "isContinuation": false,
+      "titleZh": "中国展示武装人形机器人：它们会是未来的士兵吗？",
+      "summaryZh": "中国在本周的航展上展示了武装人形机器人。此外，还展出了升级版的反潜飞机以及新型无人机武器和作战能力。",
+      "whyImportant": "此举展示了中国在军事自动化和无人作战技术领域的快速发展。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "02900ca74ee86fc0",
+      "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+      "publishedAt": "2026-12-11T13:00:13.000Z",
+      "summary": "Former US president Barack Obama has come under fire from Chinese social media users for not publicly commenting on the murder of chef Jacky Liang Jiecai in New York, with some accusing him of applying double standards to racial injustice. The backlash intensified after Obama shared his annual list of favourite films, books and music of the year on social media on Wednesday, with comments flooding in questioning why he had not addressed the death of the 42-year-old on the New York subway. Three...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+          "publishedAt": "2026-12-11T13:00:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "科技",
+        "环境",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "chinese",
+        "中国"
+      ],
+      "fingerprint": "9318e6bf3daa97a5bad10034",
+      "isContinuation": false,
+      "titleZh": "中国社交媒体批评奥巴马对梁杰才遇害事件保持沉默",
+      "summaryZh": "美国前总统奥巴马因未就纽约华裔厨师梁杰才遇害一事公开发声，遭到中国社交媒体用户的猛烈抨击。网友质疑其在种族不公问题上存在双重标准，尤其是在他发布年度个人喜好清单后，批评声浪进一步高涨。",
+      "whyImportant": "该事件反映了中国公众对海外华裔安全问题的关注以及对美国政治人物言行的舆论监督。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "f610d1c572f9530b",
-      "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-      "publishedAt": "2026-12-09T10:11:09.000Z",
-      "summary": "Asian-American celebrities like Eileen Gu and Lucy Liu have faced mounting calls to speak out over the killing of a Chinese chef in New York, as internet users urge them to demand justice. On the Instagram account of Eileen Gu, a three-time Olympic gold medallist freestyle skier whose mother is Chinese, her latest post drew a flood of comments calling on her to respond to the tragedy of Jacky Liang Jiecai, who died on Friday, nine days after a preteen and two teenagers attacked him on a subway...",
-      "language": "",
-      "region": "china",
+      "id": "285572ce098d35ba",
+      "title": "What does China want to achieve at Trump's G20 summit?",
+      "source": "DW",
+      "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-11T13:29:00.000Z",
+      "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+      "language": "en",
+      "region": "europe",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-          "publishedAt": "2026-12-09T10:11:09.000Z"
+          "source": "DW",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T13:29:00.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "突发",
-        "环境",
-        "国际组织",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 86,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "flood",
-        "环境"
-      ],
-      "fingerprint": "0d5a812f7a6a493f1153fd83",
-      "isContinuation": false,
-      "titleZh": "亚裔明星面临为纽约华裔厨师梁杰才遇害案发声的压力",
-      "summaryZh": "谷爱凌和刘玉玲等亚裔名人因未就华裔厨师梁杰才在纽约地铁遇袭身亡一事发声，遭到网民的强烈批评。公众呼吁这些具有影响力的亚裔公众人物应站出来要求正义。",
-      "whyImportant": "此事件反映了公众对亚裔名人利用其社会影响力关注种族相关暴力事件的期待。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "082a8956c848118d",
-      "title": "Death of Chinese chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora",
-      "publishedAt": "2026-12-09T11:00:11.000Z",
-      "summary": "After the death of Chinese chef Jacky Liang Jiecai, his hometown, a small southern city that many Chinese have not heard of, has come into the spotlight. Liang, who died after being attacked on the New York subway, hailed from Jinzhi village in the city of Enping, where more than half the population has emigrated overseas. Liang worked in Venezuela before moving to the United States in 2022. In 2025, there were 627,700 people originally from Enping in more than 110 countries, according to...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora",
-          "publishedAt": "2026-12-09T11:00:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "突发",
-        "科技",
-        "国际组织"
-      ],
-      "score": 78,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f353a6449d888b2c9174f428",
-      "isContinuation": false,
-      "titleZh": "华裔厨师梁杰才之死将焦点引向恩平的海外侨民群体",
-      "summaryZh": "在纽约地铁遇袭身亡的华裔厨师梁杰才来自广东恩平，该市以庞大的海外侨民群体著称。梁杰才的经历折射出恩平人遍布全球的移民背景，引发了对海外华人安全与生存状况的关注。",
-      "whyImportant": "该报道揭示了中国侨乡人口流动的历史背景及其在海外面临的社会风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "89f5dc8646885f03",
-      "title": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
-      "publishedAt": "2026-12-09T09:57:41.000Z",
-      "summary": "North Korea fired multiple short-range ballistic missiles towards the sea on Wednesday, Seoul’s military said, days after the nuclear-armed country’s leader wrapped up his first full-fledged state visit to China. North Korean leader Kim Jong-un returned home last week after a red-carpet welcome to China that Pyongyang’s official media said put relations on a “higher stage”. Some analysts have suggested that the trip may help China play a role as an intermediary between Kim and US President...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
-          "publishedAt": "2026-12-09T09:57:41.000Z"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-          "publishedAt": "2026-12-09T07:43:46.000Z"
-        }
-      ],
-      "sourceCount": 2,
       "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全",
-        "能源"
+        "外交",
+        "经济",
+        "专题·中国与世界"
       ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "66cebe57b6991bd74e5f3a41",
+      "score": 75,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "b73548583a0bd875ae9b4a1d",
       "isContinuation": false,
-      "titleZh": "首尔称朝鲜向东海发射多枚弹道导弹",
-      "summaryZh": "韩国军方表示，朝鲜在金正恩结束对华国事访问后，向海域发射了多枚短程弹道导弹。分析人士认为，金正恩此次访华旨在提升双边关系，并可能寻求中国在朝美关系中发挥调解作用。",
-      "whyImportant": "朝鲜的导弹活动再次加剧了朝鲜半岛的紧张局势，并引发了对地区安全格局的关注。",
+      "titleZh": "中国希望在特朗普主持的G20峰会上实现什么目标？",
+      "summaryZh": "下周在迈阿密举行的G20峰会上，中国将拥有一个重要平台来阐述其对全球经济秩序未来的愿景。此次峰会为中国展示其国际经济主张提供了契机。",
+      "whyImportant": "这标志着中国正积极寻求在全球经济治理中发挥更具影响力的作用。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "b85ba030e594396f",
-      "title": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
+      "id": "93d0c999f8e758a5",
+      "title": "Geologists now believe China’s rare earth reserves are ‘enough to last thousands of years’",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-      "publishedAt": "2026-12-09T10:00:11.000Z",
-      "summary": "Tesla posted a sharp rebound in its deliveries to Chinese customers last month, easing concerns about a potential downward spiral facing the US carmaker in the world’s largest electric vehicle (EV) market. The company’s Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last month, more than six times its deliveries of 8,817 units in October, data from the China Passenger Car Association (CPCA) showed. But the sales volume represented a 25.4 per cent year-on-year drop. The...",
+      "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+      "publishedAt": "2026-12-11T14:00:09.000Z",
+      "summary": "Kenya has named a US-led consortium its preferred bidder for the Mrima Hill rare earth project, after two shortlisted Chinese companies withdrew from the bidding. Preliminary estimates put the overall deposits at more than 105 million tonnes, including both niobium and rare earth mineralisation, potentially worth up to 8.18 trillion Kenyan shillings (about US$63 billion). Australian miner RareX challenged the November 19 announcement, which resulted in the tender process being suspended over...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-          "publishedAt": "2026-12-09T10:00:11.000Z"
+          "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+          "publishedAt": "2026-12-11T14:00:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "专题·中国与世界"
+      ],
+      "score": 67,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "chinese",
+        "中国"
+      ],
+      "fingerprint": "ace530053e642b41d9964742",
+      "isContinuation": false,
+      "titleZh": "地质学家认为中国的稀土储量“足以维持数千年”",
+      "summaryZh": "肯尼亚已将一个美国财团选为米里马山稀土项目的首选竞标者，此前两家入围的中国公司退出了竞标。该项目涉及的矿产资源估值高达630亿美元，但目前因澳大利亚矿企的挑战导致招标程序暂停。",
+      "whyImportant": "该项目招标的变动凸显了全球稀土资源开发中的地缘政治竞争与商业复杂性。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cbb10245ea17fd0a",
+      "title": "HKEX launches consultation on merging GEM with main board",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+      "publishedAt": "2026-12-11T09:12:21.000Z",
+      "summary": "The GEM board is a step closer to being merged with the main board of Hong Kong Exchanges and Clearing (HKEX), after the bourse operator on Friday issued a consultation paper on a proposal to do so. The official announcement confirms the South China Morning Post’s exclusive report in August that HKEX was exploring merging the GEM – the second board of the city’s stock market – with the main board by creating a new listing chapter, 18D. The consultation will last until February 12. “Our proposals...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+          "publishedAt": "2026-12-11T09:12:21.000Z"
         }
       ],
       "sourceCount": 1,
@@ -653,36 +849,38 @@
       "tags": [
         "中国重点",
         "金融",
-        "军事与安全",
-        "科技"
+        "专题·中国与世界"
       ],
       "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "4b787e8e6c58860f33a362cd",
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "454bbf5e9667629cc90cf6ce",
       "isContinuation": false,
-      "titleZh": "特斯拉中国销量反弹，缓解了全球最大电动汽车市场下滑的担忧",
-      "summaryZh": "数据显示，特斯拉上海超级工厂上月向中国消费者交付了54,591辆汽车，较10月份大幅回升。尽管同比仍有下降，但此次销量反弹缓解了市场对特斯拉在中国市场表现的担忧。",
-      "whyImportant": "特斯拉在华销量的波动反映了全球电动汽车巨头在竞争激烈的中国市场所面临的挑战与机遇。",
+      "titleZh": "港交所就创业板（GEM）与主板合并事宜展开咨询",
+      "summaryZh": "港交所已发布咨询文件，提议将创业板（GEM）与主板合并，并设立新的18D上市章节。此次咨询期将持续至明年2月12日。",
+      "whyImportant": "此举旨在优化香港资本市场的上市结构，提升市场整体效率。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8d839b9b8214808c",
-      "title": "Has China’s 25-month gold-buying streak made it the world’s No 3 holder?",
+      "id": "4f8152dd28620917",
+      "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
       "source": "SCMP",
-      "url": "https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
-      "publishedAt": "2026-12-09T09:30:08.000Z",
-      "summary": "China may have surpassed Italy and France to become the world’s third-largest national holder of official gold reserves in November, World Gold Council (WGC) data shows – a shift analysts attribute to Beijing’s efforts to diversify its reserves and the country’s record trade surplus. The People’s Bank of China (PBOC) said on Monday that it bought 640,000 ounces of gold in November, equivalent to nearly 20 tonnes. This marked the 25th consecutive month of purchases and brought total gold reserves...",
+      "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+      "publishedAt": "2026-12-11T11:22:12.000Z",
+      "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads from AI technology into a wider range of sectors, according to UBS. The Swiss bank expects IPOs in Hong Kong to raise HK$300 billion to HK$350 billion in 2027, slightly below the roughly HK$419 billion raised this year, but enough to keep the city among the world’s top three listing venues. “There may not be as many mega-sized IPOs next year as there were this year,” said John...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
-          "publishedAt": "2026-12-09T09:30:08.000Z"
+          "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+          "publishedAt": "2026-12-11T11:22:12.000Z"
         }
       ],
       "sourceCount": 1,
@@ -691,78 +889,165 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "经济",
-        "金融"
+        "金融",
+        "科技",
+        "专题·中国与世界"
       ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "62ebe7e5a67c5e651eac8cc5",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "e781b9f3d6871bacdc66bff0",
       "isContinuation": false,
-      "titleZh": "中国连续25个月增持黄金，是否已成为世界第三大持有国？",
-      "summaryZh": "世界黄金协会数据显示，中国在11月继续增持黄金，已连续25个月购买。分析认为，此举旨在实现储备多元化并应对贸易顺差，中国可能已超越意大利和法国成为全球第三大官方黄金持有国。",
-      "whyImportant": "中国持续增持黄金反映了其在优化国家外汇储备结构和增强金融防御能力方面的战略调整。",
+      "titleZh": "瑞银：随着投资者探索人工智能以外领域，香港IPO市场在2027年将保持稳定",
+      "summaryZh": "瑞银预计2027年香港IPO募资额将在3000亿至3500亿港元之间。尽管大型IPO数量可能减少，但投资者对人工智能以外行业的兴趣增加将支撑市场表现。",
+      "whyImportant": "这表明香港作为全球主要上市地的地位在多元化投资趋势下依然稳固。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6e962276fd1f2e0a",
+      "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+      "publishedAt": "2026-12-11T11:21:13.000Z",
+      "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) has signed a licensing agreement with the London Bullion Market Association (LBMA) to use its Good Delivery List, according to the city’s Financial Services and the Treasury Bureau (FSTB). The LBMA...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+          "publishedAt": "2026-12-11T11:21:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "专题·中国与世界"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "22650505fb2836370f873c54",
+      "isContinuation": false,
+      "titleZh": "香港采用伦敦金银市场标准，加速打造全球黄金枢纽",
+      "summaryZh": "香港贵金属中央结算有限公司已与伦敦金银市场协会（LBMA）签署许可协议，将使用其认可的精炼商名单来管理香港的注册系统。此举旨在将国际标准融入本地基础设施，推动香港成为全球黄金交易中心。",
+      "whyImportant": "通过对接国际标准，香港正进一步提升其在全球贵金属市场中的竞争力和影响力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "usa": [
     {
-      "id": "b18baa7566738240",
-      "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-      "publishedAt": "2026-12-09T10:46:41.000Z",
-      "summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "id": "e4f9e2ef39cc05bc",
+      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "publishedAt": "2026-12-11T05:10:11.000Z",
+      "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on Thursday. “A cloud provider cannot resell systems it does not own,” Huang said in the text, which the South China Morning Post received from Nvidia ahead of his afternoon appearance before the US...",
       "language": "",
-      "region": "middle-east",
+      "region": "china",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-          "publishedAt": "2026-12-09T10:46:41.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "publishedAt": "2026-12-11T05:10:11.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": true,
       "isNoise": false,
       "tags": [
+        "中国重点",
         "美国重点",
-        "外交",
-        "经济",
-        "能源",
-        "国际组织"
+        "科技",
+        "专题·中国与世界"
       ],
-      "score": 70,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "357f70e0f1b0d3fc3b4153dc",
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "71ce145821cc69532df7882f",
       "isContinuation": false,
-      "titleZh": "美国对伊朗石油贸易实施新制裁：内容及目标为何？",
-      "summaryZh": "华盛顿方面确认了一个涉嫌绕过制裁封锁、走私伊朗石油的航运网络。美国正通过新制裁措施进一步打击伊朗的石油出口渠道。",
-      "whyImportant": "此举是美国持续对伊朗施加经济压力，旨在限制其通过非法贸易获取资金的手段。",
+      "titleZh": "英伟达将租赁而非出售Vera Rubin AI系统，以遏制芯片流向中国",
+      "summaryZh": "英伟达首席执行官黄仁勋表示，公司将通过租赁模式向区域云服务商提供下一代Vera Rubin AI系统，而非直接出售。此举旨在通过控制所有权，防止先进芯片被违规转运至中国。",
+      "whyImportant": "这是英伟达为应对美国出口管制政策而采取的更严格的合规与资产管理措施。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "6f206875d32358c1",
-      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+      "id": "84242220c93ad2ec",
+      "title": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+      "publishedAt": "2026-12-11T02:56:00.000Z",
+      "summary": "The US and China need greater stability on the eve of next week’s meeting between President Donald Trump and his Chinese counterpart Xi Jinping, but shifting political dynamics in both countries threaten to undermine more than a year of relative calm, a long-time American diplomat has said. The two giants were entering uncharted waters, added David Firestein, president and chief executive of the George H.W. Bush Foundation for US-China Relations, given the changing political landscape after the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+          "publishedAt": "2026-12-11T02:56:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "chinese",
+        "中国"
+      ],
+      "fingerprint": "97638df403ace1542757ed15",
+      "isContinuation": false,
+      "titleZh": "特朗普与习近平即将在迈阿密会晤，美中关系面临新的不确定性",
+      "summaryZh": "随着特朗普与习近平会晤临近，美中两国面临更复杂的政治动态，可能破坏过去一年相对稳定的局面。外交专家指出，两国正进入未知的政治领域，双边关系前景充满变数。",
+      "whyImportant": "此次会晤对于评估美中两国在当前政治环境下的外交走向及双边关系稳定性具有重要意义。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "24dbb7798cb8e0fa",
+      "title": "Trump orders scrutiny of ‘pardon industry’ while becoming an honorary FBI agent | First Thing",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "publishedAt": "2026-12-09T10:59:04.000Z",
-      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Russian president Vladimir ⁠Putin told his top military commander on Wednesday ⁠that he ⁠believed Russia ​would take the whole of Ukraine’s ⁠southeastern Zaporizhzhia region in time, and that taking ⁠the remainder of Donetsk region ​remained a ‌priority, Reuters reported. In a ‌televised meeting with Putin, ‌chief of general staff Valery Gerasimov said that Ukraine controls around 8% of Donetsk region. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+      "publishedAt": "2026-12-11T11:27:05.000Z",
+      "summary": "US president also issues executive order seeking stronger action against minors who commit violent offenses. Plus an astounding revelation about William Shakespeare Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding presidential pardons after a string of high-profile clemency cases faced scrutiny for having monetary ties to the president’s allies. Democrats on the incoming House judiciary committee released a report in August that accused Trump of implementing a “pay-to-play system” when granting clemency. The report cited a Reuters investigation that found clemency “brokers” had charged as much as $2m per engagement while lobbying firms had fielded offers of $5m to get a case before Trump. The president has reportedly expressed frustrations with allies accepting large payments in exchange for help with clemency. What has Trump signed about crime? Trump signed an executive order on Thursday outlining model crime legislation for states to adopt, which recommends that minors who commit serious violent crime be considered as adults in criminal proceedi",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "publishedAt": "2026-12-09T10:59:04.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+          "publishedAt": "2026-12-11T11:27:05.000Z"
         }
       ],
       "sourceCount": 1,
@@ -771,38 +1056,72 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "军事与安全",
-        "国际组织",
-        "持续关注"
+        "国际组织"
       ],
-      "score": 68,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 60,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "cae3612a9fbc468441dacb67",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "泽连斯基暗示白宫不希望乌克兰赢得战争",
-      "summaryZh": "乌克兰总统泽连斯基对特朗普政府的言辞愈发强硬，并敦促美国在特朗普威胁撤军后继续在欧洲驻军。与此同时，普京表示俄罗斯最终将占领扎波罗热全境，并强调夺取顿涅茨克剩余地区仍是优先事项。",
-      "whyImportant": "此表态反映了乌克兰与特朗普政府之间日益紧张的关系，以及俄罗斯在战场上持续推进的战略意图。",
+      "fingerprint": "bfd227728418af2a45b56503",
+      "isContinuation": false,
+      "titleZh": "特朗普下令审查“特赦产业”，并签署关于未成年人犯罪的行政令",
+      "summaryZh": "特朗普要求白宫律师调查围绕总统特赦权的利益输送问题，此前有报道称存在“付费换特赦”的现象。此外，他还签署了一项行政令，建议将犯有严重暴力罪行的未成年人按成年人标准进行司法处理。",
+      "whyImportant": "此举反映了美国政府对总统特赦权滥用指控的应对，以及在未成年人司法政策上的重大立场转变。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "eaaaf5936a65fb4e",
-      "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-      "publishedAt": "2026-12-09T09:06:06.000Z",
-      "summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+      "id": "863f740f1683e577",
+      "title": "Japan’s viral baby monkey Punch dies",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+      "publishedAt": "2026-12-11T09:40:33.000Z",
+      "summary": "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online. The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory. Punch’s mother had abandoned ⁠him when he was born at the Ichikawa ‌City Zoo in the summer of 2025, leaving the newborn isolated in the...",
       "language": "",
-      "region": "middle-east",
+      "region": "china",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-          "publishedAt": "2026-12-09T09:06:06.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+          "publishedAt": "2026-12-11T09:40:33.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "国际组织"
+      ],
+      "score": 58,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0126204b8fa177e5580fd840",
+      "isContinuation": false,
+      "titleZh": "日本网红小猴子“Punch”去世",
+      "summaryZh": "因与毛绒猩猩玩偶相依为命而走红全球的日本雪猴“Punch”于周五去世。这只被母亲遗弃的小猴子曾因其感人的故事在网上引发广泛关注和哀悼。",
+      "whyImportant": "这只小猴子的离世在社交媒体上引发了全球范围内的情感共鸣与关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d3ccf511cc7a24d0",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:40:39.000Z",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T11:40:39.000Z"
         }
       ],
       "sourceCount": 1,
@@ -813,185 +1132,34 @@
         "美国重点"
       ],
       "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "499c081df0997f984b92b388",
+      "fingerprint": "35d949b6a574c673c1f26c4b",
       "isContinuation": false,
-      "titleZh": "伊拉克寻求重获主权的努力引发土耳其与伊朗的分歧",
-      "summaryZh": "安卡拉方面认为一个更强大的巴格达政府带来了机遇，而德黑兰则担心其在伊拉克的影响力会被华盛顿削弱。这一地缘政治博弈凸显了该地区大国在伊拉克主权问题上的不同立场。",
-      "whyImportant": "伊拉克的自主权诉求正在重塑中东地区大国之间的势力平衡与外交关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "47dd6fab2efe4c3d",
-      "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-      "publishedAt": "2026-12-09T03:05:52.000Z",
-      "summary": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television ad in which he described himself as a combat veteran disgusted by Trump’s failure to serve in Vietnam and his disrespectful comments about prisoners of war. In the ad, produced during the 2016 Republican presidential primary campaign by anti-Trump conservatives, Waltz introduced himself with his military rank, Lt Col, and said: “I’ve served multiple tours in Afghanistan as a special forces commander, and I’m here to tell you the truth about Donald Trump. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-          "publishedAt": "2026-12-09T03:05:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ca246fb7743b49d198887072",
-      "isContinuation": false,
-      "titleZh": "白宫新任新闻秘书曾在2016年敦促共和党选民“立即阻止特朗普”",
-      "summaryZh": "迈克尔·沃尔兹在2016年曾出演竞选广告，谴责特朗普在服役记录及战俘言论上的表现。当时作为退伍军人的沃尔兹对特朗普持强烈批评态度，这与他如今担任特朗普新闻秘书的身份形成鲜明对比。",
-      "whyImportant": "这一过往言论揭示了特朗普政府内部人员立场转变的复杂性，并可能引发公众对其政治一致性的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1e2fd6bca59c84de",
-      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-      "publishedAt": "2026-12-08T20:24:44.000Z",
-      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-          "publishedAt": "2026-12-08T20:24:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c11d20be9a0b2c223640307e",
-      "isContinuation": false,
-      "titleZh": "泽连斯基敦促美国在特朗普威胁撤军后继续在欧洲驻军",
-      "summaryZh": "泽连斯基认为美国在欧洲的驻军是威慑俄罗斯侵略的关键。此前，特朗普以政府拨款问题为由，威胁若国会不配合将削减对乌援助并撤出驻欧美军。",
-      "whyImportant": "此举凸显了乌克兰对美国军事支持的极度依赖，以及特朗普的政策威胁对北约安全架构构成的挑战。",
+      "titleZh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续抗争",
+      "summaryZh": "随着以色列新政府上台并取代内塔尼亚胡，美国总统特朗普已邀请新任总理加迪·艾森科特访问白宫。内塔尼亚胡则表示将继续进行政治斗争。",
+      "whyImportant": "以色列政权的更迭及美国对此的表态，将对中东地区的政治格局产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "watch": [
     {
-      "id": "d7e5ec97c8abf6f2",
-      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-      "publishedAt": "2026-12-09T09:25:32.000Z",
-      "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email, free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-          "publishedAt": "2026-12-09T09:25:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "能源"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "cb2fb0bb3dd5e7a6eddc1408",
-      "isContinuation": false,
-      "titleZh": "住房倡导者警告：澳大利亚建筑规范的变更可能导致房屋更热、账单更高",
-      "summaryZh": "澳大利亚政府计划修改国家建筑规范以简化新房建设流程，但批评者认为这会削弱能源效率和无障碍标准。此举被指主要为了增加开发商利润，却可能导致租户在极端天气下生活成本上升。",
-      "whyImportant": "该政策调整引发了关于住房可负担性、能源效率与开发商利益之间平衡的社会争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b7e109f39b0ad19a",
-      "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-      "publishedAt": "2026-12-09T09:15:54.000Z",
-      "summary": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-          "publishedAt": "2026-12-09T09:15:54.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "军事与安全"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c90449b88431231571aaf69b",
-      "isContinuation": false,
-      "titleZh": "伊朗外长阿拉格齐访问伊拉克：为何此行意义重大",
-      "summaryZh": "伊朗外长阿拉格齐访问巴格达，旨在应对美国在边境贸易和武装组织问题上对伊拉克施加的压力。此行反映了伊朗试图巩固其在伊拉克的影响力，以对抗美国的制裁与外交施压。",
-      "whyImportant": "伊朗与伊拉克的互动是美伊在中东地区博弈的重要组成部分，直接影响地区安全局势。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3d35a3f731f2bb91",
-      "title": "‘This is not a bad sign’: Hong Kong’s IPO market forecast to weather a softer 2027",
+      "id": "1dfb5c7280253cff",
+      "title": "Hong Kong tightens rules on ‘family doctor’ title under proposed healthcare bill",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027",
-      "publishedAt": "2026-12-09T08:37:05.000Z",
-      "summary": "Hong Kong’s initial public offering (IPO) fundraising is expected to decline from its 2026 peak, with momentum unlikely to rebound until the second quarter of next year at the earliest, according to KPMG. The auditing and consulting firm forecast on Wednesday that 130 to 150 deals would raise about HK$300 billion (US$38.3 billion) next year, a decline of about 27 per cent from 2026, although Hong Kong would still have a strong chance of remaining among the world’s top three IPO fundraising...",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards",
+      "publishedAt": "2026-12-11T09:56:42.000Z",
+      "summary": "Hong Kong doctors will need to meet defined standards and complete designated training before they can call themselves “family doctors”, under a government proposal to step up regulation of primary healthcare professionals. Secretary for Health Lo Chung-mau told lawmakers on Friday that the proposed Primary Healthcare Bill could help the public identify appropriate services. He added that doctors who did not obtain the family doctor title could continue to practise. The bill would strengthen...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027",
-          "publishedAt": "2026-12-09T08:37:05.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards",
+          "publishedAt": "2026-12-11T09:56:42.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1000,564 +1168,337 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融"
+        "国际组织",
+        "专题·中国与世界"
       ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9d7aa5b5bd097c1f9b51c40f",
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "b3442cdadf13480c6b27d5ae",
       "isContinuation": false,
-      "titleZh": "“这不是坏迹象”：香港IPO市场预计在2027年趋于平稳",
-      "summaryZh": "毕马威预测香港IPO筹资额在2026年达到峰值后，2027年将有所回落，预计筹资约3000亿港元。尽管交易量预计下降，但香港仍有望保持全球前三大IPO筹资中心地位。",
-      "whyImportant": "该预测反映了全球金融环境变化下，香港作为国际金融中心在资本市场表现上的韧性与调整。",
+      "titleZh": "香港拟通过医疗法案，收紧“家庭医生”头衔使用规范",
+      "summaryZh": "香港政府提议通过《基层医疗法案》，要求医生必须达到特定标准并完成指定培训，方可自称“家庭医生”。此举旨在加强基层医疗专业监管，帮助公众识别合适的医疗服务。",
+      "whyImportant": "该法案的实施将规范香港基层医疗市场，提升公众对医疗服务质量的辨识度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1fae9f1952c3f0f2",
+      "title": "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
+      "publishedAt": "2026-12-11T06:30:08.000Z",
+      "summary": "This article was first published on November 11, 2001. China would officially join as a WTO member state on December 11 the same year. China secures WTO membership Mainland delegation will present special signature by President Jiang to fast-track approval process, say sources By Mark O’Neill and Esther Lam China’s admission to the World Trade Organisation was approved last night in a sign of its growing power and acceptance by the world’s economic giants. Mainland sources told the Sunday...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
+          "publishedAt": "2026-12-11T06:30:08.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "130d501a2b41ea3495c4c47d",
+      "isContinuation": false,
+      "titleZh": "“历史的必然”：回顾2001年中国加入世贸组织",
+      "summaryZh": "本文回顾了2001年12月11日中国正式加入世界贸易组织的历史时刻。这一里程碑事件标志着中国经济实力的增长及全球经济体系对其的接纳。",
+      "whyImportant": "重温中国加入世贸组织的历史，有助于理解中国在全球经济一体化进程中的角色演变。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f3e1944e5815d352",
+      "title": "Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
+      "publishedAt": "2026-12-11T14:56:17.000Z",
+      "summary": "Hong Kong authorities have proposed to upgrade the city's water network with HK$54.7 billion of investment, fixing about 570km of high-risk mains over 10 years, including a five-year goal to cut pipe bursts and serious leaks by up to 30 per cent. The Development Bureau submitted the proposal to the Legislative Council on Friday, covering pipe replacement and repair works, installing additional valves, implementing measures to reduce water pressure in drainage and building a smart supply...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
+          "publishedAt": "2026-12-11T14:56:17.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "专题·中国与世界"
+      ],
+      "score": 63,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "fdae9751a67a4ef86cec7701",
+      "isContinuation": false,
+      "titleZh": "香港拟投资547亿港元升级供水网络，修复570公里老化水管",
+      "summaryZh": "香港发展局向立法会提交建议，计划在10年内投入547亿港元修复570公里高风险水管。目标是在五年内将水管爆裂及严重渗漏事故减少30%。",
+      "whyImportant": "此项大规模基建投资旨在提升香港供水系统的可靠性，减少因水管老化带来的城市运行风险。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "more": [],
   "metadata": {
-    "fetched": 164,
-    "deduplicated": 161,
+    "fetched": 158,
+    "deduplicated": 153,
     "selected": 23,
     "translated": 23,
     "untranslated": 0,
     "minimumRequired": 21,
-    "featured": 2,
+    "featured": 8,
     "dryRun": true,
     "sampleData": false
   },
   "items": [
     {
-      "id": "f610d1c572f9530b",
-      "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
+      "id": "285572ce098d35ba",
+      "title": "What does China want to achieve at Trump's G20 summit?",
+      "source": "DW",
+      "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-11T13:29:00.000Z",
+      "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T13:29:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "外交",
+        "经济",
+        "专题·中国与世界"
+      ],
+      "score": 75,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "b73548583a0bd875ae9b4a1d",
+      "isContinuation": false,
+      "titleZh": "中国希望在特朗普主持的G20峰会上实现什么目标？",
+      "summaryZh": "下周在迈阿密举行的G20峰会上，中国将拥有一个重要平台来阐述其对全球经济秩序未来的愿景。此次峰会为中国展示其国际经济主张提供了契机。",
+      "whyImportant": "这标志着中国正积极寻求在全球经济治理中发挥更具影响力的作用。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "93d0c999f8e758a5",
+      "title": "Geologists now believe China’s rare earth reserves are ‘enough to last thousands of years’",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-      "publishedAt": "2026-12-09T10:11:09.000Z",
-      "summary": "Asian-American celebrities like Eileen Gu and Lucy Liu have faced mounting calls to speak out over the killing of a Chinese chef in New York, as internet users urge them to demand justice. On the Instagram account of Eileen Gu, a three-time Olympic gold medallist freestyle skier whose mother is Chinese, her latest post drew a flood of comments calling on her to respond to the tragedy of Jacky Liang Jiecai, who died on Friday, nine days after a preteen and two teenagers attacked him on a subway...",
+      "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+      "publishedAt": "2026-12-11T14:00:09.000Z",
+      "summary": "Kenya has named a US-led consortium its preferred bidder for the Mrima Hill rare earth project, after two shortlisted Chinese companies withdrew from the bidding. Preliminary estimates put the overall deposits at more than 105 million tonnes, including both niobium and rare earth mineralisation, potentially worth up to 8.18 trillion Kenyan shillings (about US$63 billion). Australian miner RareX challenged the November 19 announcement, which resulted in the tender process being suspended over...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
-          "publishedAt": "2026-12-09T10:11:09.000Z"
+          "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+          "publishedAt": "2026-12-11T14:00:09.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "美国重点",
-        "突发",
-        "环境",
-        "国际组织",
-        "专题·气候、环境与公共安全"
+        "专题·中国与世界"
       ],
-      "score": 86,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 67,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": true,
       "topicKeywords": [
-        "flood",
-        "环境"
+        "china",
+        "chinese",
+        "中国"
       ],
-      "fingerprint": "0d5a812f7a6a493f1153fd83",
+      "fingerprint": "ace530053e642b41d9964742",
       "isContinuation": false,
-      "titleZh": "亚裔明星面临为纽约华裔厨师梁杰才遇害案发声的压力",
-      "summaryZh": "谷爱凌和刘玉玲等亚裔名人因未就华裔厨师梁杰才在纽约地铁遇袭身亡一事发声，遭到网民的强烈批评。公众呼吁这些具有影响力的亚裔公众人物应站出来要求正义。",
-      "whyImportant": "此事件反映了公众对亚裔名人利用其社会影响力关注种族相关暴力事件的期待。",
+      "titleZh": "地质学家认为中国的稀土储量“足以维持数千年”",
+      "summaryZh": "肯尼亚已将一个美国财团选为米里马山稀土项目的首选竞标者，此前两家入围的中国公司退出了竞标。该项目涉及的矿产资源估值高达630亿美元，但目前因澳大利亚矿企的挑战导致招标程序暂停。",
+      "whyImportant": "该项目招标的变动凸显了全球稀土资源开发中的地缘政治竞争与商业复杂性。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "17a146790a3af132",
-      "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-      "publishedAt": "2026-12-09T06:00:02.000Z",
-      "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down, with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands. Continue reading...",
+      "id": "cbb10245ea17fd0a",
+      "title": "HKEX launches consultation on merging GEM with main board",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+      "publishedAt": "2026-12-11T09:12:21.000Z",
+      "summary": "The GEM board is a step closer to being merged with the main board of Hong Kong Exchanges and Clearing (HKEX), after the bourse operator on Friday issued a consultation paper on a proposal to do so. The official announcement confirms the South China Morning Post’s exclusive report in August that HKEX was exploring merging the GEM – the second board of the city’s stock market – with the main board by creating a new listing chapter, 18D. The consultation will last until February 12. “Our proposals...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-          "publishedAt": "2026-12-09T06:00:02.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
+          "publishedAt": "2026-12-11T09:12:21.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "军事与安全",
-        "环境",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "climate",
-        "环境"
-      ],
-      "fingerprint": "d266d80ab657f1761e247f92",
-      "isContinuation": false,
-      "titleZh": "冰岛气候部长称大西洋重要洋流崩溃是“生存威胁”",
-      "summaryZh": "冰岛气候部长警告称，大西洋经向翻转环流（Amoc）的崩溃将对西欧造成灾难性影响，呼吁各国政府严肃对待这一风险。若该洋流停止，西欧冬季将面临严寒，严重威胁人类依赖的生存环境。",
-      "whyImportant": "这一气候风险警告强调了全球海洋环流变化对区域气候稳定性的潜在毁灭性影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7fb2c6b91b924c6a",
-      "title": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-      "publishedAt": "2026-12-09T11:05:06.000Z",
-      "summary": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy. For the record, they are: 1) The UK must not rejoin the European Union; its single market or its customs union. 2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR. If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can tr",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
-          "publishedAt": "2026-12-09T11:05:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
         "金融",
-        "军事与安全"
-      ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fdc7955ab4903b1bf0489796",
-      "isContinuation": false,
-      "titleZh": "英国安全大臣称伊朗“极有可能”是针对英国公司夏季网络攻击的幕后黑手",
-      "summaryZh": "英国政府正通过一项包含40多项措施的网络计划来应对外部威胁。与此同时，英国改革党提出了旨在强化“硬脱欧”立场的十项准则。",
-      "whyImportant": "此事件凸显了英国在应对地缘政治网络威胁方面的紧迫性，以及国内政治对脱欧政策的持续争论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5ce8697c09ea131a",
-      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-      "publishedAt": "2026-12-09T11:00:37.000Z",
-      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état, attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-          "publishedAt": "2026-12-09T11:00:37.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "99b69dc47ed7cc4f01da6aee",
-      "isContinuation": false,
-      "titleZh": "苏丹前总理呼吁国际社会防止苏丹沦为“比索马里更糟糕”的失败国家",
-      "summaryZh": "苏丹前总理阿卜杜拉·哈姆多克警告称，苏丹正面临国家崩溃的风险，这将对全球安全构成严重威胁。他批评冲突各方无视民众生命，并认为当前谈论和平无异于背叛。",
-      "whyImportant": "苏丹局势的恶化可能引发大规模人道主义危机，并对区域及全球安全稳定产生深远影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5ce362631e00a21a",
-      "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-      "publishedAt": "2026-12-09T10:33:41.000Z",
-      "summary": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
-          "publishedAt": "2026-12-09T10:33:41.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
+        "专题·中国与世界"
       ],
       "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e527a94d21d9f1e408a4cf64",
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "454bbf5e9667629cc90cf6ce",
       "isContinuation": false,
-      "titleZh": "沙特阿拉伯王国塔在胡塞武装袭击后受损",
-      "summaryZh": "也门胡塞武装在夜间发动导弹袭击，导致沙特首都利雅得的地标性建筑王国塔受损。",
-      "whyImportant": "此次袭击标志着地区冲突的升级，对沙特境内的关键基础设施安全构成了直接威胁。",
+      "titleZh": "港交所就创业板（GEM）与主板合并事宜展开咨询",
+      "summaryZh": "港交所已发布咨询文件，提议将创业板（GEM）与主板合并，并设立新的18D上市章节。此次咨询期将持续至明年2月12日。",
+      "whyImportant": "此举旨在优化香港资本市场的上市结构，提升市场整体效率。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "6a1a50f2d4c25553",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:49:37.000Z",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "id": "02d8c28934e54fc5",
+      "title": "Minor day procedures test Hong Kong firms’ ability to fund staff medical insurance",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+      "publishedAt": "2026-12-11T10:26:43.000Z",
+      "summary": "Hong Kong workers are making more inpatient claims on their medical insurance, driven by a rise in minor day procedures, according to an index released on Friday, with researchers warning that the trend raises long-term cost pressure for employers. The Hong Kong Employee Health Insurance Index was compiled by the College of Professional and Continuing Education of Polytechnic University (PolyU) and corporate employee benefits consultant GUM. It also showed an increase in outpatient expenses from...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T09:49:37.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377762/minor-day-procedures-test-hong-kong-firms-ability-fund-staff-medical-insurance",
+          "publishedAt": "2026-12-11T10:26:43.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
+        "中国重点",
         "军事与安全",
-        "科技"
-      ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "cfb0ed5efadb61dc675d8df8",
-      "isContinuation": false,
-      "titleZh": "Anthropic试图阻止Claude AI被用于破解安全系统",
-      "summaryZh": "由于担心人工智能被滥用于网络攻击，科技巨头们正敦促各组织加强网络安全防御措施。Anthropic公司正采取行动限制其AI模型在破解安全系统方面的应用。",
-      "whyImportant": "随着AI技术的发展，如何防范其被恶意利用已成为全球网络安全领域的核心议题。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7b9833ba1f2841a5",
-      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "publishedAt": "2026-12-09T10:56:29.000Z",
-      "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses, in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday, and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "publishedAt": "2026-12-09T10:56:29.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "外交",
-        "军事与安全",
-        "能源",
-        "持续关注"
+        "专题·中国与世界"
       ],
       "score": 65,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9c239c5f51ecc15f9bb1acde",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "伊朗关闭政府机构和企业以节省燃料，战争导致能源供应紧张",
-      "summaryZh": "伊朗下令全国范围内的政府机构和企业临时关闭，以应对战争和制裁导致的能源短缺。预计今年冬季还将采取更多紧急措施来节约燃料。",
-      "whyImportant": "能源供应危机反映了伊朗在长期制裁和地区冲突压力下，国内经济与民生保障面临的严峻挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "20e124ebaabce816",
-      "title": "NAB internet banking partially restored after customers locked out of online accounts",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-      "publishedAt": "2026-12-09T07:13:24.000Z",
-      "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially restored after an outage lasting more than four hours, leaving customers unable to access their accounts. Users first reported issues shortly after 4pm AEDT, according to the network outage monitoring website Downdetector. The number of reports rose to about 2,000 by the end of the hour. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-          "publishedAt": "2026-12-09T07:13:24.000Z"
-        }
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
       ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "金融"
-      ],
-      "score": 64,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "08cfc1a4c6a6dff9d8f6b613",
+      "fingerprint": "912dc6099e8a78403940498c",
       "isContinuation": false,
-      "titleZh": "澳大利亚国民银行（NAB）在客户无法登录账户后部分恢复网银服务",
-      "summaryZh": "澳大利亚国民银行的在线银行服务在中断超过四小时后已部分恢复。此前大量用户报告无法访问其账户，导致金融服务受到影响。",
-      "whyImportant": "此次大规模技术故障引发了公众对数字银行系统可靠性及金融服务连续性的关注。",
+      "titleZh": "小型日间手术测试香港企业资助员工医疗保险的能力",
+      "summaryZh": "根据最新指数，香港员工因小型日间手术增加而提交的住院索赔有所上升。研究人员警告称，这一趋势将给雇主带来长期的医疗保险成本压力。",
+      "whyImportant": "医疗成本的上升可能迫使香港企业重新评估其员工福利政策和财务预算。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "752eb0b78ffd01f2",
-      "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-      "publishedAt": "2026-12-09T11:00:38.000Z",
-      "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center. Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo, a Guardian investigation found. Continue reading...",
+      "id": "05dd0cb198974887",
+      "title": "Pacific power play? China gifts drones to Tonga police days after Japan FM’s visit",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+      "publishedAt": "2026-12-11T08:51:36.000Z",
+      "summary": "China has formally handed over a batch of surveillance drones and other law enforcement gear to Tonga amid an intensifying geopolitical power rivalry in the South Pacific. The uncrewed aerial vehicles and Raman spectrometers – devices that shine laser light to identify unknown substances such as narcotics or explosives without opening packages – were delivered on Thursday. The handover came days after Japanese Foreign Minister Toshimitsu Motegi visited Tonga and pledged to deepen cooperation...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-          "publishedAt": "2026-12-09T11:00:38.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377708/pacific-power-play-china-gifts-drones-tonga-police-days-after-japan-fms-visit",
+          "publishedAt": "2026-12-11T08:51:36.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
+        "中国重点",
         "外交",
-        "军事与安全"
+        "专题·中国与世界"
       ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b82d5e5ccef1004fbc6c91fa",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "1b60a4c5e17f85c2481304e6",
       "isContinuation": false,
-      "titleZh": "哈佛大学称被指为叛军制作“宣传品”的经理已离职",
-      "summaryZh": "哈佛大学一名经理被指长期利用社交媒体支持受卢旺达支持的M23叛军，该组织被控在刚果民主共和国犯下战争罪。目前校方确认该员工已不再任职。",
-      "whyImportant": "此事件引发了关于学术机构员工言论自由边界及其与争议性政治组织关联的伦理讨论。",
+      "titleZh": "太平洋权力博弈？中国在日本外相访问几天后向汤加警方赠送无人机",
+      "summaryZh": "中国向汤加移交了一批监视无人机及执法设备，以加强当地执法能力。此次移交发生在日本外相访问汤加并承诺深化合作的几天之后。",
+      "whyImportant": "此举凸显了中国与日本在南太平洋地区日益激烈的地缘政治影响力竞争。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ea8d32448465a86b",
-      "title": "China self-taught mechanic builds 63 ‘robot sons’ that can paint, climb walls, pull rickshaws",
+      "id": "4f8152dd28620917",
+      "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws",
-      "publishedAt": "2026-12-09T10:00:07.000Z",
-      "summary": "A man from northern China has earned the nickname “Robot Dad” for handcrafting 63 robots, whom he affectionately calls his “sons.” Wu Yulu, 64, is a farmer living in Beijing. He has only a primary-school education and, with his wife, two sons. Wu’s fascination with mechanics began in primary school, when he broke open a discarded lock to study how it worked. He soon learned to make a master key. To escape gruelling farm chores, he later converted his father’s old bicycle into a mechanical seed...",
+      "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+      "publishedAt": "2026-12-11T11:22:12.000Z",
+      "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads from AI technology into a wider range of sectors, according to UBS. The Swiss bank expects IPOs in Hong Kong to raise HK$300 billion to HK$350 billion in 2027, slightly below the roughly HK$419 billion raised this year, but enough to keep the city among the world’s top three listing venues. “There may not be as many mega-sized IPOs next year as there were this year,” said John...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws",
-          "publishedAt": "2026-12-09T10:00:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "国际组织"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "788d0ca58e813608eb7f62bd",
-      "isContinuation": false,
-      "titleZh": "中国自学成才的机械师制造了63个能绘画、爬墙和拉人力车的“机器人儿子”",
-      "summaryZh": "北京一名64岁的农民吴玉禄凭借对机械的热爱，手工制作了63个功能各异的机器人。他因这些发明被亲切地称为“机器人爸爸”。",
-      "whyImportant": "这一故事展现了民间创新精神，并在社交媒体上引发了对个人创造力与技术热情的广泛关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cbc6a0530bfb3e6b",
-      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-09T09:31:05.000Z",
-      "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T09:31:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9965adbe784125954ce45a34",
-      "isContinuation": false,
-      "titleZh": "追踪俄罗斯对乌克兰最致命袭击之一的受害者",
-      "summaryZh": "BBC记者莎拉·雷恩斯福德追踪了在俄罗斯对乌克兰最致命袭击之一中丧生者的故事。报道旨在还原这些受害者的生平与遭遇。",
-      "whyImportant": "该报道通过个体视角揭示了战争给平民带来的深重灾难。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "082a8956c848118d",
-      "title": "Death of Chinese chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora",
-      "publishedAt": "2026-12-09T11:00:11.000Z",
-      "summary": "After the death of Chinese chef Jacky Liang Jiecai, his hometown, a small southern city that many Chinese have not heard of, has come into the spotlight. Liang, who died after being attacked on the New York subway, hailed from Jinzhi village in the city of Enping, where more than half the population has emigrated overseas. Liang worked in Venezuela before moving to the United States in 2022. In 2025, there were 627,700 people originally from Enping in more than 110 countries, according to...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora",
-          "publishedAt": "2026-12-09T11:00:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "突发",
-        "科技",
-        "国际组织"
-      ],
-      "score": 78,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f353a6449d888b2c9174f428",
-      "isContinuation": false,
-      "titleZh": "华裔厨师梁杰才之死将焦点引向恩平的海外侨民群体",
-      "summaryZh": "在纽约地铁遇袭身亡的华裔厨师梁杰才来自广东恩平，该市以庞大的海外侨民群体著称。梁杰才的经历折射出恩平人遍布全球的移民背景，引发了对海外华人安全与生存状况的关注。",
-      "whyImportant": "该报道揭示了中国侨乡人口流动的历史背景及其在海外面临的社会风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "89f5dc8646885f03",
-      "title": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
-      "publishedAt": "2026-12-09T09:57:41.000Z",
-      "summary": "North Korea fired multiple short-range ballistic missiles towards the sea on Wednesday, Seoul’s military said, days after the nuclear-armed country’s leader wrapped up his first full-fledged state visit to China. North Korean leader Kim Jong-un returned home last week after a red-carpet welcome to China that Pyongyang’s official media said put relations on a “higher stage”. Some analysts have suggested that the trip may help China play a role as an intermediary between Kim and US President...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
-          "publishedAt": "2026-12-09T09:57:41.000Z"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-          "publishedAt": "2026-12-09T07:43:46.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "能源"
-      ],
-      "score": 72,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "66cebe57b6991bd74e5f3a41",
-      "isContinuation": false,
-      "titleZh": "首尔称朝鲜向东海发射多枚弹道导弹",
-      "summaryZh": "韩国军方表示，朝鲜在金正恩结束对华国事访问后，向海域发射了多枚短程弹道导弹。分析人士认为，金正恩此次访华旨在提升双边关系，并可能寻求中国在朝美关系中发挥调解作用。",
-      "whyImportant": "朝鲜的导弹活动再次加剧了朝鲜半岛的紧张局势，并引发了对地区安全格局的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b85ba030e594396f",
-      "title": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-      "publishedAt": "2026-12-09T10:00:11.000Z",
-      "summary": "Tesla posted a sharp rebound in its deliveries to Chinese customers last month, easing concerns about a potential downward spiral facing the US carmaker in the world’s largest electric vehicle (EV) market. The company’s Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last month, more than six times its deliveries of 8,817 units in October, data from the China Passenger Car Association (CPCA) showed. But the sales volume represented a 25.4 per cent year-on-year drop. The...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-          "publishedAt": "2026-12-09T10:00:11.000Z"
+          "url": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+          "publishedAt": "2026-12-11T11:22:12.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1567,36 +1508,38 @@
       "tags": [
         "中国重点",
         "金融",
-        "军事与安全",
-        "科技"
+        "科技",
+        "专题·中国与世界"
       ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "4b787e8e6c58860f33a362cd",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "e781b9f3d6871bacdc66bff0",
       "isContinuation": false,
-      "titleZh": "特斯拉中国销量反弹，缓解了全球最大电动汽车市场下滑的担忧",
-      "summaryZh": "数据显示，特斯拉上海超级工厂上月向中国消费者交付了54,591辆汽车，较10月份大幅回升。尽管同比仍有下降，但此次销量反弹缓解了市场对特斯拉在中国市场表现的担忧。",
-      "whyImportant": "特斯拉在华销量的波动反映了全球电动汽车巨头在竞争激烈的中国市场所面临的挑战与机遇。",
+      "titleZh": "瑞银：随着投资者探索人工智能以外领域，香港IPO市场在2027年将保持稳定",
+      "summaryZh": "瑞银预计2027年香港IPO募资额将在3000亿至3500亿港元之间。尽管大型IPO数量可能减少，但投资者对人工智能以外行业的兴趣增加将支撑市场表现。",
+      "whyImportant": "这表明香港作为全球主要上市地的地位在多元化投资趋势下依然稳固。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8d839b9b8214808c",
-      "title": "Has China’s 25-month gold-buying streak made it the world’s No 3 holder?",
+      "id": "6e962276fd1f2e0a",
+      "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
       "source": "SCMP",
-      "url": "https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
-      "publishedAt": "2026-12-09T09:30:08.000Z",
-      "summary": "China may have surpassed Italy and France to become the world’s third-largest national holder of official gold reserves in November, World Gold Council (WGC) data shows – a shift analysts attribute to Beijing’s efforts to diversify its reserves and the country’s record trade surplus. The People’s Bank of China (PBOC) said on Monday that it bought 640,000 ounces of gold in November, equivalent to nearly 20 tonnes. This marked the 25th consecutive month of purchases and brought total gold reserves...",
+      "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+      "publishedAt": "2026-12-11T11:21:13.000Z",
+      "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) has signed a licensing agreement with the London Bullion Market Association (LBMA) to use its Good Delivery List, according to the city’s Financial Services and the Treasury Bureau (FSTB). The LBMA...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
-          "publishedAt": "2026-12-09T09:30:08.000Z"
+          "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+          "publishedAt": "2026-12-11T11:21:13.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1605,76 +1548,433 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "经济",
-        "金融"
+        "金融",
+        "专题·中国与世界"
       ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "62ebe7e5a67c5e651eac8cc5",
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "22650505fb2836370f873c54",
       "isContinuation": false,
-      "titleZh": "中国连续25个月增持黄金，是否已成为世界第三大持有国？",
-      "summaryZh": "世界黄金协会数据显示，中国在11月继续增持黄金，已连续25个月购买。分析认为，此举旨在实现储备多元化并应对贸易顺差，中国可能已超越意大利和法国成为全球第三大官方黄金持有国。",
-      "whyImportant": "中国持续增持黄金反映了其在优化国家外汇储备结构和增强金融防御能力方面的战略调整。",
+      "titleZh": "香港采用伦敦金银市场标准，加速打造全球黄金枢纽",
+      "summaryZh": "香港贵金属中央结算有限公司已与伦敦金银市场协会（LBMA）签署许可协议，将使用其认可的精炼商名单来管理香港的注册系统。此举旨在将国际标准融入本地基础设施，推动香港成为全球黄金交易中心。",
+      "whyImportant": "通过对接国际标准，香港正进一步提升其在全球贵金属市场中的竞争力和影响力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "b18baa7566738240",
-      "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "id": "324bfdd005882eca",
+      "title": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-      "publishedAt": "2026-12-09T10:46:41.000Z",
-      "summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+      "publishedAt": "2026-12-11T13:00:14.000Z",
+      "summary": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week's airshow.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-          "publishedAt": "2026-12-09T10:46:41.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:00:14.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
+      "isChina": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "外交",
-        "经济",
-        "能源",
-        "国际组织"
+        "中国重点",
+        "专题·中国与世界"
       ],
-      "score": 70,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "357f70e0f1b0d3fc3b4153dc",
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "da3eae3f8cdf756e785eb4b2",
       "isContinuation": false,
-      "titleZh": "美国对伊朗石油贸易实施新制裁：内容及目标为何？",
-      "summaryZh": "华盛顿方面确认了一个涉嫌绕过制裁封锁、走私伊朗石油的航运网络。美国正通过新制裁措施进一步打击伊朗的石油出口渠道。",
-      "whyImportant": "此举是美国持续对伊朗施加经济压力，旨在限制其通过非法贸易获取资金的手段。",
+      "titleZh": "中国展示武装人形机器人：它们会是未来的士兵吗？",
+      "summaryZh": "中国在本周的航展上展示了武装人形机器人。此外，还展出了升级版的反潜飞机以及新型无人机武器和作战能力。",
+      "whyImportant": "此举展示了中国在军事自动化和无人作战技术领域的快速发展。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "6f206875d32358c1",
-      "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+      "id": "f93a781746e16819",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "source": "联合国新闻",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "联合国新闻",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "publishedAt": "2026-12-11T12:00:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "公共安全",
+        "国际组织"
+      ],
+      "score": 71,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "00f1daa0bc0a9330ae9d07ca",
+      "isContinuation": false,
+      "titleZh": "乌克兰：世界卫生组织在伤亡人数激增之际运送创伤急救包",
+      "summaryZh": "鉴于俄罗斯对乌克兰平民的袭击增加，世界卫生组织于周五向关键医疗机构运送了超过1100套紧急手术包。这些物资旨在帮助医疗设施应对大规模伤亡事件中的伤员救治。",
+      "whyImportant": "此举反映了乌克兰境内人道主义危机加剧，医疗资源需求迫切。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ca9a7cd206d450f4",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T14:22:47.000Z",
+      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T14:22:47.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 67,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3bc24a88a3455d54b322530b",
+      "isContinuation": false,
+      "titleZh": "基辅市中心发生汽车炸弹袭击，三名乌克兰高级军事官员丧生",
+      "summaryZh": "准将谢尔希·西尔琴科在基辅的一系列致命袭击中遇害。他是过去12年来在乌克兰遇袭身亡的最高级别军官。",
+      "whyImportant": "高级将领遇刺标志着乌克兰安全局势的严重恶化，可能对军事指挥体系产生影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "5a4dfcf8f6c731c1",
+      "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-      "publishedAt": "2026-12-09T10:59:04.000Z",
-      "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Russian president Vladimir ⁠Putin told his top military commander on Wednesday ⁠that he ⁠believed Russia ​would take the whole of Ukraine’s ⁠southeastern Zaporizhzhia region in time, and that taking ⁠the remainder of Donetsk region ​remained a ‌priority, Reuters reported. In a ‌televised meeting with Putin, ‌chief of general staff Valery Gerasimov said that Ukraine controls around 8% of Donetsk region. Continue reading...",
+      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+      "publishedAt": "2026-12-11T14:36:59.000Z",
+      "summary": "Serhiy Sirchenko, deputy commander of ground operations in northern Ukraine, thought to be among four dead Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "publishedAt": "2026-12-09T10:59:04.000Z"
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "publishedAt": "2026-12-11T14:36:59.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2fd05f6712236fd5a271a446",
+      "isContinuation": false,
+      "titleZh": "消息称乌克兰高级将领在基辅汽车爆炸中丧生",
+      "summaryZh": "乌克兰北部地面行动副指挥官谢尔希·西尔琴科被认为在基辅市中心的汽车爆炸中遇难，事件共造成四人死亡。乌克兰检察总长办公室已将此案定性为恐怖袭击，并由乌克兰安全局展开调查。",
+      "whyImportant": "该事件被定性为恐怖袭击，凸显了乌克兰首都当前面临的安全威胁和内部动荡。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "629a5c391ff77838",
+      "title": "How strong is Hamas in Gaza after years of war?",
+      "source": "DW",
+      "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-11T13:57:00.000Z",
+      "summary": "More than three years after the October 7 attacks, Hamas has lost much of its military leadership and suffered heavy losses. Yet the group remains armed and controls parts of Gaza.",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-11T13:57:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "dc9317fa8cdd39ec19365c2c",
+      "isContinuation": false,
+      "titleZh": "多年战争后，哈马斯在加沙的实力如何？",
+      "summaryZh": "在10月7日袭击事件发生三年多后，哈马斯损失了大部分军事领导层并遭受重创。尽管如此，该组织目前仍持有武装并控制着加沙的部分地区。",
+      "whyImportant": "这表明尽管遭受长期军事打击，哈马斯在加沙地带仍具备一定的生存能力和影响力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "42f81f969b7814ec",
+      "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+      "publishedAt": "2026-12-11T13:24:53.000Z",
+      "summary": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+          "publishedAt": "2026-12-11T13:24:53.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "金融"
+      ],
+      "score": 66,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "fb2540e8a1d44618201d2c80",
+      "isContinuation": false,
+      "titleZh": "以色列在加沙和西岸发动致命袭击，艾森科特上台",
+      "summaryZh": "以色列持续的军事行动造成了人员伤亡。外界普遍担忧，以色列领导层的更迭不太可能改善当地的局势。",
+      "whyImportant": "该报道反映了以色列新政府上台后，巴以冲突并未出现缓和迹象。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "a3b6fbcf9fb470d0",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:20:40.000Z",
+      "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T12:20:40.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 65,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "68c149d4c5839409a2cfc67a",
+      "isContinuation": false,
+      "titleZh": "“没有警报，没有警告”：基辅汽车炸弹袭击现场",
+      "summaryZh": "BBC记者丹·约翰逊在基辅报道汽车爆炸事件时，当地官员下令所有人立即寻找掩体。现场情况显示袭击发生得非常突然。",
+      "whyImportant": "现场报道揭示了基辅居民在袭击发生时面临的突发危险和恐慌情绪。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "02900ca74ee86fc0",
+      "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+      "publishedAt": "2026-12-11T13:00:13.000Z",
+      "summary": "Former US president Barack Obama has come under fire from Chinese social media users for not publicly commenting on the murder of chef Jacky Liang Jiecai in New York, with some accusing him of applying double standards to racial injustice. The backlash intensified after Obama shared his annual list of favourite films, books and music of the year on social media on Wednesday, with comments flooding in questioning why he had not addressed the death of the 42-year-old on the New York subway. Three...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+          "publishedAt": "2026-12-11T13:00:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "科技",
+        "环境",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "chinese",
+        "中国"
+      ],
+      "fingerprint": "9318e6bf3daa97a5bad10034",
+      "isContinuation": false,
+      "titleZh": "中国社交媒体批评奥巴马对梁杰才遇害事件保持沉默",
+      "summaryZh": "美国前总统奥巴马因未就纽约华裔厨师梁杰才遇害一事公开发声，遭到中国社交媒体用户的猛烈抨击。网友质疑其在种族不公问题上存在双重标准，尤其是在他发布年度个人喜好清单后，批评声浪进一步高涨。",
+      "whyImportant": "该事件反映了中国公众对海外华裔安全问题的关注以及对美国政治人物言行的舆论监督。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e4f9e2ef39cc05bc",
+      "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+      "publishedAt": "2026-12-11T05:10:11.000Z",
+      "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on Thursday. “A cloud provider cannot resell systems it does not own,” Huang said in the text, which the South China Morning Post received from Nvidia ahead of his afternoon appearance before the US...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "publishedAt": "2026-12-11T05:10:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "科技",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "71ce145821cc69532df7882f",
+      "isContinuation": false,
+      "titleZh": "英伟达将租赁而非出售Vera Rubin AI系统，以遏制芯片流向中国",
+      "summaryZh": "英伟达首席执行官黄仁勋表示，公司将通过租赁模式向区域云服务商提供下一代Vera Rubin AI系统，而非直接出售。此举旨在通过控制所有权，防止先进芯片被违规转运至中国。",
+      "whyImportant": "这是英伟达为应对美国出口管制政策而采取的更严格的合规与资产管理措施。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "84242220c93ad2ec",
+      "title": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+      "publishedAt": "2026-12-11T02:56:00.000Z",
+      "summary": "The US and China need greater stability on the eve of next week’s meeting between President Donald Trump and his Chinese counterpart Xi Jinping, but shifting political dynamics in both countries threaten to undermine more than a year of relative calm, a long-time American diplomat has said. The two giants were entering uncharted waters, added David Firestein, president and chief executive of the George H.W. Bush Foundation for US-China Relations, given the changing political landscape after the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+          "publishedAt": "2026-12-11T02:56:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "chinese",
+        "中国"
+      ],
+      "fingerprint": "97638df403ace1542757ed15",
+      "isContinuation": false,
+      "titleZh": "特朗普与习近平即将在迈阿密会晤，美中关系面临新的不确定性",
+      "summaryZh": "随着特朗普与习近平会晤临近，美中两国面临更复杂的政治动态，可能破坏过去一年相对稳定的局面。外交专家指出，两国正进入未知的政治领域，双边关系前景充满变数。",
+      "whyImportant": "此次会晤对于评估美中两国在当前政治环境下的外交走向及双边关系稳定性具有重要意义。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "24dbb7798cb8e0fa",
+      "title": "Trump orders scrutiny of ‘pardon industry’ while becoming an honorary FBI agent | First Thing",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+      "publishedAt": "2026-12-11T11:27:05.000Z",
+      "summary": "US president also issues executive order seeking stronger action against minors who commit violent offenses. Plus an astounding revelation about William Shakespeare Don’t already get First Thing in your inbox? Sign up here Good morning. Donald Trump has asked lawyers for the White House to gather information about the lucrative industry surrounding presidential pardons after a string of high-profile clemency cases faced scrutiny for having monetary ties to the president’s allies. Democrats on the incoming House judiciary committee released a report in August that accused Trump of implementing a “pay-to-play system” when granting clemency. The report cited a Reuters investigation that found clemency “brokers” had charged as much as $2m per engagement while lobbying firms had fielded offers of $5m to get a case before Trump. The president has reportedly expressed frustrations with allies accepting large payments in exchange for help with clemency. What has Trump signed about crime? Trump signed an executive order on Thursday outlining model crime legislation for states to adopt, which recommends that minors who commit serious violent crime be considered as adults in criminal proceedi",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/first-thing-trump-scrutiny-pardon-industry-honorary-fbi-agent",
+          "publishedAt": "2026-12-11T11:27:05.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1683,38 +1983,72 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "军事与安全",
-        "国际组织",
-        "持续关注"
+        "国际组织"
       ],
-      "score": 68,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 60,
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "cae3612a9fbc468441dacb67",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "泽连斯基暗示白宫不希望乌克兰赢得战争",
-      "summaryZh": "乌克兰总统泽连斯基对特朗普政府的言辞愈发强硬，并敦促美国在特朗普威胁撤军后继续在欧洲驻军。与此同时，普京表示俄罗斯最终将占领扎波罗热全境，并强调夺取顿涅茨克剩余地区仍是优先事项。",
-      "whyImportant": "此表态反映了乌克兰与特朗普政府之间日益紧张的关系，以及俄罗斯在战场上持续推进的战略意图。",
+      "fingerprint": "bfd227728418af2a45b56503",
+      "isContinuation": false,
+      "titleZh": "特朗普下令审查“特赦产业”，并签署关于未成年人犯罪的行政令",
+      "summaryZh": "特朗普要求白宫律师调查围绕总统特赦权的利益输送问题，此前有报道称存在“付费换特赦”的现象。此外，他还签署了一项行政令，建议将犯有严重暴力罪行的未成年人按成年人标准进行司法处理。",
+      "whyImportant": "此举反映了美国政府对总统特赦权滥用指控的应对，以及在未成年人司法政策上的重大立场转变。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "eaaaf5936a65fb4e",
-      "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-      "publishedAt": "2026-12-09T09:06:06.000Z",
-      "summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+      "id": "863f740f1683e577",
+      "title": "Japan’s viral baby monkey Punch dies",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+      "publishedAt": "2026-12-11T09:40:33.000Z",
+      "summary": "Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online. The Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House with his charm and sad backstory. Punch’s mother had abandoned ⁠him when he was born at the Ichikawa ‌City Zoo in the summer of 2025, leaving the newborn isolated in the...",
       "language": "",
-      "region": "middle-east",
+      "region": "china",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-          "publishedAt": "2026-12-09T09:06:06.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+          "publishedAt": "2026-12-11T09:40:33.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "国际组织"
+      ],
+      "score": 58,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0126204b8fa177e5580fd840",
+      "isContinuation": false,
+      "titleZh": "日本网红小猴子“Punch”去世",
+      "summaryZh": "因与毛绒猩猩玩偶相依为命而走红全球的日本雪猴“Punch”于周五去世。这只被母亲遗弃的小猴子曾因其感人的故事在网上引发广泛关注和哀悼。",
+      "whyImportant": "这只小猴子的离世在社交媒体上引发了全球范围内的情感共鸣与关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d3ccf511cc7a24d0",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:40:39.000Z",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T11:40:39.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1725,183 +2059,32 @@
         "美国重点"
       ],
       "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "china",
+      "topicName": "中国与世界",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "499c081df0997f984b92b388",
+      "fingerprint": "35d949b6a574c673c1f26c4b",
       "isContinuation": false,
-      "titleZh": "伊拉克寻求重获主权的努力引发土耳其与伊朗的分歧",
-      "summaryZh": "安卡拉方面认为一个更强大的巴格达政府带来了机遇，而德黑兰则担心其在伊拉克的影响力会被华盛顿削弱。这一地缘政治博弈凸显了该地区大国在伊拉克主权问题上的不同立场。",
-      "whyImportant": "伊拉克的自主权诉求正在重塑中东地区大国之间的势力平衡与外交关系。",
+      "titleZh": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续抗争",
+      "summaryZh": "随着以色列新政府上台并取代内塔尼亚胡，美国总统特朗普已邀请新任总理加迪·艾森科特访问白宫。内塔尼亚胡则表示将继续进行政治斗争。",
+      "whyImportant": "以色列政权的更迭及美国对此的表态，将对中东地区的政治格局产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "47dd6fab2efe4c3d",
-      "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-      "publishedAt": "2026-12-09T03:05:52.000Z",
-      "summary": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choose him as his White House press secretary, Michael Waltz recorded a television ad in which he described himself as a combat veteran disgusted by Trump’s failure to serve in Vietnam and his disrespectful comments about prisoners of war. In the ad, produced during the 2016 Republican presidential primary campaign by anti-Trump conservatives, Waltz introduced himself with his military rank, Lt Col, and said: “I’ve served multiple tours in Afghanistan as a special forces commander, and I’m here to tell you the truth about Donald Trump. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-          "publishedAt": "2026-12-09T03:05:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ca246fb7743b49d198887072",
-      "isContinuation": false,
-      "titleZh": "白宫新任新闻秘书曾在2016年敦促共和党选民“立即阻止特朗普”",
-      "summaryZh": "迈克尔·沃尔兹在2016年曾出演竞选广告，谴责特朗普在服役记录及战俘言论上的表现。当时作为退伍军人的沃尔兹对特朗普持强烈批评态度，这与他如今担任特朗普新闻秘书的身份形成鲜明对比。",
-      "whyImportant": "这一过往言论揭示了特朗普政府内部人员立场转变的复杂性，并可能引发公众对其政治一致性的讨论。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1e2fd6bca59c84de",
-      "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-      "publishedAt": "2026-12-08T20:24:44.000Z",
-      "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further Russian aggression, after Donald Trump threatened to cut aid to Kyiv and reduce the US military presence in Europe. The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-          "publishedAt": "2026-12-08T20:24:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 56,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c11d20be9a0b2c223640307e",
-      "isContinuation": false,
-      "titleZh": "泽连斯基敦促美国在特朗普威胁撤军后继续在欧洲驻军",
-      "summaryZh": "泽连斯基认为美国在欧洲的驻军是威慑俄罗斯侵略的关键。此前，特朗普以政府拨款问题为由，威胁若国会不配合将削减对乌援助并撤出驻欧美军。",
-      "whyImportant": "此举凸显了乌克兰对美国军事支持的极度依赖，以及特朗普的政策威胁对北约安全架构构成的挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d7e5ec97c8abf6f2",
-      "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-      "publishedAt": "2026-12-09T09:25:32.000Z",
-      "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email, free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
-          "publishedAt": "2026-12-09T09:25:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "能源"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "cb2fb0bb3dd5e7a6eddc1408",
-      "isContinuation": false,
-      "titleZh": "住房倡导者警告：澳大利亚建筑规范的变更可能导致房屋更热、账单更高",
-      "summaryZh": "澳大利亚政府计划修改国家建筑规范以简化新房建设流程，但批评者认为这会削弱能源效率和无障碍标准。此举被指主要为了增加开发商利润，却可能导致租户在极端天气下生活成本上升。",
-      "whyImportant": "该政策调整引发了关于住房可负担性、能源效率与开发商利益之间平衡的社会争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b7e109f39b0ad19a",
-      "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-      "publishedAt": "2026-12-09T09:15:54.000Z",
-      "summary": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-          "publishedAt": "2026-12-09T09:15:54.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "军事与安全"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c90449b88431231571aaf69b",
-      "isContinuation": false,
-      "titleZh": "伊朗外长阿拉格齐访问伊拉克：为何此行意义重大",
-      "summaryZh": "伊朗外长阿拉格齐访问巴格达，旨在应对美国在边境贸易和武装组织问题上对伊拉克施加的压力。此行反映了伊朗试图巩固其在伊拉克的影响力，以对抗美国的制裁与外交施压。",
-      "whyImportant": "伊朗与伊拉克的互动是美伊在中东地区博弈的重要组成部分，直接影响地区安全局势。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3d35a3f731f2bb91",
-      "title": "‘This is not a bad sign’: Hong Kong’s IPO market forecast to weather a softer 2027",
+      "id": "1dfb5c7280253cff",
+      "title": "Hong Kong tightens rules on ‘family doctor’ title under proposed healthcare bill",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027",
-      "publishedAt": "2026-12-09T08:37:05.000Z",
-      "summary": "Hong Kong’s initial public offering (IPO) fundraising is expected to decline from its 2026 peak, with momentum unlikely to rebound until the second quarter of next year at the earliest, according to KPMG. The auditing and consulting firm forecast on Wednesday that 130 to 150 deals would raise about HK$300 billion (US$38.3 billion) next year, a decline of about 27 per cent from 2026, although Hong Kong would still have a strong chance of remaining among the world’s top three IPO fundraising...",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards",
+      "publishedAt": "2026-12-11T09:56:42.000Z",
+      "summary": "Hong Kong doctors will need to meet defined standards and complete designated training before they can call themselves “family doctors”, under a government proposal to step up regulation of primary healthcare professionals. Secretary for Health Lo Chung-mau told lawmakers on Friday that the proposed Primary Healthcare Bill could help the public identify appropriate services. He added that doctors who did not obtain the family doctor title could continue to practise. The bill would strengthen...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3377420/not-bad-sign-hong-kongs-ipo-market-forecast-weather-softer-2027",
-          "publishedAt": "2026-12-09T08:37:05.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377756/hong-kong-plans-restrict-family-doctor-title-those-who-meet-standards",
+          "publishedAt": "2026-12-11T09:56:42.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1910,18 +2093,101 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融"
+        "国际组织",
+        "专题·中国与世界"
       ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "9d7aa5b5bd097c1f9b51c40f",
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "b3442cdadf13480c6b27d5ae",
       "isContinuation": false,
-      "titleZh": "“这不是坏迹象”：香港IPO市场预计在2027年趋于平稳",
-      "summaryZh": "毕马威预测香港IPO筹资额在2026年达到峰值后，2027年将有所回落，预计筹资约3000亿港元。尽管交易量预计下降，但香港仍有望保持全球前三大IPO筹资中心地位。",
-      "whyImportant": "该预测反映了全球金融环境变化下，香港作为国际金融中心在资本市场表现上的韧性与调整。",
+      "titleZh": "香港拟通过医疗法案，收紧“家庭医生”头衔使用规范",
+      "summaryZh": "香港政府提议通过《基层医疗法案》，要求医生必须达到特定标准并完成指定培训，方可自称“家庭医生”。此举旨在加强基层医疗专业监管，帮助公众识别合适的医疗服务。",
+      "whyImportant": "该法案的实施将规范香港基层医疗市场，提升公众对医疗服务质量的辨识度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1fae9f1952c3f0f2",
+      "title": "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
+      "publishedAt": "2026-12-11T06:30:08.000Z",
+      "summary": "This article was first published on November 11, 2001. China would officially join as a WTO member state on December 11 the same year. China secures WTO membership Mainland delegation will present special signature by President Jiang to fast-track approval process, say sources By Mark O’Neill and Esther Lam China’s admission to the World Trade Organisation was approved last night in a sign of its growing power and acceptance by the world’s economic giants. Mainland sources told the Sunday...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
+          "publishedAt": "2026-12-11T06:30:08.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·中国与世界"
+      ],
+      "score": 64,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "china",
+        "中国"
+      ],
+      "fingerprint": "130d501a2b41ea3495c4c47d",
+      "isContinuation": false,
+      "titleZh": "“历史的必然”：回顾2001年中国加入世贸组织",
+      "summaryZh": "本文回顾了2001年12月11日中国正式加入世界贸易组织的历史时刻。这一里程碑事件标志着中国经济实力的增长及全球经济体系对其的接纳。",
+      "whyImportant": "重温中国加入世贸组织的历史，有助于理解中国在全球经济一体化进程中的角色演变。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f3e1944e5815d352",
+      "title": "Hong Kong’s proposed HK$54.7b water network upgrade to fix 570km of ageing mains",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
+      "publishedAt": "2026-12-11T14:56:17.000Z",
+      "summary": "Hong Kong authorities have proposed to upgrade the city's water network with HK$54.7 billion of investment, fixing about 570km of high-risk mains over 10 years, including a five-year goal to cut pipe bursts and serious leaks by up to 30 per cent. The Development Bureau submitted the proposal to the Legislative Council on Friday, covering pipe replacement and repair works, installing additional valves, implementing measures to reduce water pressure in drainage and building a smart supply...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3377800/hong-kongs-proposed-hk547b-water-network-upgrade-fix-570km-ageing-mains",
+          "publishedAt": "2026-12-11T14:56:17.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "专题·中国与世界"
+      ],
+      "score": 63,
+      "topic": "china",
+      "topicName": "中国与世界",
+      "topicMatch": true,
+      "topicKeywords": [
+        "中国"
+      ],
+      "fingerprint": "fdae9751a67a4ef86cec7701",
+      "isContinuation": false,
+      "titleZh": "香港拟投资547亿港元升级供水网络，修复570公里老化水管",
+      "summaryZh": "香港发展局向立法会提交建议，计划在10年内投入547亿港元修复570公里高风险水管。目标是在五年内将水管爆裂及严重渗漏事故减少30%。",
+      "whyImportant": "此项大规模基建投资旨在提升香港供水系统的可靠性，减少因水管老化带来的城市运行风险。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
