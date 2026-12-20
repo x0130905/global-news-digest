@@ -1,44 +1,87 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T13:58:53.804Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T04:56:01.007Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "security",
-    "name": "军事、安全与突发事件",
-    "description": "追踪冲突、军备、公共安全和仍在发展的重大事件",
-    "query": "military security conflict breaking crisis",
+    "slug": "economy-finance",
+    "name": "全球经济与金融",
+    "description": "追踪增长、贸易、通胀、利率、金融市场与供应链",
+    "query": "global economy finance trade inflation interest rates",
     "keywords": [
-      "military",
-      "war",
-      "missile",
-      "security",
-      "attack",
-      "ceasefire",
-      "军事",
-      "战争",
-      "导弹",
-      "袭击",
-      "停火",
-      "突发"
+      "economy",
+      "trade",
+      "tariff",
+      "inflation",
+      "market",
+      "bank",
+      "interest rate",
+      "经济",
+      "贸易",
+      "通胀",
+      "金融",
+      "利率"
     ],
-    "accent": "#f97316"
+    "accent": "#10b981"
   },
-  "overview": "今日专题“军事、安全与突发事件”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“全球经济与金融”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "f53cab4ea936f0eb",
-      "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
+      "id": "344cb1242995acce",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-      "publishedAt": "2026-12-14T12:23:22.000Z",
-      "summary": "Risk of AI cyber-attacks is high on agenda in meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas Don’t already get First Thing in your inbox? Sign up here Good morning. World leaders have urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of Australia, Canada, Germany and Mexico met top tech CEOs, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Australia’s prime minister, Anthony Albanese, said: “The world’s major AI companies … must be a solution, not an accelerant to the issue of global hacking, which we are seeing become more and more prevalent in advanced economies.” Why is Howard Lutnick under pressure over AI? The US commerce secretary is coming under increasing fire, including from Republicans, over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to face intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. Who has the UK blamed ",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-          "publishedAt": "2026-12-14T12:23:22.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "publishedAt": "2026-12-19T22:47:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "突发",
+        "经济",
+        "军事与安全",
+        "专题·全球经济与金融"
+      ],
+      "score": 81,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "trade",
+        "经济"
+      ],
+      "fingerprint": "ee13ae5fce964f5088622aa3",
+      "isContinuation": false,
+      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
+      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
+      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ef432138cd499419",
+      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+      "publishedAt": "2026-12-20T04:00:14.000Z",
+      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+          "publishedAt": "2026-12-20T04:00:14.000Z"
         }
       ],
       "sourceCount": 1,
@@ -47,132 +90,41 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "突发",
-        "外交",
         "金融",
-        "军事与安全",
-        "科技",
+        "能源",
         "国际组织",
-        "专题·军事、安全与突发事件"
+        "专题·全球经济与金融"
       ],
-      "score": 90,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 78,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "market",
+        "金融"
       ],
-      "fingerprint": "df9b302dc3efddd308f4d5e8",
+      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
       "isContinuation": false,
-      "titleZh": "G20领导人警告科技巨头AI威胁，普京将向迈阿密峰会发表讲话",
-      "summaryZh": "G20领导人在迈阿密峰会上敦促科技巨头加强对人工智能的监管，以应对AI驱动的网络攻击风险。与此同时，美国商务部长卢特尼克因涉及芯片出口争议面临国会质询。",
-      "whyImportant": "全球领导人对AI安全问题的集体关注，凸显了人工智能在国家安全与全球治理中的核心地位。",
+      "titleZh": "中国东部出土万年前海洋文明遗迹",
+      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
+      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c89d9f80a94bb638",
-      "title": "EU sanctions Iran cyber unit over France fridge sabotage",
+      "id": "7e9b3aa4f7e9f8ce",
+      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-      "publishedAt": "2026-12-14T13:22:11.000Z",
-      "summary": "The EU on Monday imposed sanctions on a cyber unit run by Iran’s Revolutionary Guards and three commanders over hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”. “In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations,...",
+      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+      "publishedAt": "2026-12-20T02:00:07.000Z",
+      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-          "publishedAt": "2026-12-14T13:22:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "外交",
-        "金融",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 79,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "4d446fda84d2af0e36cf6893",
-      "isContinuation": false,
-      "titleZh": "欧盟因法国冰箱遭破坏事件制裁伊朗网络部队",
-      "summaryZh": "欧盟周一宣布对伊朗革命卫队下属的一个网络部队及三名指挥官实施制裁。该部队被指控对法国及其他国家的工业控制系统发动大规模破坏性攻击，包括导致法国700家超市的冷藏系统瘫痪。",
-      "whyImportant": "此举标志着欧盟在应对针对关键基础设施的网络攻击方面采取了更严厉的制裁措施。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5f259319c8b901f2",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T12:38:03.000Z",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T12:38:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "5cc246d93b6725c92f92fd3a",
-      "isContinuation": false,
-      "titleZh": "哥伦比亚军方称无人机袭击造成六名士兵死亡、九人受伤",
-      "summaryZh": "哥伦比亚军方表示，周日发生的无人机袭击造成六名士兵死亡、九人受伤。此前几天，哥伦比亚总统阿韦拉多·德拉埃斯皮里利亚曾称其直升机在上周遭到无人机袭击。",
-      "whyImportant": "无人机袭击事件的频发加剧了哥伦比亚国内的安全局势紧张。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cd53ba1e6368f39f",
-      "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-      "publishedAt": "2026-12-14T13:00:08.000Z",
-      "summary": "China is developing a new generation of electronic military systems built around unmanned platforms and electromagnetic warfare in the hope of achieving zero casualties in future conflicts. And as artificial intelligence revolutionises modern warfare, conflicts will become group fights among large-scale uncrewed platforms, from robot dogs and ground vehicles to aerial drones, according to China Electronics Corporation (CEC). Speaking at a forum on the sidelines of the Zhuhai air show on...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-          "publishedAt": "2026-12-14T13:00:08.000Z"
+          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+          "publishedAt": "2026-12-20T02:00:07.000Z"
         }
       ],
       "sourceCount": 1,
@@ -181,42 +133,79 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全",
-        "科技",
-        "公共安全",
-        "专题·军事、安全与突发事件"
+        "经济",
+        "专题·全球经济与金融"
       ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "military",
-        "war",
-        "军事"
+        "经济"
       ],
-      "fingerprint": "4d62fc20aad017fa3ccaf8ef",
+      "fingerprint": "29ee35527556209b9f9d3846",
       "isContinuation": false,
-      "titleZh": "机器狗、无人机与数据：中国AI驱动的互联战争愿景",
-      "summaryZh": "中国电子科技集团表示，中国正致力于开发以无人平台和电磁战为核心的新一代电子军事系统。未来战争将演变为大规模无人平台之间的集群对抗，旨在实现零伤亡目标。",
-      "whyImportant": "中国在无人化与智能化军事技术上的布局，反映了全球军事作战模式的重大转型。",
+      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
+      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
+      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "2f8f3c78c450bc51",
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+      "id": "3a8f6e6c9bf1e95d",
+      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+      "publishedAt": "2026-12-19T23:00:10.000Z",
+      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+          "publishedAt": "2026-12-19T23:00:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·全球经济与金融"
+      ],
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "trade",
+        "经济"
+      ],
+      "fingerprint": "a95e2b2873c9ca957506cf8f",
+      "isContinuation": false,
+      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
+      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
+      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f3cd52df59374af0",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "publishedAt": "2026-12-14T11:48:32.000Z",
-      "summary": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "publishedAt": "2026-12-19T20:52:16.000Z",
+      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-          "publishedAt": "2026-12-14T11:48:32.000Z"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+          "publishedAt": "2026-12-19T20:52:16.000Z"
         }
       ],
       "sourceCount": 1,
@@ -225,80 +214,40 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "公共安全",
-        "专题·军事、安全与突发事件"
+        "金融",
+        "军事与安全",
+        "专题·全球经济与金融"
       ],
-      "score": 73,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "attack",
-        "突发"
+        "bank",
+        "金融"
       ],
-      "fingerprint": "9ab8ecf2a26e5468f3563d69",
+      "fingerprint": "e4c13a3afafa4d93985a7b49",
       "isContinuation": false,
-      "titleZh": "也门冲突加剧，塔伊兹一家医院遭袭",
-      "summaryZh": "随着也门各地战斗升级，塔伊兹的塞拉总医院残疾人中心遭到袭击。当地官员将此次造成平民伤亡的袭击归咎于胡塞武装。",
-      "whyImportant": "针对医疗设施的袭击进一步恶化了也门本已严峻的人道主义危机。",
+      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
+      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
+      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7c908faa74318b00",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "id": "6874971a9131a38e",
+      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "publishedAt": "2026-12-14T12:09:25.000Z",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "publishedAt": "2026-12-19T15:19:00.000Z",
+      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "publishedAt": "2026-12-14T12:09:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 72,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "2188f828b08ee94b62ed8395",
-      "isContinuation": false,
-      "titleZh": "中国地震造成至少62人死亡，救援人员在零下低温中搜寻幸存者",
-      "summaryZh": "中国甘肃省发生5.4级地震，导致多处房屋倒塌，造成至少62人死亡，数十人被困。救援人员正在严寒天气下争分夺秒地进行搜救工作。",
-      "whyImportant": "此次地震造成的人员伤亡和恶劣救援环境引发了对灾区救援进展的广泛关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "07dbce725ba1b5b3",
-      "title": "Serbia: UN official calls for investigation after deadly blast",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-          "publishedAt": "2026-12-14T12:00:00.000Z"
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+          "publishedAt": "2026-12-19T15:19:00.000Z"
         }
       ],
       "sourceCount": 1,
@@ -307,84 +256,43 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
+        "金融",
         "军事与安全",
         "国际组织",
-        "专题·军事、安全与突发事件"
+        "专题·全球经济与金融"
       ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "military",
-        "军事"
+        "market",
+        "金融"
       ],
-      "fingerprint": "78e1ddf7d828b723812b82cf",
+      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
       "isContinuation": false,
-      "titleZh": "塞尔维亚：联合国官员呼吁对致命爆炸事件进行调查",
-      "summaryZh": "塞尔维亚首都贝尔格莱德附近一家军用炸药厂上周末发生致命爆炸。联合国高级官员对此表示慰问，提供紧急援助并呼吁尽快展开调查。",
-      "whyImportant": "国际社会的介入凸显了该工业事故对当地安全与公共秩序的影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e2d1f4719a90fd5d",
-      "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-      "publishedAt": "2026-12-14T08:34:18.000Z",
-      "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-          "publishedAt": "2026-12-14T08:34:18.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "金融",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "974bb2d357ef92cf5bd372f6",
-      "isContinuation": false,
-      "titleZh": "巴勒斯坦墓地遭袭，定居者行为波及逝者",
-      "summaryZh": "在被占领的约旦河西岸，巴勒斯坦人的坟墓和墓地正遭到定居者的破坏。这一行为引发了对逝者尊严及当地局势的担忧。",
-      "whyImportant": "针对宗教和文化遗迹的破坏行为加剧了该地区本已紧张的民族与宗教矛盾。",
+      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
+      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
+      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "c89d9f80a94bb638",
-      "title": "EU sanctions Iran cyber unit over France fridge sabotage",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-      "publishedAt": "2026-12-14T13:22:11.000Z",
-      "summary": "The EU on Monday imposed sanctions on a cyber unit run by Iran’s Revolutionary Guards and three commanders over hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”. “In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations,...",
+      "id": "ce86e9eb33ee66db",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "publishedAt": "2026-12-20T03:07:36.000Z",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-          "publishedAt": "2026-12-14T13:22:11.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "publishedAt": "2026-12-20T03:07:36.000Z"
         }
       ],
       "sourceCount": 1,
@@ -394,40 +302,231 @@
       "tags": [
         "全球焦点",
         "突发",
-        "外交",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5b0764936e2696052a164e05",
+      "isContinuation": false,
+      "titleZh": "威廉王子时隔13年将访问澳大利亚，悉尼被选为“为地球奋斗奖”主办城市",
+      "summaryZh": "威廉王子宣布悉尼将主办2027年“为地球奋斗奖”，该奖项旨在资助环保项目。预计威廉王子将于明年访问澳大利亚，这将是他十多年来的首次访问。",
+      "whyImportant": "此举旨在提升澳大利亚在国际环保议程中的地位，并加强英国王室与澳大利亚的联系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "282956d092089d24",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "publishedAt": "2026-12-20T02:27:23.000Z",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+          "publishedAt": "2026-12-20T02:27:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3c5286395ad63a9c033e8f21",
+      "isContinuation": false,
+      "titleZh": "澳大利亚的夏季网络攻击潮：为何“黑客末日”可能远未结束",
+      "summaryZh": "澳大利亚正面临频繁的网络攻击，大量企业和客户的数据遭到泄露。专家警告称，在人工智能技术的推动下，此类数据泄露事件未来可能会持续增加。",
+      "whyImportant": "网络安全威胁的常态化对澳大利亚的商业环境和个人隐私保护构成了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c321bbb59a1a3c5c",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "publishedAt": "2026-12-20T00:29:45.000Z",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "publishedAt": "2026-12-20T00:29:45.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b64d244d31dddcaa427bcdf2",
+      "isContinuation": false,
+      "titleZh": "澳大利亚内政部及多家零售商遭遇网络攻击，全国严阵以待",
+      "summaryZh": "澳大利亚内政部因遭受网络攻击被迫关闭部分在线服务，零售商Kmart和Aldi也受到波及。政府正努力应对这一波由人工智能驱动的攻击浪潮。",
+      "whyImportant": "政府核心部门受袭凸显了国家关键基础设施在面对现代网络威胁时的脆弱性。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d821d2248de94085",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "publishedAt": "2026-12-20T00:05:33.000Z",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "publishedAt": "2026-12-20T00:05:33.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "f48d3b99565efe577a646ca9",
+      "isContinuation": false,
+      "titleZh": "古巴总统警告：若美国入侵将引发“人间地狱”",
+      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔发表声明，警告称任何针对古巴的军事攻击都将导致灾难性的后果。他强调古巴将坚决抵御外部入侵。",
+      "whyImportant": "此言论反映了古巴与美国之间持续紧张的地缘政治关系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "befb144b51d4521c",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "publishedAt": "2026-12-19T23:43:01.000Z",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+          "publishedAt": "2026-12-19T23:43:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "ff466fcf5712c7786ea74388",
+      "isContinuation": false,
+      "titleZh": "如何追溯澳大利亚的高温历史？古树提供关键线索",
+      "summaryZh": "科学家通过分析塔斯马尼亚古树的样本，研究了过去两千年的气候变化。研究表明，澳大利亚目前的气温可能已达到十万年来的最高水平。",
+      "whyImportant": "这项研究为理解全球气候变暖的长期趋势提供了重要的科学证据。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f3cd52df59374af0",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "publishedAt": "2026-12-19T20:52:16.000Z",
+      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+          "publishedAt": "2026-12-19T20:52:16.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
         "金融",
-        "专题·军事、安全与突发事件"
+        "军事与安全",
+        "专题·全球经济与金融"
       ],
-      "score": 79,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "attack",
-        "突发"
+        "bank",
+        "金融"
       ],
-      "fingerprint": "4d446fda84d2af0e36cf6893",
+      "fingerprint": "e4c13a3afafa4d93985a7b49",
       "isContinuation": false,
-      "titleZh": "欧盟因法国冰箱遭破坏事件制裁伊朗网络部队",
-      "summaryZh": "欧盟周一宣布对伊朗革命卫队下属的一个网络部队及三名指挥官实施制裁。该部队被指控对法国及其他国家的工业控制系统发动大规模破坏性攻击，包括导致法国700家超市的冷藏系统瘫痪。",
-      "whyImportant": "此举标志着欧盟在应对针对关键基础设施的网络攻击方面采取了更严厉的制裁措施。",
+      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
+      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
+      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "5f259319c8b901f2",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T12:38:03.000Z",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "id": "6874971a9131a38e",
+      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "publishedAt": "2026-12-19T15:19:00.000Z",
+      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T12:38:03.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+          "publishedAt": "2026-12-19T15:19:00.000Z"
         }
       ],
       "sourceCount": 1,
@@ -436,293 +535,41 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "5cc246d93b6725c92f92fd3a",
-      "isContinuation": false,
-      "titleZh": "哥伦比亚军方称无人机袭击造成六名士兵死亡、九人受伤",
-      "summaryZh": "哥伦比亚军方表示，周日发生的无人机袭击造成六名士兵死亡、九人受伤。此前几天，哥伦比亚总统阿韦拉多·德拉埃斯皮里利亚曾称其直升机在上周遭到无人机袭击。",
-      "whyImportant": "无人机袭击事件的频发加剧了哥伦比亚国内的安全局势紧张。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2f8f3c78c450bc51",
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "publishedAt": "2026-12-14T11:48:32.000Z",
-      "summary": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-          "publishedAt": "2026-12-14T11:48:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "公共安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 73,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "9ab8ecf2a26e5468f3563d69",
-      "isContinuation": false,
-      "titleZh": "也门冲突加剧，塔伊兹一家医院遭袭",
-      "summaryZh": "随着也门各地战斗升级，塔伊兹的塞拉总医院残疾人中心遭到袭击。当地官员将此次造成平民伤亡的袭击归咎于胡塞武装。",
-      "whyImportant": "针对医疗设施的袭击进一步恶化了也门本已严峻的人道主义危机。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "07dbce725ba1b5b3",
-      "title": "Serbia: UN official calls for investigation after deadly blast",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-          "publishedAt": "2026-12-14T12:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "军事"
-      ],
-      "fingerprint": "78e1ddf7d828b723812b82cf",
-      "isContinuation": false,
-      "titleZh": "塞尔维亚：联合国官员呼吁对致命爆炸事件进行调查",
-      "summaryZh": "塞尔维亚首都贝尔格莱德附近一家军用炸药厂上周末发生致命爆炸。联合国高级官员对此表示慰问，提供紧急援助并呼吁尽快展开调查。",
-      "whyImportant": "国际社会的介入凸显了该工业事故对当地安全与公共秩序的影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e2d1f4719a90fd5d",
-      "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-      "publishedAt": "2026-12-14T08:34:18.000Z",
-      "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-          "publishedAt": "2026-12-14T08:34:18.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
         "金融",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "974bb2d357ef92cf5bd372f6",
-      "isContinuation": false,
-      "titleZh": "巴勒斯坦墓地遭袭，定居者行为波及逝者",
-      "summaryZh": "在被占领的约旦河西岸，巴勒斯坦人的坟墓和墓地正遭到定居者的破坏。这一行为引发了对逝者尊严及当地局势的担忧。",
-      "whyImportant": "针对宗教和文化遗迹的破坏行为加剧了该地区本已紧张的民族与宗教矛盾。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5ac14809f0e14e5c",
-      "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "publishedAt": "2026-12-14T08:32:52.000Z",
-      "summary": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "publishedAt": "2026-12-14T08:32:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "639e32385f61410569390bc4",
-      "isContinuation": false,
-      "titleZh": "数百人在邦迪海滩默哀，纪念恐怖袭击一周年",
-      "summaryZh": "澳大利亚邦迪海滩举行仪式，纪念一年前发生的恐怖袭击事件。总督萨姆·莫斯廷在现场赞扬了冲浪救生员在危机中的勇气与同情心，并强调社区正在愈合与重建。",
-      "whyImportant": "此次纪念活动反映了当地社区在经历创伤后的团结与韧性。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "39640beb6981e4e0",
-      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "publishedAt": "2026-12-14T05:00:25.000Z",
-      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-          "publishedAt": "2026-12-14T05:00:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "国际组织",
+        "专题·全球经济与金融"
       ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
+        "market",
+        "金融"
       ],
-      "fingerprint": "25ed67e31d7c9b802480edc0",
+      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
       "isContinuation": false,
-      "titleZh": "英国制造的弹药疑似用于沙特对也门的致命空袭",
-      "summaryZh": "分析显示，沙特对也门一处拘留中心发动的空袭中，疑似使用了英国雷神公司生产的“铺路IV”制导系统弹药。该袭击造成至少57人死亡，是近期也门冲突中最严重的事件之一。",
-      "whyImportant": "此发现引发了关于英国武器出口政策及其在也门冲突中责任的广泛争议。",
+      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
+      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
+      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "f45654c719f0146b",
-      "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-      "publishedAt": "2026-12-14T12:45:01.000Z",
-      "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the weekend, as the investment platform becomes the latest business to be hit by hackers. The company, which manages billions of pounds of assets for clients, said the incident resulted in a “small number” of customers being accessed by a third party. However, it added that no customer assets or investments were accessed. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-          "publishedAt": "2026-12-14T12:45:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "869d5005d2cf2b5f0b9f092f",
-      "isContinuation": false,
-      "titleZh": "投资平台AJ Bell称客户数据在网络攻击中遭泄露",
-      "summaryZh": "投资平台AJ Bell周末遭遇网络攻击，导致少量客户数据被第三方访问。公司表示，客户的资产和投资并未受到影响。",
-      "whyImportant": "金融科技平台接连遭遇黑客攻击，凸显了金融行业在数字化转型中面临的数据安全挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "445b03659f3101ef",
-      "title": "Players attack referee at a Uganda match over a decision dispute",
+      "id": "b7d67774d7ba6639",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-      "publishedAt": "2026-12-14T12:23:52.000Z",
-      "summary": "A fight broke out between a referee and a player at a football match in Uganda following a dispute",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "publishedAt": "2026-12-20T03:55:02.000Z",
+      "summary": "Australia’s most powerful government department has come under cyber attack.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-          "publishedAt": "2026-12-14T12:23:52.000Z"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "publishedAt": "2026-12-20T03:55:02.000Z"
         }
       ],
       "sourceCount": 1,
@@ -731,39 +578,35 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
         "突发"
       ],
-      "fingerprint": "1792e3a487e5b3013c87bb1c",
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b2964306cc54692c97722af7",
       "isContinuation": false,
-      "titleZh": "乌干达一场足球赛因判罚争议引发球员袭击裁判事件",
-      "summaryZh": "在乌干达举行的一场足球比赛中，因对判罚存在争议，球员与裁判之间爆发了肢体冲突。目前相关事件细节仍在进一步了解中。",
-      "whyImportant": "此类暴力事件引发了对体育赛事现场安全管理及球员职业素养的关注。",
+      "titleZh": "澳大利亚内政部遭遇网络攻击",
+      "summaryZh": "澳大利亚政府的核心部门内政部近日遭到网络攻击。目前相关部门正在评估受影响的范围。",
+      "whyImportant": "政府部门遭袭引发了公众对国家数据安全和行政系统稳定性的担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "fa6b8ac978e7c9cd",
-      "title": "Can Sarawak’s election win change how Malaysia shares its gas wealth?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth",
-      "publishedAt": "2026-12-14T09:30:08.000Z",
-      "summary": "Sarawak’s premier Abang Johari Openg used Saturday’s landslide election victory in the oil-rich Malaysian state on Borneo to press the federal government for more control over its gas, much of which goes to buyers across Asia. Before the vote, he set a year-end deadline for a deal on who can buy and sell the fuel within Sarawak. The win strengthens Sarawak’s hand in talks with Prime Minister Anwar Ibrahim, according to analysts. Getting more gas to the state’s factories and power plants depends...",
+      "id": "7c15a53a025aa32c",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "publishedAt": "2026-12-20T03:32:09.000Z",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth",
-          "publishedAt": "2026-12-14T09:30:08.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+          "publishedAt": "2026-12-20T03:32:09.000Z"
         }
       ],
       "sourceCount": 1,
@@ -772,43 +615,74 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "军事与安全",
-        "能源",
-        "国际组织",
-        "专题·军事、安全与突发事件"
+        "突发"
       ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "74c6edf1c2c5e59605630f2a",
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "480ca62c937e979449cbd3c4",
       "isContinuation": false,
-      "titleZh": "砂拉越选举获胜能否改变马来西亚的天然气财富分配方式？",
-      "summaryZh": "砂拉越州总理阿邦佐哈里在选举中取得压倒性胜利，借此向联邦政府施压，要求获得更多天然气资源的控制权。分析人士认为，此次胜选增强了该州在与总理安瓦尔谈判时的筹码。",
-      "whyImportant": "此举可能重塑马来西亚国内能源资源的分配格局及联邦与地方政府的关系。",
+      "titleZh": "土耳其东部发生5.7级地震",
+      "summaryZh": "周日上午，土耳其凡省发生5.7级地震。监控录像记录下了地震发生的瞬间。",
+      "whyImportant": "此次地震可能造成当地基础设施受损及人员伤亡，引发社会关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cce8a56b30b03607",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "publishedAt": "2026-12-20T03:19:54.000Z",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+          "publishedAt": "2026-12-20T03:19:54.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2ffe3dcc88defbf5801e1b21",
+      "isContinuation": false,
+      "titleZh": "澳洲航空飞行员因薪资待遇问题罢工，导致圣诞航班取消",
+      "summaryZh": "由于澳洲航空与其部分飞行员之间长期存在的劳资纠纷，部分圣诞期间的航班被迫取消。此次纠纷仅影响澳洲航空旗下运营区域航线的18架空客A220飞机，约占其国内航班总数的12%。",
+      "whyImportant": "罢工行动扰乱了圣诞假期的航空运输，对区域性旅客出行造成了直接影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "f53cab4ea936f0eb",
-      "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-      "publishedAt": "2026-12-14T12:23:22.000Z",
-      "summary": "Risk of AI cyber-attacks is high on agenda in meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas Don’t already get First Thing in your inbox? Sign up here Good morning. World leaders have urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of Australia, Canada, Germany and Mexico met top tech CEOs, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Australia’s prime minister, Anthony Albanese, said: “The world’s major AI companies … must be a solution, not an accelerant to the issue of global hacking, which we are seeing become more and more prevalent in advanced economies.” Why is Howard Lutnick under pressure over AI? The US commerce secretary is coming under increasing fire, including from Republicans, over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to face intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. Who has the UK blamed ",
+      "id": "ef432138cd499419",
+      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+      "publishedAt": "2026-12-20T04:00:14.000Z",
+      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-          "publishedAt": "2026-12-14T12:23:22.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+          "publishedAt": "2026-12-20T04:00:14.000Z"
         }
       ],
       "sourceCount": 1,
@@ -817,46 +691,41 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "突发",
-        "外交",
         "金融",
-        "军事与安全",
-        "科技",
+        "能源",
         "国际组织",
-        "专题·军事、安全与突发事件"
+        "专题·全球经济与金融"
       ],
-      "score": 90,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 78,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
+        "market",
+        "金融"
       ],
-      "fingerprint": "df9b302dc3efddd308f4d5e8",
+      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
       "isContinuation": false,
-      "titleZh": "G20领导人警告科技巨头AI威胁，普京将向迈阿密峰会发表讲话",
-      "summaryZh": "G20领导人在迈阿密峰会上敦促科技巨头加强对人工智能的监管，以应对AI驱动的网络攻击风险。与此同时，美国商务部长卢特尼克因涉及芯片出口争议面临国会质询。",
-      "whyImportant": "全球领导人对AI安全问题的集体关注，凸显了人工智能在国家安全与全球治理中的核心地位。",
+      "titleZh": "中国东部出土万年前海洋文明遗迹",
+      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
+      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "cd53ba1e6368f39f",
-      "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
+      "id": "7e9b3aa4f7e9f8ce",
+      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-      "publishedAt": "2026-12-14T13:00:08.000Z",
-      "summary": "China is developing a new generation of electronic military systems built around unmanned platforms and electromagnetic warfare in the hope of achieving zero casualties in future conflicts. And as artificial intelligence revolutionises modern warfare, conflicts will become group fights among large-scale uncrewed platforms, from robot dogs and ground vehicles to aerial drones, according to China Electronics Corporation (CEC). Speaking at a forum on the sidelines of the Zhuhai air show on...",
+      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+      "publishedAt": "2026-12-20T02:00:07.000Z",
+      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-          "publishedAt": "2026-12-14T13:00:08.000Z"
+          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+          "publishedAt": "2026-12-20T02:00:07.000Z"
         }
       ],
       "sourceCount": 1,
@@ -865,162 +734,158 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全",
-        "科技",
-        "公共安全",
-        "专题·军事、安全与突发事件"
+        "经济",
+        "专题·全球经济与金融"
       ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "military",
-        "war",
-        "军事"
-      ],
-      "fingerprint": "4d62fc20aad017fa3ccaf8ef",
-      "isContinuation": false,
-      "titleZh": "机器狗、无人机与数据：中国AI驱动的互联战争愿景",
-      "summaryZh": "中国电子科技集团表示，中国正致力于开发以无人平台和电磁战为核心的新一代电子军事系统。未来战争将演变为大规模无人平台之间的集群对抗，旨在实现零伤亡目标。",
-      "whyImportant": "中国在无人化与智能化军事技术上的布局，反映了全球军事作战模式的重大转型。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7c908faa74318b00",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "publishedAt": "2026-12-14T12:09:25.000Z",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "publishedAt": "2026-12-14T12:09:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 72,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "2188f828b08ee94b62ed8395",
-      "isContinuation": false,
-      "titleZh": "中国地震造成至少62人死亡，救援人员在零下低温中搜寻幸存者",
-      "summaryZh": "中国甘肃省发生5.4级地震，导致多处房屋倒塌，造成至少62人死亡，数十人被困。救援人员正在严寒天气下争分夺秒地进行搜救工作。",
-      "whyImportant": "此次地震造成的人员伤亡和恶劣救援环境引发了对灾区救援进展的广泛关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "564a0186be1cf91b",
-      "title": "3 women taken to hospital after explosion at Hong Kong industrial building",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
-      "publishedAt": "2026-12-14T08:46:13.000Z",
-      "summary": "Two women were left unconscious and a third was injured on Monday in an explosion at a food factory in Hong Kong where shattered window fragments were strewn across the street and an air-conditioner dangled from the building. Emergency services received multiple reports of an explosion at Sun Fung Centre on Kwok Shui Road at about 3.10pm. About 60 people were evacuated from the building. At least three windows at the factory facing Kwok Shui Road were shattered, while an air-conditioner on...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
-          "publishedAt": "2026-12-14T08:46:13.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "42af1ebd5e526edf5c1285de",
-      "isContinuation": false,
-      "titleZh": "香港一工业大厦发生爆炸，3名女性送医",
-      "summaryZh": "香港一家食品工厂周一发生爆炸，造成3名女性受伤，其中两人一度昏迷。事故导致大厦窗户破碎，约60人被紧急疏散。",
-      "whyImportant": "该工业事故引发了公众对城市工业建筑安全生产及设施维护的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f2fa582513092fed",
-      "title": "G20 Miami summit opens as Xi Jinping and Donald Trump prepare to meet again",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-      "publishedAt": "2026-12-14T13:41:32.000Z",
-      "summary": "This live article is freely available to our registered users. Please log in or create an account. The two-day G20 summit opens in Miami today, with Chinese President Xi Jinping and US President Donald Trump expected to hold their fourth meeting this year. Leaders from the world’s major economies are gathering at Trump National Doral Miami, the US president’s golf resort in South Florida, to discuss global economic policy. Xi and Trump previously met during Trump’s state visit to Beijing in May,...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-          "publishedAt": "2026-12-14T13:41:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "外交",
         "经济"
       ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "fingerprint": "29ee35527556209b9f9d3846",
+      "isContinuation": false,
+      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
+      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
+      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3a8f6e6c9bf1e95d",
+      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+      "publishedAt": "2026-12-19T23:00:10.000Z",
+      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+          "publishedAt": "2026-12-19T23:00:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·全球经济与金融"
+      ],
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "trade",
+        "经济"
+      ],
+      "fingerprint": "a95e2b2873c9ca957506cf8f",
+      "isContinuation": false,
+      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
+      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
+      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dc60e1de5a165b90",
+      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+      "publishedAt": "2026-12-20T04:00:08.000Z",
+      "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn that untapped domestic demand, gaps in infrastructure and capability, and environmental costs could stand in the way of Indonesia becoming a competitive battery and electric-mobility manufacturing hub in Southeast Asia. Fujian-based Contemporary Amperex Technology (CATL) inaugurated...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+          "publishedAt": "2026-12-20T04:00:08.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "科技",
+        "环境"
+      ],
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "028721b4b74142b9c143a985",
+      "fingerprint": "b1961f5b59e52d8e756f1962",
       "isContinuation": false,
-      "titleZh": "G20迈阿密峰会开幕，习近平与唐纳德·特朗普准备再次会晤",
-      "summaryZh": "为期两天的G20峰会在迈阿密开幕，全球经济政策成为讨论焦点。中国国家主席习近平与美国总统特朗普预计将举行今年以来的第四次会晤。",
-      "whyImportant": "中美两国领导人的会晤对全球经济稳定及双边关系走向具有重要影响。",
+      "titleZh": "宁德时代能否助力印尼实现电动汽车电池雄心？",
+      "summaryZh": "印尼与宁德时代建立合资企业，旨在构建完整的电动汽车供应链。然而分析人士指出，基础设施缺口、国内需求不足及环境成本等挑战，可能阻碍印尼成为东南亚的电池制造中心。",
+      "whyImportant": "该合作对印尼的工业转型至关重要，但其成功与否取决于能否克服多重结构性障碍。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9949dd15b00555ed",
+      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+      "publishedAt": "2026-12-19T20:19:05.000Z",
+      "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+          "publishedAt": "2026-12-19T20:19:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "军事与安全"
+      ],
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b092f5ea23db4660a3a8ec96",
+      "isContinuation": false,
+      "titleZh": "报道称美国认为俄罗斯是塞尔维亚炸药厂爆炸事件的幕后黑手",
+      "summaryZh": "据《纽约时报》报道，美国情报部门认为俄罗斯军事情报机构GRU应对上周末塞尔维亚炸药厂的爆炸事件负责。该事故造成16人死亡，并导致包括多名中国公民在内的1800多人受伤。",
+      "whyImportant": "若指控属实，此事件将加剧地缘政治紧张局势，并引发国际社会对安全威胁的担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "usa": [
     {
-      "id": "3f90820edf6d313c",
-      "title": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
-      "publishedAt": "2026-12-14T12:26:52.000Z",
-      "summary": "Singapore Prime Minister Lawrence Wong is expected to seek an audience with his American counterpart Donald Trump at the G20 in Miami to iron out trade differences over Washington’s proposed tariffs, but the city state will have to jostle with other superpowers for time with the US president at the summit, analysts say. Wong, who is also finance minister, will be in the US until Wednesday to join discussions on innovation and emerging technologies, as well as bilateral meetings on the sidelines...",
+      "id": "344cb1242995acce",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
-          "publishedAt": "2026-12-14T12:26:52.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "publishedAt": "2026-12-19T22:47:05.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1029,76 +894,80 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "外交",
+        "突发",
         "经济",
-        "国际组织"
+        "军事与安全",
+        "专题·全球经济与金融"
       ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3165149df4f59c99385218b5",
+      "score": 81,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "trade",
+        "经济"
+      ],
+      "fingerprint": "ee13ae5fce964f5088622aa3",
       "isContinuation": false,
-      "titleZh": "新加坡总理黄循财能否在G20峰会上与特朗普讨论关税问题？",
-      "summaryZh": "新加坡总理黄循财计划在G20峰会期间寻求与美国总统特朗普会晤，以讨论美国拟议的关税政策对贸易的影响。分析人士指出，由于峰会日程紧凑，他将面临与其他国家领导人竞争会谈时间的挑战。",
-      "whyImportant": "此举反映了小型开放经济体在应对大国贸易保护主义政策时的外交努力。",
+      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
+      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
+      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8acb65ba54725af7",
-      "title": "Remember Jacky Liang – and honour the Asian-American experience",
+      "id": "1b6bd127319c4af6",
+      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
       "source": "SCMP",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
-      "publishedAt": "2026-12-14T12:30:05.000Z",
-      "summary": "In my seminar last week, I made space for students to discuss the murder of Jacky Liang Jiecai. We can’t stop thinking about the 42-year-old Chinese immigrant who died on December 4, after being brutally beaten to near death on a Brooklyn subway platform on Thanksgiving eve. Social media tributes from actors Daniel Dae Kim and Lucy Liu, journalist Lisa Ling and Senator Andy Kim – alongside the tens of thousands who joined in rallies in more than 85 US cities in his name on Saturday – show we are...",
+      "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
+      "publishedAt": "2026-12-20T03:45:05.000Z",
+      "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared “the theatre of operations” so that it becomes “hell on Earth for any invader”. His comments, in a speech marking the final day of Cuba’s legislative session, came amid speculation that the US could...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
-          "publishedAt": "2026-12-14T12:30:05.000Z"
+          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
+          "publishedAt": "2026-12-20T03:45:05.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": true,
       "isNoise": false,
       "tags": [
-        "中国重点",
         "美国重点",
-        "科技",
+        "突发",
+        "军事与安全",
         "国际组织"
       ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 76,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "e0b4a022773d0b1a1d46616b",
+      "fingerprint": "8377ae382047b1eff6ad6b41",
       "isContinuation": false,
-      "titleZh": "铭记梁杰才（Jacky Liang）——致敬亚裔美国人的经历",
-      "summaryZh": "42岁的中国移民梁杰才在感恩节前夕于布鲁克林地铁站遭殴打致死。社会各界人士及数万名民众在全美多地举行集会，以纪念这位受害者并呼吁关注亚裔群体的安全。",
-      "whyImportant": "此事件引发了公众对亚裔美国人所面临的安全威胁及社会歧视问题的广泛关注与讨论。",
+      "titleZh": "古巴回击特朗普的推翻威胁，警告将使其陷入“人间地狱”",
+      "summaryZh": "古巴总统迪亚斯-卡内尔誓言，任何攻击古巴的行为都将面临“人间地狱”。他表示不希望与美国发生军事对抗，但强调古巴已做好充分准备以应对入侵者。",
+      "whyImportant": "此言论反映了古巴在面对美国潜在军事压力时强硬的防御立场。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "61abb1e21b4871ca",
-      "title": "Presidential Message on the 390th Birthday of the National Guard",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
-      "publishedAt": "2026-12-13T21:43:23.000Z",
-      "summary": "For nearly four centuries, the men and women of the National Guard have embodied the courage, devotion, and unshakeable sense of duty that represent the very best of America’s Armed Forces. Today, as we celebrate the Guard’s 390th anniversary, we honor its proud legacy as America’s oldest military force, and we pledge to carry forward […] The post Presidential Message on the 390th Birthday of the National Guard appeared first on The White House.",
+      "id": "b007a8bb00506036",
+      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+      "publishedAt": "2026-12-20T02:24:58.000Z",
+      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm elections. “I hear the few ankle biters out there … I know that there are a few people who wish that we had made even more progress over ‌the last couple of years,” he said, acknowledging the boos. “And I see a few of them...",
       "language": "",
-      "region": "usa",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
-          "publishedAt": "2026-12-13T21:43:23.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+          "publishedAt": "2026-12-20T02:24:58.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1108,39 +977,35 @@
       "tags": [
         "美国重点",
         "军事与安全",
-        "专题·军事、安全与突发事件"
+        "国际组织"
       ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "war",
-        "军事"
-      ],
-      "fingerprint": "760ab9b26d2c5a033ae2d068",
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "6298e267b6f192f47a4a5455",
       "isContinuation": false,
-      "titleZh": "总统就国民警卫队成立390周年发表致辞",
-      "summaryZh": "美国总统在国民警卫队成立390周年之际发表致辞，赞扬其作为美国最古老军事力量的勇气与奉献精神。政府承诺将继续传承该组织维护国家安全的优良传统。",
-      "whyImportant": "该致辞重申了国民警卫队在美国国防体系中的历史地位与核心作用。",
+      "titleZh": "万斯在“美国节”遭遇抗议，共和党内部对伊朗战争分歧加深",
+      "summaryZh": "美国副总统万斯在凤凰城的保守派集会上多次遭到抗议和嘘声。这一事件凸显了共和党在伊朗战争问题及中期选举失利后的内部路线分歧。",
+      "whyImportant": "共和党内部对外交政策的意见不一可能影响其未来的政治议程。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "0ed9088388b3c79a",
-      "title": "Trump muses about daughter Ivanka as UN ambassador. She says no",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
-      "publishedAt": "2026-12-14T04:58:03.000Z",
-      "summary": "President Donald Trump floated his daughter Ivanka as the next US ambassador to the United Nations, but she quickly declined the offer via social media on Sunday. Trump recently tapped ambassador Mike Waltz for the role of White House press secretary, leaving the UN job available. Several other officials have also announced their departures as the lame-duck president faces his last two years in office. Asked by reporters if he had found a replacement for Waltz at the UN yet, Trump said: “I was...",
+      "id": "644b809a54eee8a9",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "publishedAt": "2026-12-20T02:47:23.000Z",
+      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
-          "publishedAt": "2026-12-14T04:58:03.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+          "publishedAt": "2026-12-20T02:47:23.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1149,35 +1014,35 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "国际组织"
+        "军事与安全"
       ],
-      "score": 55,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "20b876150010fcff0bd1a17f",
+      "fingerprint": "6c285dbb2a2001600f00ed35",
       "isContinuation": false,
-      "titleZh": "特朗普曾考虑提名女儿伊万卡出任驻联合国大使，遭其婉拒",
-      "summaryZh": "特朗普总统曾提议由其女儿伊万卡接任驻联合国大使一职，但伊万卡已通过社交媒体拒绝。此前，原大使迈克·沃尔兹被调任白宫新闻秘书，导致该职位出现空缺。",
-      "whyImportant": "此举反映了特朗普政府在任期末段的人事调整及对关键外交职位的安排考量。",
+      "titleZh": "美国对利比亚的军售能否团结其敌对势力？",
+      "summaryZh": "华盛顿提出的一项价值60亿美元的军售计划正面临利比亚国内深层的政治分歧。该计划还受到多方外国利益竞争的复杂影响。",
+      "whyImportant": "此军售案的成败将影响利比亚的政治稳定及地区地缘政治格局。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c8f4f34f309741e2",
-      "title": "Is the Trump administration abandoning Lebanon?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-      "publishedAt": "2026-12-14T07:32:34.000Z",
-      "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+      "id": "619f5ed999ef9e56",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+      "publishedAt": "2026-12-19T20:11:03.000Z",
+      "summary": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetting failures, President Trump is taking action to remove Somali nationals who pose risks […] The post Trump Administration Ends the Refugee Status of Somali Nationals appeared first on The White House.",
       "language": "",
-      "region": "middle-east",
+      "region": "usa",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-          "publishedAt": "2026-12-14T07:32:34.000Z"
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+          "publishedAt": "2026-12-19T20:11:03.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1185,80 +1050,77 @@
       "isUsa": true,
       "isNoise": false,
       "tags": [
-        "美国重点"
+        "美国重点",
+        "军事与安全",
+        "国际组织"
       ],
-      "score": 53,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "937dc290ee974bbc0987c306",
+      "fingerprint": "f0e3a76205ee0ee2072cc5db",
       "isContinuation": false,
-      "titleZh": "特朗普政府是否正在放弃黎巴嫩？",
-      "summaryZh": "随着美国政策优先事项的调整，华盛顿似乎正在黎巴嫩局势的关键时刻选择撤出。外界担忧此举可能对贝鲁特的稳定产生深远影响。",
-      "whyImportant": "美国在中东地区外交政策的转向可能导致黎巴嫩面临更大的地缘政治不确定性。",
+      "titleZh": "特朗普政府终止索马里国民的难民身份",
+      "summaryZh": "特朗普总统与国务卿卢比奥已采取行动，授权国土安全部对数千名索马里国民启动驱逐程序。政府声称此举是为了纠正前任政府在审查方面的疏漏并消除安全风险。",
+      "whyImportant": "此政策调整标志着美国移民政策的重大收紧，将直接影响在美索马里群体的法律地位。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "watch": [
     {
-      "id": "fc1afaa038b616d8",
-      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-      "publishedAt": "2026-12-14T08:44:45.000Z",
-      "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-          "publishedAt": "2026-12-14T08:44:45.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "军事与安全",
-        "能源",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "3cbbf441e4dc9d1c067c85d9",
-      "isContinuation": false,
-      "titleZh": "你能猜到2026年石油、黄金和美元的走势吗？",
-      "summaryZh": "尽管经济学家此前预测油价下跌及通胀降温，但美以对伊朗的战争导致市场走向完全相反。地缘政治冲突彻底改变了全球经济的预期轨迹。",
-      "whyImportant": "该分析揭示了战争冲突如何打破经济预测并重塑全球金融市场格局。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c398f402d76fd565",
-      "title": "Australia remembers Bondi attack, promises to curb antisemitism",
+      "id": "8489c012e844284b",
+      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-      "publishedAt": "2026-12-14T12:14:48.000Z",
-      "summary": "Australia paused on Monday to remember victims of the worst attack on Jews in its history, as the interior minister said he was haunted by the government’s failure to prevent the shooting. Crowds at Sydney’s world-famous Bondi beach held a minute’s silence, leading a nationwide tribute to those killed after gunmen opened fire at a Hanukkah festival at 6.42pm a year ago, the moment the first shots rang out. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+      "publishedAt": "2026-12-20T02:11:53.000Z",
+      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan province in southwestern China, could only crawl by pushing herself with her upper body because of a disability affecting her legs. As a child, she was nicknamed “crab girl” for the way she moved around and had to be carried...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-          "publishedAt": "2026-12-14T12:14:48.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+          "publishedAt": "2026-12-20T02:11:53.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "科技",
+        "国际组织"
+      ],
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2f4bbaecc5315ef6df529c6a",
+      "isContinuation": false,
+      "titleZh": "“上海爸爸”资助残疾女孩手术，女孩如今在赛场夺金",
+      "summaryZh": "一名曾因腿部残疾只能爬行的15岁云南女孩，在上海爱心人士的资助下接受手术并重获行走能力。她近日在省级残疾人运动会上夺得金牌。",
+      "whyImportant": "这一感人故事展现了社会公益力量对个人命运的积极改变。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "bf4e51de5e426756",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T02:00:53.000Z",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T02:00:53.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1267,770 +1129,680 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 68,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
         "突发"
       ],
-      "fingerprint": "ce0ab895d3fb09ca7a239a1f",
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "c40b266a5bc40fda4a7433d1",
       "isContinuation": false,
-      "titleZh": "澳大利亚悼念邦迪袭击事件遇难者，承诺遏制反犹主义",
-      "summaryZh": "澳大利亚全国举行仪式，悼念一年前在光明节庆典上遭枪击身亡的15名受害者。内政部长对政府未能阻止此次袭击表示遗憾，并承诺将采取措施打击反犹主义。",
-      "whyImportant": "此次纪念活动凸显了澳大利亚政府在应对仇恨犯罪和保障少数群体安全方面的压力。",
+      "titleZh": "塞尔维亚寻求国际援助调查工厂爆炸事件",
+      "summaryZh": "塞尔维亚表示不排除导致16人死亡的工厂爆炸案的任何原因。有指控称美国官员将此事件归咎于俄罗斯间谍。",
+      "whyImportant": "该事件引发的国际指责可能加剧塞尔维亚与大国之间的外交紧张关系。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "2bdd0f1734223091",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "publishedAt": "2026-12-14T09:57:54.000Z",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+      "id": "55de99c1e1d5d430",
+      "title": "How Hong Kong can play a vital role in China’s reunification project",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+      "publishedAt": "2026-12-20T01:30:06.000Z",
+      "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play. Sun, the revolutionary leader who helped bring an end to dynastic rule and establish China’s first republic, occupies a special place in Chinese history. He is widely respected, including on both sides of the Taiwan...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "publishedAt": "2026-12-14T09:57:54.000Z"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T05:18:43.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+          "publishedAt": "2026-12-20T01:30:06.000Z"
         }
       ],
-      "sourceCount": 2,
-      "isChina": false,
+      "sourceCount": 1,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
+        "中国重点",
+        "国际组织"
       ],
-      "score": 68,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "9c2513309501b64f10c4380d",
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "721acb733677e3f3174da817",
       "isContinuation": false,
-      "titleZh": "索马里国家航空公司在内战爆发35年后复航",
-      "summaryZh": "索马里航空公司在摩加迪沙机场举行仪式，正式恢复运营。首架载有164名乘客的航班已顺利飞抵肯尼亚内罗毕，标志着该国航空业的重建。",
-      "whyImportant": "索马里国家航空的复航被视为该国在经历长期内战后，国家重建与社会秩序恢复的重要象征。",
+      "titleZh": "香港如何在中国的统一大业中发挥关键作用",
+      "summaryZh": "在纪念孙中山诞辰160周年之际，各界反思了国家统一的未竟事业。文章探讨了香港在这一历史进程中可以扮演的独特角色。",
+      "whyImportant": "该讨论涉及香港在国家统一战略中的定位与功能。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "more": [],
   "metadata": {
-    "fetched": 133,
-    "deduplicated": 130,
+    "fetched": 119,
+    "deduplicated": 118,
     "selected": 23,
     "translated": 23,
     "untranslated": 0,
     "minimumRequired": 21,
-    "featured": 8,
+    "featured": 6,
     "dryRun": true,
     "sampleData": false
   },
   "items": [
     {
-      "id": "f53cab4ea936f0eb",
-      "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
+      "id": "344cb1242995acce",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-      "publishedAt": "2026-12-14T12:23:22.000Z",
-      "summary": "Risk of AI cyber-attacks is high on agenda in meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas Don’t already get First Thing in your inbox? Sign up here Good morning. World leaders have urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of Australia, Canada, Germany and Mexico met top tech CEOs, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models. Australia’s prime minister, Anthony Albanese, said: “The world’s major AI companies … must be a solution, not an accelerant to the issue of global hacking, which we are seeing become more and more prevalent in advanced economies.” Why is Howard Lutnick under pressure over AI? The US commerce secretary is coming under increasing fire, including from Republicans, over claims he allowed sophisticated AI chips to reach China in the Nvidia scandal. Lutnick is expected to face intense grilling on Thursday from members of both parties when he testifies before the Senate banking committee. Who has the UK blamed ",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
-          "publishedAt": "2026-12-14T12:23:22.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "publishedAt": "2026-12-19T22:47:05.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
+      "isChina": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "中国重点",
+        "美国重点",
         "突发",
-        "外交",
-        "金融",
+        "经济",
         "军事与安全",
-        "科技",
-        "国际组织",
-        "专题·军事、安全与突发事件"
+        "专题·全球经济与金融"
       ],
-      "score": 90,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 81,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": true,
       "topicKeywords": [
-        "war",
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "df9b302dc3efddd308f4d5e8",
-      "isContinuation": false,
-      "titleZh": "G20领导人警告科技巨头AI威胁，普京将向迈阿密峰会发表讲话",
-      "summaryZh": "G20领导人在迈阿密峰会上敦促科技巨头加强对人工智能的监管，以应对AI驱动的网络攻击风险。与此同时，美国商务部长卢特尼克因涉及芯片出口争议面临国会质询。",
-      "whyImportant": "全球领导人对AI安全问题的集体关注，凸显了人工智能在国家安全与全球治理中的核心地位。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c89d9f80a94bb638",
-      "title": "EU sanctions Iran cyber unit over France fridge sabotage",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-      "publishedAt": "2026-12-14T13:22:11.000Z",
-      "summary": "The EU on Monday imposed sanctions on a cyber unit run by Iran’s Revolutionary Guards and three commanders over hacks of supermarket fridges that hit Europe. The EU said the Shahid Kaveh unit had conducted “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”. “In France, its malicious cyber activities included the recent disruption of refrigeration systems at 700 supermarkets and attacks against small hydroelectric installations,...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
-          "publishedAt": "2026-12-14T13:22:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "外交",
-        "金融",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 79,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "4d446fda84d2af0e36cf6893",
-      "isContinuation": false,
-      "titleZh": "欧盟因法国冰箱遭破坏事件制裁伊朗网络部队",
-      "summaryZh": "欧盟周一宣布对伊朗革命卫队下属的一个网络部队及三名指挥官实施制裁。该部队被指控对法国及其他国家的工业控制系统发动大规模破坏性攻击，包括导致法国700家超市的冷藏系统瘫痪。",
-      "whyImportant": "此举标志着欧盟在应对针对关键基础设施的网络攻击方面采取了更严厉的制裁措施。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5f259319c8b901f2",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-14T12:38:03.000Z",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T12:38:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "5cc246d93b6725c92f92fd3a",
-      "isContinuation": false,
-      "titleZh": "哥伦比亚军方称无人机袭击造成六名士兵死亡、九人受伤",
-      "summaryZh": "哥伦比亚军方表示，周日发生的无人机袭击造成六名士兵死亡、九人受伤。此前几天，哥伦比亚总统阿韦拉多·德拉埃斯皮里利亚曾称其直升机在上周遭到无人机袭击。",
-      "whyImportant": "无人机袭击事件的频发加剧了哥伦比亚国内的安全局势紧张。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cd53ba1e6368f39f",
-      "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-      "publishedAt": "2026-12-14T13:00:08.000Z",
-      "summary": "China is developing a new generation of electronic military systems built around unmanned platforms and electromagnetic warfare in the hope of achieving zero casualties in future conflicts. And as artificial intelligence revolutionises modern warfare, conflicts will become group fights among large-scale uncrewed platforms, from robot dogs and ground vehicles to aerial drones, according to China Electronics Corporation (CEC). Speaking at a forum on the sidelines of the Zhuhai air show on...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-          "publishedAt": "2026-12-14T13:00:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "科技",
-        "公共安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 77,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "war",
-        "军事"
-      ],
-      "fingerprint": "4d62fc20aad017fa3ccaf8ef",
-      "isContinuation": false,
-      "titleZh": "机器狗、无人机与数据：中国AI驱动的互联战争愿景",
-      "summaryZh": "中国电子科技集团表示，中国正致力于开发以无人平台和电磁战为核心的新一代电子军事系统。未来战争将演变为大规模无人平台之间的集群对抗，旨在实现零伤亡目标。",
-      "whyImportant": "中国在无人化与智能化军事技术上的布局，反映了全球军事作战模式的重大转型。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "2f8f3c78c450bc51",
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "publishedAt": "2026-12-14T11:48:32.000Z",
-      "summary": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-          "publishedAt": "2026-12-14T11:48:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "公共安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 73,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "9ab8ecf2a26e5468f3563d69",
-      "isContinuation": false,
-      "titleZh": "也门冲突加剧，塔伊兹一家医院遭袭",
-      "summaryZh": "随着也门各地战斗升级，塔伊兹的塞拉总医院残疾人中心遭到袭击。当地官员将此次造成平民伤亡的袭击归咎于胡塞武装。",
-      "whyImportant": "针对医疗设施的袭击进一步恶化了也门本已严峻的人道主义危机。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7c908faa74318b00",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "publishedAt": "2026-12-14T12:09:25.000Z",
-      "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "publishedAt": "2026-12-14T12:09:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 72,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "2188f828b08ee94b62ed8395",
-      "isContinuation": false,
-      "titleZh": "中国地震造成至少62人死亡，救援人员在零下低温中搜寻幸存者",
-      "summaryZh": "中国甘肃省发生5.4级地震，导致多处房屋倒塌，造成至少62人死亡，数十人被困。救援人员正在严寒天气下争分夺秒地进行搜救工作。",
-      "whyImportant": "此次地震造成的人员伤亡和恶劣救援环境引发了对灾区救援进展的广泛关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "07dbce725ba1b5b3",
-      "title": "Serbia: UN official calls for investigation after deadly blast",
-      "source": "联合国新闻",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "联合国新闻",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-          "publishedAt": "2026-12-14T12:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "军事"
-      ],
-      "fingerprint": "78e1ddf7d828b723812b82cf",
-      "isContinuation": false,
-      "titleZh": "塞尔维亚：联合国官员呼吁对致命爆炸事件进行调查",
-      "summaryZh": "塞尔维亚首都贝尔格莱德附近一家军用炸药厂上周末发生致命爆炸。联合国高级官员对此表示慰问，提供紧急援助并呼吁尽快展开调查。",
-      "whyImportant": "国际社会的介入凸显了该工业事故对当地安全与公共秩序的影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e2d1f4719a90fd5d",
-      "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-      "publishedAt": "2026-12-14T08:34:18.000Z",
-      "summary": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-          "publishedAt": "2026-12-14T08:34:18.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "金融",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "974bb2d357ef92cf5bd372f6",
-      "isContinuation": false,
-      "titleZh": "巴勒斯坦墓地遭袭，定居者行为波及逝者",
-      "summaryZh": "在被占领的约旦河西岸，巴勒斯坦人的坟墓和墓地正遭到定居者的破坏。这一行为引发了对逝者尊严及当地局势的担忧。",
-      "whyImportant": "针对宗教和文化遗迹的破坏行为加剧了该地区本已紧张的民族与宗教矛盾。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5ac14809f0e14e5c",
-      "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "publishedAt": "2026-12-14T08:32:52.000Z",
-      "summary": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it. It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "publishedAt": "2026-12-14T08:32:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "639e32385f61410569390bc4",
-      "isContinuation": false,
-      "titleZh": "数百人在邦迪海滩默哀，纪念恐怖袭击一周年",
-      "summaryZh": "澳大利亚邦迪海滩举行仪式，纪念一年前发生的恐怖袭击事件。总督萨姆·莫斯廷在现场赞扬了冲浪救生员在危机中的勇气与同情心，并强调社区正在愈合与重建。",
-      "whyImportant": "此次纪念活动反映了当地社区在经历创伤后的团结与韧性。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "39640beb6981e4e0",
-      "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "publishedAt": "2026-12-14T05:00:25.000Z",
-      "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-          "publishedAt": "2026-12-14T05:00:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 70,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "军事",
-        "突发"
-      ],
-      "fingerprint": "25ed67e31d7c9b802480edc0",
-      "isContinuation": false,
-      "titleZh": "英国制造的弹药疑似用于沙特对也门的致命空袭",
-      "summaryZh": "分析显示，沙特对也门一处拘留中心发动的空袭中，疑似使用了英国雷神公司生产的“铺路IV”制导系统弹药。该袭击造成至少57人死亡，是近期也门冲突中最严重的事件之一。",
-      "whyImportant": "此发现引发了关于英国武器出口政策及其在也门冲突中责任的广泛争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f45654c719f0146b",
-      "title": "AJ Bell investment platform says customers’ data accessed in cyber-attack",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-      "publishedAt": "2026-12-14T12:45:01.000Z",
-      "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the weekend, as the investment platform becomes the latest business to be hit by hackers. The company, which manages billions of pounds of assets for clients, said the incident resulted in a “small number” of customers being accessed by a third party. However, it added that no customer assets or investments were accessed. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown",
-          "publishedAt": "2026-12-14T12:45:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "869d5005d2cf2b5f0b9f092f",
-      "isContinuation": false,
-      "titleZh": "投资平台AJ Bell称客户数据在网络攻击中遭泄露",
-      "summaryZh": "投资平台AJ Bell周末遭遇网络攻击，导致少量客户数据被第三方访问。公司表示，客户的资产和投资并未受到影响。",
-      "whyImportant": "金融科技平台接连遭遇黑客攻击，凸显了金融行业在数字化转型中面临的数据安全挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "445b03659f3101ef",
-      "title": "Players attack referee at a Uganda match over a decision dispute",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-      "publishedAt": "2026-12-14T12:23:52.000Z",
-      "summary": "A fight broke out between a referee and a player at a football match in Uganda following a dispute",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-          "publishedAt": "2026-12-14T12:23:52.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "1792e3a487e5b3013c87bb1c",
-      "isContinuation": false,
-      "titleZh": "乌干达一场足球赛因判罚争议引发球员袭击裁判事件",
-      "summaryZh": "在乌干达举行的一场足球比赛中，因对判罚存在争议，球员与裁判之间爆发了肢体冲突。目前相关事件细节仍在进一步了解中。",
-      "whyImportant": "此类暴力事件引发了对体育赛事现场安全管理及球员职业素养的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fa6b8ac978e7c9cd",
-      "title": "Can Sarawak’s election win change how Malaysia shares its gas wealth?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth",
-      "publishedAt": "2026-12-14T09:30:08.000Z",
-      "summary": "Sarawak’s premier Abang Johari Openg used Saturday’s landslide election victory in the oil-rich Malaysian state on Borneo to press the federal government for more control over its gas, much of which goes to buyers across Asia. Before the vote, he set a year-end deadline for a deal on who can buy and sell the fuel within Sarawak. The win strengthens Sarawak’s hand in talks with Prime Minister Anwar Ibrahim, according to analysts. Getting more gas to the state’s factories and power plants depends...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth",
-          "publishedAt": "2026-12-14T09:30:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全",
-        "能源",
-        "国际组织",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "74c6edf1c2c5e59605630f2a",
-      "isContinuation": false,
-      "titleZh": "砂拉越选举获胜能否改变马来西亚的天然气财富分配方式？",
-      "summaryZh": "砂拉越州总理阿邦佐哈里在选举中取得压倒性胜利，借此向联邦政府施压，要求获得更多天然气资源的控制权。分析人士认为，此次胜选增强了该州在与总理安瓦尔谈判时的筹码。",
-      "whyImportant": "此举可能重塑马来西亚国内能源资源的分配格局及联邦与地方政府的关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "564a0186be1cf91b",
-      "title": "3 women taken to hospital after explosion at Hong Kong industrial building",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
-      "publishedAt": "2026-12-14T08:46:13.000Z",
-      "summary": "Two women were left unconscious and a third was injured on Monday in an explosion at a food factory in Hong Kong where shattered window fragments were strewn across the street and an air-conditioner dangled from the building. Emergency services received multiple reports of an explosion at Sun Fung Centre on Kwok Shui Road at about 3.10pm. About 60 people were evacuated from the building. At least three windows at the factory facing Kwok Shui Road were shattered, while an air-conditioner on...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
-          "publishedAt": "2026-12-14T08:46:13.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "突发",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "突发"
-      ],
-      "fingerprint": "42af1ebd5e526edf5c1285de",
-      "isContinuation": false,
-      "titleZh": "香港一工业大厦发生爆炸，3名女性送医",
-      "summaryZh": "香港一家食品工厂周一发生爆炸，造成3名女性受伤，其中两人一度昏迷。事故导致大厦窗户破碎，约60人被紧急疏散。",
-      "whyImportant": "该工业事故引发了公众对城市工业建筑安全生产及设施维护的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f2fa582513092fed",
-      "title": "G20 Miami summit opens as Xi Jinping and Donald Trump prepare to meet again",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-      "publishedAt": "2026-12-14T13:41:32.000Z",
-      "summary": "This live article is freely available to our registered users. Please log in or create an account. The two-day G20 summit opens in Miami today, with Chinese President Xi Jinping and US President Donald Trump expected to hold their fourth meeting this year. Leaders from the world’s major economies are gathering at Trump National Doral Miami, the US president’s golf resort in South Florida, to discuss global economic policy. Xi and Trump previously met during Trump’s state visit to Beijing in May,...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
-          "publishedAt": "2026-12-14T13:41:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "外交",
+        "trade",
         "经济"
       ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "028721b4b74142b9c143a985",
+      "fingerprint": "ee13ae5fce964f5088622aa3",
       "isContinuation": false,
-      "titleZh": "G20迈阿密峰会开幕，习近平与唐纳德·特朗普准备再次会晤",
-      "summaryZh": "为期两天的G20峰会在迈阿密开幕，全球经济政策成为讨论焦点。中国国家主席习近平与美国总统特朗普预计将举行今年以来的第四次会晤。",
-      "whyImportant": "中美两国领导人的会晤对全球经济稳定及双边关系走向具有重要影响。",
+      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
+      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
+      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "3f90820edf6d313c",
-      "title": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
+      "id": "ef432138cd499419",
+      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
       "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
-      "publishedAt": "2026-12-14T12:26:52.000Z",
-      "summary": "Singapore Prime Minister Lawrence Wong is expected to seek an audience with his American counterpart Donald Trump at the G20 in Miami to iron out trade differences over Washington’s proposed tariffs, but the city state will have to jostle with other superpowers for time with the US president at the summit, analysts say. Wong, who is also finance minister, will be in the US until Wednesday to join discussions on innovation and emerging technologies, as well as bilateral meetings on the sidelines...",
+      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+      "publishedAt": "2026-12-20T04:00:14.000Z",
+      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
-          "publishedAt": "2026-12-14T12:26:52.000Z"
+          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
+          "publishedAt": "2026-12-20T04:00:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "能源",
+        "国际组织",
+        "专题·全球经济与金融"
+      ],
+      "score": 78,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "market",
+        "金融"
+      ],
+      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
+      "isContinuation": false,
+      "titleZh": "中国东部出土万年前海洋文明遗迹",
+      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
+      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7e9b3aa4f7e9f8ce",
+      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+      "publishedAt": "2026-12-20T02:00:07.000Z",
+      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+          "publishedAt": "2026-12-20T02:00:07.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·全球经济与金融"
+      ],
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "经济"
+      ],
+      "fingerprint": "29ee35527556209b9f9d3846",
+      "isContinuation": false,
+      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
+      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
+      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3a8f6e6c9bf1e95d",
+      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+      "publishedAt": "2026-12-19T23:00:10.000Z",
+      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
+          "publishedAt": "2026-12-19T23:00:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "专题·全球经济与金融"
+      ],
+      "score": 66,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "trade",
+        "经济"
+      ],
+      "fingerprint": "a95e2b2873c9ca957506cf8f",
+      "isContinuation": false,
+      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
+      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
+      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f3cd52df59374af0",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "publishedAt": "2026-12-19T20:52:16.000Z",
+      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+          "publishedAt": "2026-12-19T20:52:16.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "外交",
-        "经济",
-        "国际组织"
+        "全球焦点",
+        "金融",
+        "军事与安全",
+        "专题·全球经济与金融"
       ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3165149df4f59c99385218b5",
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "bank",
+        "金融"
+      ],
+      "fingerprint": "e4c13a3afafa4d93985a7b49",
       "isContinuation": false,
-      "titleZh": "新加坡总理黄循财能否在G20峰会上与特朗普讨论关税问题？",
-      "summaryZh": "新加坡总理黄循财计划在G20峰会期间寻求与美国总统特朗普会晤，以讨论美国拟议的关税政策对贸易的影响。分析人士指出，由于峰会日程紧凑，他将面临与其他国家领导人竞争会谈时间的挑战。",
-      "whyImportant": "此举反映了小型开放经济体在应对大国贸易保护主义政策时的外交努力。",
+      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
+      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
+      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8acb65ba54725af7",
-      "title": "Remember Jacky Liang – and honour the Asian-American experience",
+      "id": "6874971a9131a38e",
+      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "publishedAt": "2026-12-19T15:19:00.000Z",
+      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+          "publishedAt": "2026-12-19T15:19:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "金融",
+        "军事与安全",
+        "国际组织",
+        "专题·全球经济与金融"
+      ],
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": true,
+      "topicKeywords": [
+        "market",
+        "金融"
+      ],
+      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
+      "isContinuation": false,
+      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
+      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
+      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ce86e9eb33ee66db",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "publishedAt": "2026-12-20T03:07:36.000Z",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "publishedAt": "2026-12-20T03:07:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5b0764936e2696052a164e05",
+      "isContinuation": false,
+      "titleZh": "威廉王子时隔13年将访问澳大利亚，悉尼被选为“为地球奋斗奖”主办城市",
+      "summaryZh": "威廉王子宣布悉尼将主办2027年“为地球奋斗奖”，该奖项旨在资助环保项目。预计威廉王子将于明年访问澳大利亚，这将是他十多年来的首次访问。",
+      "whyImportant": "此举旨在提升澳大利亚在国际环保议程中的地位，并加强英国王室与澳大利亚的联系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "282956d092089d24",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "publishedAt": "2026-12-20T02:27:23.000Z",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+          "publishedAt": "2026-12-20T02:27:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3c5286395ad63a9c033e8f21",
+      "isContinuation": false,
+      "titleZh": "澳大利亚的夏季网络攻击潮：为何“黑客末日”可能远未结束",
+      "summaryZh": "澳大利亚正面临频繁的网络攻击，大量企业和客户的数据遭到泄露。专家警告称，在人工智能技术的推动下，此类数据泄露事件未来可能会持续增加。",
+      "whyImportant": "网络安全威胁的常态化对澳大利亚的商业环境和个人隐私保护构成了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c321bbb59a1a3c5c",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "publishedAt": "2026-12-20T00:29:45.000Z",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "publishedAt": "2026-12-20T00:29:45.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b64d244d31dddcaa427bcdf2",
+      "isContinuation": false,
+      "titleZh": "澳大利亚内政部及多家零售商遭遇网络攻击，全国严阵以待",
+      "summaryZh": "澳大利亚内政部因遭受网络攻击被迫关闭部分在线服务，零售商Kmart和Aldi也受到波及。政府正努力应对这一波由人工智能驱动的攻击浪潮。",
+      "whyImportant": "政府核心部门受袭凸显了国家关键基础设施在面对现代网络威胁时的脆弱性。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d821d2248de94085",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "publishedAt": "2026-12-20T00:05:33.000Z",
+      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "publishedAt": "2026-12-20T00:05:33.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "f48d3b99565efe577a646ca9",
+      "isContinuation": false,
+      "titleZh": "古巴总统警告：若美国入侵将引发“人间地狱”",
+      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔发表声明，警告称任何针对古巴的军事攻击都将导致灾难性的后果。他强调古巴将坚决抵御外部入侵。",
+      "whyImportant": "此言论反映了古巴与美国之间持续紧张的地缘政治关系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "befb144b51d4521c",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "publishedAt": "2026-12-19T23:43:01.000Z",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+          "publishedAt": "2026-12-19T23:43:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "环境"
+      ],
+      "score": 63,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "ff466fcf5712c7786ea74388",
+      "isContinuation": false,
+      "titleZh": "如何追溯澳大利亚的高温历史？古树提供关键线索",
+      "summaryZh": "科学家通过分析塔斯马尼亚古树的样本，研究了过去两千年的气候变化。研究表明，澳大利亚目前的气温可能已达到十万年来的最高水平。",
+      "whyImportant": "这项研究为理解全球气候变暖的长期趋势提供了重要的科学证据。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b7d67774d7ba6639",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+      "publishedAt": "2026-12-20T03:55:02.000Z",
+      "summary": "Australia’s most powerful government department has come under cyber attack.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "publishedAt": "2026-12-20T03:55:02.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b2964306cc54692c97722af7",
+      "isContinuation": false,
+      "titleZh": "澳大利亚内政部遭遇网络攻击",
+      "summaryZh": "澳大利亚政府的核心部门内政部近日遭到网络攻击。目前相关部门正在评估受影响的范围。",
+      "whyImportant": "政府部门遭袭引发了公众对国家数据安全和行政系统稳定性的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7c15a53a025aa32c",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "publishedAt": "2026-12-20T03:32:09.000Z",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+          "publishedAt": "2026-12-20T03:32:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "480ca62c937e979449cbd3c4",
+      "isContinuation": false,
+      "titleZh": "土耳其东部发生5.7级地震",
+      "summaryZh": "周日上午，土耳其凡省发生5.7级地震。监控录像记录下了地震发生的瞬间。",
+      "whyImportant": "此次地震可能造成当地基础设施受损及人员伤亡，引发社会关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "cce8a56b30b03607",
+      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+      "publishedAt": "2026-12-20T03:19:54.000Z",
+      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+          "publishedAt": "2026-12-20T03:19:54.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2ffe3dcc88defbf5801e1b21",
+      "isContinuation": false,
+      "titleZh": "澳洲航空飞行员因薪资待遇问题罢工，导致圣诞航班取消",
+      "summaryZh": "由于澳洲航空与其部分飞行员之间长期存在的劳资纠纷，部分圣诞期间的航班被迫取消。此次纠纷仅影响澳洲航空旗下运营区域航线的18架空客A220飞机，约占其国内航班总数的12%。",
+      "whyImportant": "罢工行动扰乱了圣诞假期的航空运输，对区域性旅客出行造成了直接影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dc60e1de5a165b90",
+      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
       "source": "SCMP",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
-      "publishedAt": "2026-12-14T12:30:05.000Z",
-      "summary": "In my seminar last week, I made space for students to discuss the murder of Jacky Liang Jiecai. We can’t stop thinking about the 42-year-old Chinese immigrant who died on December 4, after being brutally beaten to near death on a Brooklyn subway platform on Thanksgiving eve. Social media tributes from actors Daniel Dae Kim and Lucy Liu, journalist Lisa Ling and Senator Andy Kim – alongside the tens of thousands who joined in rallies in more than 85 US cities in his name on Saturday – show we are...",
+      "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+      "publishedAt": "2026-12-20T04:00:08.000Z",
+      "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn that untapped domestic demand, gaps in infrastructure and capability, and environmental costs could stand in the way of Indonesia becoming a competitive battery and electric-mobility manufacturing hub in Southeast Asia. Fujian-based Contemporary Amperex Technology (CATL) inaugurated...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3377868/remember-jacky-liang-and-honour-asian-american-experience",
-          "publishedAt": "2026-12-14T12:30:05.000Z"
+          "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
+          "publishedAt": "2026-12-20T04:00:08.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "科技",
+        "环境"
+      ],
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b1961f5b59e52d8e756f1962",
+      "isContinuation": false,
+      "titleZh": "宁德时代能否助力印尼实现电动汽车电池雄心？",
+      "summaryZh": "印尼与宁德时代建立合资企业，旨在构建完整的电动汽车供应链。然而分析人士指出，基础设施缺口、国内需求不足及环境成本等挑战，可能阻碍印尼成为东南亚的电池制造中心。",
+      "whyImportant": "该合作对印尼的工业转型至关重要，但其成功与否取决于能否克服多重结构性障碍。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9949dd15b00555ed",
+      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+      "publishedAt": "2026-12-19T20:19:05.000Z",
+      "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+          "publishedAt": "2026-12-19T20:19:05.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2040,36 +1812,149 @@
       "tags": [
         "中国重点",
         "美国重点",
-        "科技",
-        "国际组织"
+        "军事与安全"
       ],
-      "score": 67,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 62,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "e0b4a022773d0b1a1d46616b",
+      "fingerprint": "b092f5ea23db4660a3a8ec96",
       "isContinuation": false,
-      "titleZh": "铭记梁杰才（Jacky Liang）——致敬亚裔美国人的经历",
-      "summaryZh": "42岁的中国移民梁杰才在感恩节前夕于布鲁克林地铁站遭殴打致死。社会各界人士及数万名民众在全美多地举行集会，以纪念这位受害者并呼吁关注亚裔群体的安全。",
-      "whyImportant": "此事件引发了公众对亚裔美国人所面临的安全威胁及社会歧视问题的广泛关注与讨论。",
+      "titleZh": "报道称美国认为俄罗斯是塞尔维亚炸药厂爆炸事件的幕后黑手",
+      "summaryZh": "据《纽约时报》报道，美国情报部门认为俄罗斯军事情报机构GRU应对上周末塞尔维亚炸药厂的爆炸事件负责。该事故造成16人死亡，并导致包括多名中国公民在内的1800多人受伤。",
+      "whyImportant": "若指控属实，此事件将加剧地缘政治紧张局势，并引发国际社会对安全威胁的担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "61abb1e21b4871ca",
-      "title": "Presidential Message on the 390th Birthday of the National Guard",
+      "id": "1b6bd127319c4af6",
+      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
+      "publishedAt": "2026-12-20T03:45:05.000Z",
+      "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared “the theatre of operations” so that it becomes “hell on Earth for any invader”. His comments, in a speech marking the final day of Cuba’s legislative session, came amid speculation that the US could...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
+          "publishedAt": "2026-12-20T03:45:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "突发",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 76,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "8377ae382047b1eff6ad6b41",
+      "isContinuation": false,
+      "titleZh": "古巴回击特朗普的推翻威胁，警告将使其陷入“人间地狱”",
+      "summaryZh": "古巴总统迪亚斯-卡内尔誓言，任何攻击古巴的行为都将面临“人间地狱”。他表示不希望与美国发生军事对抗，但强调古巴已做好充分准备以应对入侵者。",
+      "whyImportant": "此言论反映了古巴在面对美国潜在军事压力时强硬的防御立场。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b007a8bb00506036",
+      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+      "publishedAt": "2026-12-20T02:24:58.000Z",
+      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm elections. “I hear the few ankle biters out there … I know that there are a few people who wish that we had made even more progress over ‌the last couple of years,” he said, acknowledging the boos. “And I see a few of them...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+          "publishedAt": "2026-12-20T02:24:58.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 65,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "6298e267b6f192f47a4a5455",
+      "isContinuation": false,
+      "titleZh": "万斯在“美国节”遭遇抗议，共和党内部对伊朗战争分歧加深",
+      "summaryZh": "美国副总统万斯在凤凰城的保守派集会上多次遭到抗议和嘘声。这一事件凸显了共和党在伊朗战争问题及中期选举失利后的内部路线分歧。",
+      "whyImportant": "共和党内部对外交政策的意见不一可能影响其未来的政治议程。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "644b809a54eee8a9",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "publishedAt": "2026-12-20T02:47:23.000Z",
+      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+          "publishedAt": "2026-12-20T02:47:23.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全"
+      ],
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "6c285dbb2a2001600f00ed35",
+      "isContinuation": false,
+      "titleZh": "美国对利比亚的军售能否团结其敌对势力？",
+      "summaryZh": "华盛顿提出的一项价值60亿美元的军售计划正面临利比亚国内深层的政治分歧。该计划还受到多方外国利益竞争的复杂影响。",
+      "whyImportant": "此军售案的成败将影响利比亚的政治稳定及地区地缘政治格局。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "619f5ed999ef9e56",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
       "source": "The White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
-      "publishedAt": "2026-12-13T21:43:23.000Z",
-      "summary": "For nearly four centuries, the men and women of the National Guard have embodied the courage, devotion, and unshakeable sense of duty that represent the very best of America’s Armed Forces. Today, as we celebrate the Guard’s 390th anniversary, we honor its proud legacy as America’s oldest military force, and we pledge to carry forward […] The post Presidential Message on the 390th Birthday of the National Guard appeared first on The White House.",
+      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+      "publishedAt": "2026-12-19T20:11:03.000Z",
+      "summary": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetting failures, President Trump is taking action to remove Somali nationals who pose risks […] The post Trump Administration Ends the Refugee Status of Somali Nationals appeared first on The White House.",
       "language": "",
       "region": "usa",
       "crossSources": [
         {
           "source": "The White House",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
-          "publishedAt": "2026-12-13T21:43:23.000Z"
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+          "publishedAt": "2026-12-19T20:11:03.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2079,225 +1964,130 @@
       "tags": [
         "美国重点",
         "军事与安全",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 60,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "military",
-        "war",
-        "军事"
-      ],
-      "fingerprint": "760ab9b26d2c5a033ae2d068",
-      "isContinuation": false,
-      "titleZh": "总统就国民警卫队成立390周年发表致辞",
-      "summaryZh": "美国总统在国民警卫队成立390周年之际发表致辞，赞扬其作为美国最古老军事力量的勇气与奉献精神。政府承诺将继续传承该组织维护国家安全的优良传统。",
-      "whyImportant": "该致辞重申了国民警卫队在美国国防体系中的历史地位与核心作用。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "0ed9088388b3c79a",
-      "title": "Trump muses about daughter Ivanka as UN ambassador. She says no",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
-      "publishedAt": "2026-12-14T04:58:03.000Z",
-      "summary": "President Donald Trump floated his daughter Ivanka as the next US ambassador to the United Nations, but she quickly declined the offer via social media on Sunday. Trump recently tapped ambassador Mike Waltz for the role of White House press secretary, leaving the UN job available. Several other officials have also announced their departures as the lame-duck president faces his last two years in office. Asked by reporters if he had found a replacement for Waltz at the UN yet, Trump said: “I was...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377954/trump-muses-about-daughter-ivanka-un-ambassador-she-says-no",
-          "publishedAt": "2026-12-14T04:58:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
         "国际组织"
       ],
-      "score": 55,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
+      "score": 61,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "20b876150010fcff0bd1a17f",
+      "fingerprint": "f0e3a76205ee0ee2072cc5db",
       "isContinuation": false,
-      "titleZh": "特朗普曾考虑提名女儿伊万卡出任驻联合国大使，遭其婉拒",
-      "summaryZh": "特朗普总统曾提议由其女儿伊万卡接任驻联合国大使一职，但伊万卡已通过社交媒体拒绝。此前，原大使迈克·沃尔兹被调任白宫新闻秘书，导致该职位出现空缺。",
-      "whyImportant": "此举反映了特朗普政府在任期末段的人事调整及对关键外交职位的安排考量。",
+      "titleZh": "特朗普政府终止索马里国民的难民身份",
+      "summaryZh": "特朗普总统与国务卿卢比奥已采取行动，授权国土安全部对数千名索马里国民启动驱逐程序。政府声称此举是为了纠正前任政府在审查方面的疏漏并消除安全风险。",
+      "whyImportant": "此政策调整标志着美国移民政策的重大收紧，将直接影响在美索马里群体的法律地位。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c8f4f34f309741e2",
-      "title": "Is the Trump administration abandoning Lebanon?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-      "publishedAt": "2026-12-14T07:32:34.000Z",
-      "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-          "publishedAt": "2026-12-14T07:32:34.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 53,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "937dc290ee974bbc0987c306",
-      "isContinuation": false,
-      "titleZh": "特朗普政府是否正在放弃黎巴嫩？",
-      "summaryZh": "随着美国政策优先事项的调整，华盛顿似乎正在黎巴嫩局势的关键时刻选择撤出。外界担忧此举可能对贝鲁特的稳定产生深远影响。",
-      "whyImportant": "美国在中东地区外交政策的转向可能导致黎巴嫩面临更大的地缘政治不确定性。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fc1afaa038b616d8",
-      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-      "publishedAt": "2026-12-14T08:44:45.000Z",
-      "summary": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-          "publishedAt": "2026-12-14T08:44:45.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "军事与安全",
-        "能源",
-        "专题·军事、安全与突发事件"
-      ],
-      "score": 69,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "3cbbf441e4dc9d1c067c85d9",
-      "isContinuation": false,
-      "titleZh": "你能猜到2026年石油、黄金和美元的走势吗？",
-      "summaryZh": "尽管经济学家此前预测油价下跌及通胀降温，但美以对伊朗的战争导致市场走向完全相反。地缘政治冲突彻底改变了全球经济的预期轨迹。",
-      "whyImportant": "该分析揭示了战争冲突如何打破经济预测并重塑全球金融市场格局。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c398f402d76fd565",
-      "title": "Australia remembers Bondi attack, promises to curb antisemitism",
+      "id": "8489c012e844284b",
+      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-      "publishedAt": "2026-12-14T12:14:48.000Z",
-      "summary": "Australia paused on Monday to remember victims of the worst attack on Jews in its history, as the interior minister said he was haunted by the government’s failure to prevent the shooting. Crowds at Sydney’s world-famous Bondi beach held a minute’s silence, leading a nationwide tribute to those killed after gunmen opened fire at a Hanukkah festival at 6.42pm a year ago, the moment the first shots rang out. Fifteen people were killed – including a 10-year-old girl and elderly Holocaust survivors...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+      "publishedAt": "2026-12-20T02:11:53.000Z",
+      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan province in southwestern China, could only crawl by pushing herself with her upper body because of a disability affecting her legs. As a child, she was nicknamed “crab girl” for the way she moved around and had to be carried...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-          "publishedAt": "2026-12-14T12:14:48.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+          "publishedAt": "2026-12-20T02:11:53.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": false,
+      "isChina": true,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "全球焦点",
-        "突发",
-        "专题·军事、安全与突发事件"
+        "中国重点",
+        "科技",
+        "国际组织"
       ],
-      "score": 68,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "attack",
-        "突发"
-      ],
-      "fingerprint": "ce0ab895d3fb09ca7a239a1f",
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2f4bbaecc5315ef6df529c6a",
       "isContinuation": false,
-      "titleZh": "澳大利亚悼念邦迪袭击事件遇难者，承诺遏制反犹主义",
-      "summaryZh": "澳大利亚全国举行仪式，悼念一年前在光明节庆典上遭枪击身亡的15名受害者。内政部长对政府未能阻止此次袭击表示遗憾，并承诺将采取措施打击反犹主义。",
-      "whyImportant": "此次纪念活动凸显了澳大利亚政府在应对仇恨犯罪和保障少数群体安全方面的压力。",
+      "titleZh": "“上海爸爸”资助残疾女孩手术，女孩如今在赛场夺金",
+      "summaryZh": "一名曾因腿部残疾只能爬行的15岁云南女孩，在上海爱心人士的资助下接受手术并重获行走能力。她近日在省级残疾人运动会上夺得金牌。",
+      "whyImportant": "这一感人故事展现了社会公益力量对个人命运的积极改变。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "2bdd0f1734223091",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "publishedAt": "2026-12-14T09:57:54.000Z",
-      "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+      "id": "bf4e51de5e426756",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T02:00:53.000Z",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "publishedAt": "2026-12-14T09:57:54.000Z"
-        },
-        {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-14T05:18:43.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T02:00:53.000Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "军事与安全",
-        "专题·军事、安全与突发事件"
+        "突发"
       ],
-      "score": 68,
-      "topic": "security",
-      "topicName": "军事、安全与突发事件",
-      "topicMatch": true,
-      "topicKeywords": [
-        "war",
-        "军事"
-      ],
-      "fingerprint": "9c2513309501b64f10c4380d",
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "c40b266a5bc40fda4a7433d1",
       "isContinuation": false,
-      "titleZh": "索马里国家航空公司在内战爆发35年后复航",
-      "summaryZh": "索马里航空公司在摩加迪沙机场举行仪式，正式恢复运营。首架载有164名乘客的航班已顺利飞抵肯尼亚内罗毕，标志着该国航空业的重建。",
-      "whyImportant": "索马里国家航空的复航被视为该国在经历长期内战后，国家重建与社会秩序恢复的重要象征。",
+      "titleZh": "塞尔维亚寻求国际援助调查工厂爆炸事件",
+      "summaryZh": "塞尔维亚表示不排除导致16人死亡的工厂爆炸案的任何原因。有指控称美国官员将此事件归咎于俄罗斯间谍。",
+      "whyImportant": "该事件引发的国际指责可能加剧塞尔维亚与大国之间的外交紧张关系。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "55de99c1e1d5d430",
+      "title": "How Hong Kong can play a vital role in China’s reunification project",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+      "publishedAt": "2026-12-20T01:30:06.000Z",
+      "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play. Sun, the revolutionary leader who helped bring an end to dynastic rule and establish China’s first republic, occupies a special place in Chinese history. He is widely respected, including on both sides of the Taiwan...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
+          "publishedAt": "2026-12-20T01:30:06.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
+      ],
+      "score": 60,
+      "topic": "economy-finance",
+      "topicName": "全球经济与金融",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "721acb733677e3f3174da817",
+      "isContinuation": false,
+      "titleZh": "香港如何在中国的统一大业中发挥关键作用",
+      "summaryZh": "在纪念孙中山诞辰160周年之际，各界反思了国家统一的未竟事业。文章探讨了香港在这一历史进程中可以扮演的独特角色。",
+      "whyImportant": "该讨论涉及香港在国家统一战略中的定位与功能。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
