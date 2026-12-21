@@ -1,87 +1,173 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T04:56:01.007Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:35:09.429Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "economy-finance",
-    "name": "全球经济与金融",
-    "description": "追踪增长、贸易、通胀、利率、金融市场与供应链",
-    "query": "global economy finance trade inflation interest rates",
+    "slug": "security",
+    "name": "军事、安全与突发事件",
+    "description": "追踪冲突、军备、公共安全和仍在发展的重大事件",
+    "query": "military security conflict breaking crisis",
     "keywords": [
-      "economy",
-      "trade",
-      "tariff",
-      "inflation",
-      "market",
-      "bank",
-      "interest rate",
-      "经济",
-      "贸易",
-      "通胀",
-      "金融",
-      "利率"
+      "military",
+      "war",
+      "missile",
+      "security",
+      "attack",
+      "ceasefire",
+      "军事",
+      "战争",
+      "导弹",
+      "袭击",
+      "停火",
+      "突发"
     ],
-    "accent": "#10b981"
+    "accent": "#f97316"
   },
-  "overview": "今日专题“全球经济与金融”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“军事、安全与突发事件”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "344cb1242995acce",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "id": "43a78e0cede06e13",
+      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "publishedAt": "2026-12-19T22:47:05.000Z",
-      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "publishedAt": "2026-12-21T05:00:26.000Z",
+      "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write to the home secretary, Shabana Mahmood, on Monday in protest, accusing her of breaking the trust of thousands of scientists who came to the country in good faith, and calling the new rules a threat to British science. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-          "publishedAt": "2026-12-19T22:47:05.000Z"
+          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+          "publishedAt": "2026-12-21T05:00:26.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 81,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "d5598dcd331843d57b7614fe",
+      "isContinuation": false,
+      "titleZh": "“可耻”：英国研究人员谴责新的居留规定威胁科学发展",
+      "summaryZh": "英国将外籍技术工人申请永久居留权的等待时间延长了一倍，引发了科学界的强烈不满。多名资深研究人员致信内政大臣，抗议该政策破坏了信任，并警告称这可能威胁到英国的科学研究环境。",
+      "whyImportant": "此举可能导致英国流失高技能科研人才，进而削弱其在全球科学领域的竞争力。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1a0432f19bb5451b",
+      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+      "publishedAt": "2026-12-21T04:00:04.000Z",
+      "summary": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about prospects for the sale and any subsequent ones, a key figure in cross-strait studies said. Nevertheless, tensions in the Taiwan Strait were likely to rise in the run-up to Taiwan’s 2028 leadership election, according to Sun Yafu, a former deputy director of the mainland’s Taiwan Affairs Office. Sun also warned that Japan’s moves around the strait warranted...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+          "publishedAt": "2026-12-21T04:00:04.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
       "isUsa": true,
       "isNoise": false,
       "tags": [
+        "中国重点",
         "美国重点",
-        "突发",
-        "经济",
         "军事与安全",
-        "专题·全球经济与金融"
+        "专题·军事、安全与突发事件"
       ],
-      "score": 81,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 75,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "trade",
-        "经济"
+        "war",
+        "军事"
       ],
-      "fingerprint": "ee13ae5fce964f5088622aa3",
+      "fingerprint": "48593626097a26adc619e80d",
       "isContinuation": false,
-      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
-      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
-      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
+      "titleZh": "前官员：北京将美国搁置140亿美元对台军售视为对其诚意的考验",
+      "summaryZh": "前国台办副主任孙亚夫表示，北京将美国搁置对台军售视为对其诚意的测试。他同时警告称，随着2028年台湾地区领导人选举临近，台海紧张局势可能会进一步加剧。",
+      "whyImportant": "这反映了中国大陆对美台军事关系的持续关注，并预示着未来台海局势可能面临更多挑战。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ef432138cd499419",
-      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+      "id": "3cddaaa27878505e",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "publishedAt": "2026-12-21T04:07:50.000Z",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "publishedAt": "2026-12-21T04:07:50.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "外交",
+        "专题·军事、安全与突发事件",
+        "持续关注"
+      ],
+      "score": 72,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "8eabe60204008ce779078a40",
+      "isContinuation": true,
+      "hasNewDevelopment": true,
+      "titleZh": "数千人抗议维多利亚州联盟党废除澳大利亚首个原住民条约的计划",
+      "summaryZh": "在维多利亚州新议会开幕之际，数千名抗议者聚集在墨尔本市中心，反对州长杰西·威尔逊废除原住民条约的承诺。抗议者在议会大厦外表达强烈不满，要求政府尊重并保留这一具有历史意义的条约。",
+      "whyImportant": "该事件凸显了澳大利亚政府与原住民群体在和解进程及政策延续性上的深刻矛盾。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6ddbd0e5bfc06ffc",
+      "title": "Hong Kong vows ‘decisive action’ after tourists climb barriers to reach Po Pin Chau",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-      "publishedAt": "2026-12-20T04:00:14.000Z",
-      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+      "publishedAt": "2026-12-21T05:15:21.000Z",
+      "summary": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to block access to an unofficial trail leading to Po Pin Chau in Sai Kung. The Agriculture, Fisheries and Conservation Department issued the warning on Monday after a video circulated online over the weekend. It showed at least five people trying to scale water-filled barriers, about 1.7 metres high, near the East Dam of High Island Reservoir. The footage shows a...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-          "publishedAt": "2026-12-20T04:00:14.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+          "publishedAt": "2026-12-21T05:15:21.000Z"
         }
       ],
       "sourceCount": 1,
@@ -90,122 +176,125 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融",
-        "能源",
-        "国际组织",
-        "专题·全球经济与金融"
+        "军事与安全",
+        "科技",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 78,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "market",
-        "金融"
+        "war",
+        "军事"
       ],
-      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
+      "fingerprint": "26437463db86294b451a3d7d",
       "isContinuation": false,
-      "titleZh": "中国东部出土万年前海洋文明遗迹",
-      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
-      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
+      "titleZh": "香港当局誓言对游客翻越围栏前往破边洲采取“果断行动”",
+      "summaryZh": "针对网上流传的游客翻越围栏前往破边洲的视频，香港渔农自然护理署表示将采取果断行动。当局强调这些围栏旨在阻止进入非官方路径，以确保公众安全。",
+      "whyImportant": "此举旨在遏制游客在郊野公园的违规行为，并保障公共安全与生态环境。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7e9b3aa4f7e9f8ce",
-      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "id": "61e1f1436736128d",
+      "title": "Crimea bridge traffic halted after new Ukrainian drone, missile attack",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-      "publishedAt": "2026-12-20T02:00:07.000Z",
-      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "publishedAt": "2026-12-20T20:36:16.000Z",
+      "summary": "Traffic on a symbolic bridge linking annexed Crimea to Russia was suspended Monday, a day after a Ukrainian attack in the lead-up to a Christmas ceasefire between the warring countries. Ukraine fired more than 200 drones and missiles in the latest assault on the already-damaged bridge, according to Sergei Aksyonov, Russia’s official administering the peninsula it annexed in 2014. “The enemy has once again attacked the Crimean Bridge,” Aksyonov said on the state-backed Max social media platform....",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-          "publishedAt": "2026-12-20T02:00:07.000Z"
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+          "publishedAt": "2026-12-20T20:36:16.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "经济"
+        "war",
+        "missile",
+        "attack",
+        "ceasefire"
       ],
-      "fingerprint": "29ee35527556209b9f9d3846",
+      "fingerprint": "4585c8c7e1702a0ad9e28389",
       "isContinuation": false,
-      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
-      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
-      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
+      "titleZh": "乌克兰发动新一轮无人机和导弹袭击后，克里米亚大桥交通中断",
+      "summaryZh": "在圣诞停火协议前夕，乌克兰对连接克里米亚与俄罗斯的大桥发动了大规模袭击，导致交通被迫中断。据俄方官员称，此次袭击涉及超过200枚无人机和导弹，造成了进一步的破坏。",
+      "whyImportant": "此次袭击加剧了俄乌冲突的紧张局势，并对关键基础设施的安全性提出了严峻挑战。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "3a8f6e6c9bf1e95d",
-      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-      "publishedAt": "2026-12-19T23:00:10.000Z",
-      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
+      "id": "960b58006b6499bd",
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+      "publishedAt": "2026-12-21T05:01:25.000Z",
+      "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry. Health authorities have flagged more than 100 shortages so far this year, with formal alerts issued for items ranging from painkillers and high blood pressure medicines through to drugs that alleviate the side-effects of chemotherapy and help patients with pancreatic disease and cystic fibrosis. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-          "publishedAt": "2026-12-19T23:00:10.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+          "publishedAt": "2026-12-21T05:01:25.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "trade",
-        "经济"
+        "war",
+        "军事"
       ],
-      "fingerprint": "a95e2b2873c9ca957506cf8f",
+      "fingerprint": "20d269b5f56763d34ffed5b4",
       "isContinuation": false,
-      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
-      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
-      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
+      "titleZh": "药剂师警告：药品供应危机正危及英国患者安全",
+      "summaryZh": "英国今年已报告超过100起药品短缺事件，其中近十分之一被认为对患者安全构成高风险。短缺药物涵盖了从止痛药到化疗辅助药物等多种必需品，引发了医疗界的严重担忧。",
+      "whyImportant": "药品供应短缺直接威胁到患者的治疗连续性，并可能导致严重的公共卫生后果。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "f3cd52df59374af0",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "id": "dc62b3888f3d870b",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "publishedAt": "2026-12-19T20:52:16.000Z",
-      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "publishedAt": "2026-12-21T04:34:18.000Z",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "publishedAt": "2026-12-19T20:52:16.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+          "publishedAt": "2026-12-21T04:34:18.000Z"
         }
       ],
       "sourceCount": 1,
@@ -214,40 +303,39 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "金融",
         "军事与安全",
-        "专题·全球经济与金融"
+        "专题·军事、安全与突发事件"
       ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "bank",
-        "金融"
+        "war",
+        "军事"
       ],
-      "fingerprint": "e4c13a3afafa4d93985a7b49",
+      "fingerprint": "6789bc3e49d0c130a7838447",
       "isContinuation": false,
-      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
-      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
-      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
+      "titleZh": "关键政治联盟撤回对马来西亚总理安瓦尔·易卜拉欣的支持",
+      "summaryZh": "国民阵线联盟领导人宣布其所有部长将辞职，这一举动可能导致马来西亚政府倒台并引发提前大选。安瓦尔·易卜拉欣的执政联盟目前面临严峻的政治危机。",
+      "whyImportant": "此举可能导致马来西亚政局陷入动荡，并对该国的政策稳定性和经济发展产生重大影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "6874971a9131a38e",
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "publishedAt": "2026-12-19T15:19:00.000Z",
-      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
+      "id": "98e9db7488e22cb0",
+      "title": "Families wait for worst as India mine rescue enters final push",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+      "publishedAt": "2026-12-20T10:46:05.000Z",
+      "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are searching for about eight remaining people, Satish Jha, chairman of mine owner Eastern Coalfields, told Reuters, while the company said 35 bodies had ‌been recovered. The December 13 explosion in the state of West Bengal, possibly triggered...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-          "publishedAt": "2026-12-19T15:19:00.000Z"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+          "publishedAt": "2026-12-20T10:46:05.000Z"
         }
       ],
       "sourceCount": 1,
@@ -256,43 +344,43 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "金融",
+        "突发",
         "军事与安全",
-        "国际组织",
-        "专题·全球经济与金融"
+        "公共安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "market",
-        "金融"
+        "军事",
+        "突发"
       ],
-      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
+      "fingerprint": "5c1ffbf2e2d42b1024c071b3",
       "isContinuation": false,
-      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
-      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
-      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
+      "titleZh": "印度矿难救援进入最后阶段，家属被告知做好最坏打算",
+      "summaryZh": "印度东部一座煤矿发生爆炸一周后，救援人员仍在搜寻最后几名失踪者。目前已确认50人遇难，当局已要求家属做好最坏的心理准备。",
+      "whyImportant": "这起重大矿难事故再次引发了对印度矿业安全标准和监管力度的广泛质疑。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "ce86e9eb33ee66db",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "id": "43a78e0cede06e13",
+      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "publishedAt": "2026-12-20T03:07:36.000Z",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "publishedAt": "2026-12-21T05:00:26.000Z",
+      "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write to the home secretary, Shabana Mahmood, on Monday in protest, accusing her of breaking the trust of thousands of scientists who came to the country in good faith, and calling the new rules a threat to British science. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "publishedAt": "2026-12-20T03:07:36.000Z"
+          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+          "publishedAt": "2026-12-21T05:00:26.000Z"
         }
       ],
       "sourceCount": 1,
@@ -302,348 +390,41 @@
       "tags": [
         "全球焦点",
         "突发",
-        "军事与安全",
-        "环境"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "5b0764936e2696052a164e05",
-      "isContinuation": false,
-      "titleZh": "威廉王子时隔13年将访问澳大利亚，悉尼被选为“为地球奋斗奖”主办城市",
-      "summaryZh": "威廉王子宣布悉尼将主办2027年“为地球奋斗奖”，该奖项旨在资助环保项目。预计威廉王子将于明年访问澳大利亚，这将是他十多年来的首次访问。",
-      "whyImportant": "此举旨在提升澳大利亚在国际环保议程中的地位，并加强英国王室与澳大利亚的联系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "282956d092089d24",
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-      "publishedAt": "2026-12-20T02:27:23.000Z",
-      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-          "publishedAt": "2026-12-20T02:27:23.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3c5286395ad63a9c033e8f21",
-      "isContinuation": false,
-      "titleZh": "澳大利亚的夏季网络攻击潮：为何“黑客末日”可能远未结束",
-      "summaryZh": "澳大利亚正面临频繁的网络攻击，大量企业和客户的数据遭到泄露。专家警告称，在人工智能技术的推动下，此类数据泄露事件未来可能会持续增加。",
-      "whyImportant": "网络安全威胁的常态化对澳大利亚的商业环境和个人隐私保护构成了严峻挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c321bbb59a1a3c5c",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "publishedAt": "2026-12-20T00:29:45.000Z",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "publishedAt": "2026-12-20T00:29:45.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b64d244d31dddcaa427bcdf2",
-      "isContinuation": false,
-      "titleZh": "澳大利亚内政部及多家零售商遭遇网络攻击，全国严阵以待",
-      "summaryZh": "澳大利亚内政部因遭受网络攻击被迫关闭部分在线服务，零售商Kmart和Aldi也受到波及。政府正努力应对这一波由人工智能驱动的攻击浪潮。",
-      "whyImportant": "政府核心部门受袭凸显了国家关键基础设施在面对现代网络威胁时的脆弱性。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d821d2248de94085",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "publishedAt": "2026-12-20T00:05:33.000Z",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-          "publishedAt": "2026-12-20T00:05:33.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f48d3b99565efe577a646ca9",
-      "isContinuation": false,
-      "titleZh": "古巴总统警告：若美国入侵将引发“人间地狱”",
-      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔发表声明，警告称任何针对古巴的军事攻击都将导致灾难性的后果。他强调古巴将坚决抵御外部入侵。",
-      "whyImportant": "此言论反映了古巴与美国之间持续紧张的地缘政治关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "befb144b51d4521c",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "publishedAt": "2026-12-19T23:43:01.000Z",
-      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "publishedAt": "2026-12-19T23:43:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "环境"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ff466fcf5712c7786ea74388",
-      "isContinuation": false,
-      "titleZh": "如何追溯澳大利亚的高温历史？古树提供关键线索",
-      "summaryZh": "科学家通过分析塔斯马尼亚古树的样本，研究了过去两千年的气候变化。研究表明，澳大利亚目前的气温可能已达到十万年来的最高水平。",
-      "whyImportant": "这项研究为理解全球气候变暖的长期趋势提供了重要的科学证据。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f3cd52df59374af0",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "publishedAt": "2026-12-19T20:52:16.000Z",
-      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "publishedAt": "2026-12-19T20:52:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "金融",
-        "军事与安全",
-        "专题·全球经济与金融"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "bank",
-        "金融"
-      ],
-      "fingerprint": "e4c13a3afafa4d93985a7b49",
-      "isContinuation": false,
-      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
-      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
-      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6874971a9131a38e",
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "publishedAt": "2026-12-19T15:19:00.000Z",
-      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-          "publishedAt": "2026-12-19T15:19:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "金融",
         "军事与安全",
         "国际组织",
-        "专题·全球经济与金融"
+        "专题·军事、安全与突发事件"
       ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 81,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "market",
-        "金融"
-      ],
-      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
-      "isContinuation": false,
-      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
-      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
-      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b7d67774d7ba6639",
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "publishedAt": "2026-12-20T03:55:02.000Z",
-      "summary": "Australia’s most powerful government department has come under cyber attack.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "publishedAt": "2026-12-20T03:55:02.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
+        "war",
+        "军事",
         "突发"
       ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b2964306cc54692c97722af7",
+      "fingerprint": "d5598dcd331843d57b7614fe",
       "isContinuation": false,
-      "titleZh": "澳大利亚内政部遭遇网络攻击",
-      "summaryZh": "澳大利亚政府的核心部门内政部近日遭到网络攻击。目前相关部门正在评估受影响的范围。",
-      "whyImportant": "政府部门遭袭引发了公众对国家数据安全和行政系统稳定性的担忧。",
+      "titleZh": "“可耻”：英国研究人员谴责新的居留规定威胁科学发展",
+      "summaryZh": "英国将外籍技术工人申请永久居留权的等待时间延长了一倍，引发了科学界的强烈不满。多名资深研究人员致信内政大臣，抗议该政策破坏了信任，并警告称这可能威胁到英国的科学研究环境。",
+      "whyImportant": "此举可能导致英国流失高技能科研人才，进而削弱其在全球科学领域的竞争力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7c15a53a025aa32c",
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "publishedAt": "2026-12-20T03:32:09.000Z",
-      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-          "publishedAt": "2026-12-20T03:32:09.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "480ca62c937e979449cbd3c4",
-      "isContinuation": false,
-      "titleZh": "土耳其东部发生5.7级地震",
-      "summaryZh": "周日上午，土耳其凡省发生5.7级地震。监控录像记录下了地震发生的瞬间。",
-      "whyImportant": "此次地震可能造成当地基础设施受损及人员伤亡，引发社会关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cce8a56b30b03607",
-      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+      "id": "3cddaaa27878505e",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "publishedAt": "2026-12-20T03:19:54.000Z",
-      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "publishedAt": "2026-12-21T04:07:50.000Z",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-          "publishedAt": "2026-12-20T03:19:54.000Z"
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "publishedAt": "2026-12-21T04:07:50.000Z"
         }
       ],
       "sourceCount": 1,
@@ -652,161 +433,419 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
+        "突发",
+        "外交",
+        "专题·军事、安全与突发事件",
+        "持续关注"
+      ],
+      "score": 72,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
         "突发"
       ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2ffe3dcc88defbf5801e1b21",
+      "fingerprint": "8eabe60204008ce779078a40",
+      "isContinuation": true,
+      "hasNewDevelopment": true,
+      "titleZh": "数千人抗议维多利亚州联盟党废除澳大利亚首个原住民条约的计划",
+      "summaryZh": "在维多利亚州新议会开幕之际，数千名抗议者聚集在墨尔本市中心，反对州长杰西·威尔逊废除原住民条约的承诺。抗议者在议会大厦外表达强烈不满，要求政府尊重并保留这一具有历史意义的条约。",
+      "whyImportant": "该事件凸显了澳大利亚政府与原住民群体在和解进程及政策延续性上的深刻矛盾。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "61e1f1436736128d",
+      "title": "Crimea bridge traffic halted after new Ukrainian drone, missile attack",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "publishedAt": "2026-12-20T20:36:16.000Z",
+      "summary": "Traffic on a symbolic bridge linking annexed Crimea to Russia was suspended Monday, a day after a Ukrainian attack in the lead-up to a Christmas ceasefire between the warring countries. Ukraine fired more than 200 drones and missiles in the latest assault on the already-damaged bridge, according to Sergei Aksyonov, Russia’s official administering the peninsula it annexed in 2014. “The enemy has once again attacked the Crimean Bridge,” Aksyonov said on the state-backed Max social media platform....",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+          "publishedAt": "2026-12-20T20:36:16.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "missile",
+        "attack",
+        "ceasefire"
+      ],
+      "fingerprint": "4585c8c7e1702a0ad9e28389",
       "isContinuation": false,
-      "titleZh": "澳洲航空飞行员因薪资待遇问题罢工，导致圣诞航班取消",
-      "summaryZh": "由于澳洲航空与其部分飞行员之间长期存在的劳资纠纷，部分圣诞期间的航班被迫取消。此次纠纷仅影响澳洲航空旗下运营区域航线的18架空客A220飞机，约占其国内航班总数的12%。",
-      "whyImportant": "罢工行动扰乱了圣诞假期的航空运输，对区域性旅客出行造成了直接影响。",
+      "titleZh": "乌克兰发动新一轮无人机和导弹袭击后，克里米亚大桥交通中断",
+      "summaryZh": "在圣诞停火协议前夕，乌克兰对连接克里米亚与俄罗斯的大桥发动了大规模袭击，导致交通被迫中断。据俄方官员称，此次袭击涉及超过200枚无人机和导弹，造成了进一步的破坏。",
+      "whyImportant": "此次袭击加剧了俄乌冲突的紧张局势，并对关键基础设施的安全性提出了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "960b58006b6499bd",
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+      "publishedAt": "2026-12-21T05:01:25.000Z",
+      "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry. Health authorities have flagged more than 100 shortages so far this year, with formal alerts issued for items ranging from painkillers and high blood pressure medicines through to drugs that alleviate the side-effects of chemotherapy and help patients with pancreatic disease and cystic fibrosis. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+          "publishedAt": "2026-12-21T05:01:25.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "20d269b5f56763d34ffed5b4",
+      "isContinuation": false,
+      "titleZh": "药剂师警告：药品供应危机正危及英国患者安全",
+      "summaryZh": "英国今年已报告超过100起药品短缺事件，其中近十分之一被认为对患者安全构成高风险。短缺药物涵盖了从止痛药到化疗辅助药物等多种必需品，引发了医疗界的严重担忧。",
+      "whyImportant": "药品供应短缺直接威胁到患者的治疗连续性，并可能导致严重的公共卫生后果。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dc62b3888f3d870b",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "publishedAt": "2026-12-21T04:34:18.000Z",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+          "publishedAt": "2026-12-21T04:34:18.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "6789bc3e49d0c130a7838447",
+      "isContinuation": false,
+      "titleZh": "关键政治联盟撤回对马来西亚总理安瓦尔·易卜拉欣的支持",
+      "summaryZh": "国民阵线联盟领导人宣布其所有部长将辞职，这一举动可能导致马来西亚政府倒台并引发提前大选。安瓦尔·易卜拉欣的执政联盟目前面临严峻的政治危机。",
+      "whyImportant": "此举可能导致马来西亚政局陷入动荡，并对该国的政策稳定性和经济发展产生重大影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "98e9db7488e22cb0",
+      "title": "Families wait for worst as India mine rescue enters final push",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+      "publishedAt": "2026-12-20T10:46:05.000Z",
+      "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are searching for about eight remaining people, Satish Jha, chairman of mine owner Eastern Coalfields, told Reuters, while the company said 35 bodies had ‌been recovered. The December 13 explosion in the state of West Bengal, possibly triggered...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+          "publishedAt": "2026-12-20T10:46:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "5c1ffbf2e2d42b1024c071b3",
+      "isContinuation": false,
+      "titleZh": "印度矿难救援进入最后阶段，家属被告知做好最坏打算",
+      "summaryZh": "印度东部一座煤矿发生爆炸一周后，救援人员仍在搜寻最后几名失踪者。目前已确认50人遇难，当局已要求家属做好最坏的心理准备。",
+      "whyImportant": "这起重大矿难事故再次引发了对印度矿业安全标准和监管力度的广泛质疑。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "86084e36f1294739",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "publishedAt": "2026-12-21T03:41:30.000Z",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+          "publishedAt": "2026-12-21T03:41:30.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "security",
+        "军事"
+      ],
+      "fingerprint": "bd2b283c29b402482eafaa4f",
+      "isContinuation": false,
+      "titleZh": "伊拉克与库尔德当局在紧张局势下达成边境协议",
+      "summaryZh": "伊拉克政府与库尔德地区当局同意建立联合指挥部，以协调国际边境的安全行动。此举旨在缓解双方在边境地区的紧张关系并加强安全管控。",
+      "whyImportant": "该协议有助于稳定伊拉克境内的安全局势，并促进中央政府与库尔德自治区之间的合作。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b02e810c8a40be10",
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "publishedAt": "2026-12-20T23:31:20.000Z",
+      "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email, free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+          "publishedAt": "2026-12-20T23:31:20.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "f92e303ca4190299bb281fa5",
+      "isContinuation": false,
+      "titleZh": "威廉·泰瑞尔失踪案：验尸官对这名三岁男童2014年的失踪案给出开放性结论",
+      "summaryZh": "尽管经过七年多的调查，验尸官哈丽特·格雷厄姆表示，目前没有足够的证据对威廉·泰瑞尔的失踪原因做出结论性判断。这名男童于2014年在新南威尔士州失踪，至今下落不明。",
+      "whyImportant": "该案的悬而未决持续引发公众对儿童安全及司法调查效率的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b6f630e8f5dfa3fd",
+      "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+      "publishedAt": "2026-12-20T12:44:28.000Z",
+      "summary": "One person was killed and several others wounded by an unidentified shooter in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, Health Ministry officials said. The deadly incident has driven home fears of an outbreak of sectarian violence, as Hezbollah stages near-daily protests across the capital in an attempt to force the government to reverse decisions outlawing the Shiite Muslim group’s military...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+          "publishedAt": "2026-12-20T12:44:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "bea735ef9a777acabe5830f4",
+      "isContinuation": false,
+      "titleZh": "黎巴嫩真主党举行贝鲁特最大规模反政府集会后发生致命枪击事件",
+      "summaryZh": "黎巴嫩卫生部官员称，在真主党组织的大规模反政府集会结束后不久，贝鲁特发生枪击事件，造成一人死亡，多人受伤。此次事件引发了人们对教派暴力冲突升级的担忧。",
+      "whyImportant": "该事件加剧了黎巴嫩国内的政治紧张局势，并增加了该国爆发教派冲突的风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af91aad58c6d1f3d",
+      "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+      "publishedAt": "2026-12-21T02:37:28.000Z",
+      "summary": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers and deputy ministers set to resign their cabinet positions. Its chairman, Deputy Prime Minister Ahmad Zahid Hamidi, said the United Malays National Organisation had consistently called for the immediate dissolution of parliament to seek a fresh mandate from voters. “Umno and BN announced that they no longer support the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+          "publishedAt": "2026-12-21T02:37:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "098ae0b09e8cb6de0e742d64",
+      "isContinuation": false,
+      "titleZh": "马来西亚国民阵线退出安瓦尔政府",
+      "summaryZh": "马来西亚国民阵线（BN）周一宣布撤回对安瓦尔总理政府的支持，其所有内阁成员将辞职。该联盟主席扎希德表示，他们一直呼吁解散议会以寻求新的民意授权。",
+      "whyImportant": "此举导致马来西亚执政联盟失去关键支持，引发了该国政局的不确定性。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "ef432138cd499419",
-      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+      "id": "1a0432f19bb5451b",
+      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-      "publishedAt": "2026-12-20T04:00:14.000Z",
-      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
+      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+      "publishedAt": "2026-12-21T04:00:04.000Z",
+      "summary": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about prospects for the sale and any subsequent ones, a key figure in cross-strait studies said. Nevertheless, tensions in the Taiwan Strait were likely to rise in the run-up to Taiwan’s 2028 leadership election, according to Sun Yafu, a former deputy director of the mainland’s Taiwan Affairs Office. Sun also warned that Japan’s moves around the strait warranted...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-          "publishedAt": "2026-12-20T04:00:14.000Z"
+          "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+          "publishedAt": "2026-12-21T04:00:04.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融",
-        "能源",
-        "国际组织",
-        "专题·全球经济与金融"
+        "美国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 78,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 75,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "market",
-        "金融"
+        "war",
+        "军事"
       ],
-      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
+      "fingerprint": "48593626097a26adc619e80d",
       "isContinuation": false,
-      "titleZh": "中国东部出土万年前海洋文明遗迹",
-      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
-      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
+      "titleZh": "前官员：北京将美国搁置140亿美元对台军售视为对其诚意的考验",
+      "summaryZh": "前国台办副主任孙亚夫表示，北京将美国搁置对台军售视为对其诚意的测试。他同时警告称，随着2028年台湾地区领导人选举临近，台海紧张局势可能会进一步加剧。",
+      "whyImportant": "这反映了中国大陆对美台军事关系的持续关注，并预示着未来台海局势可能面临更多挑战。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7e9b3aa4f7e9f8ce",
-      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "id": "6ddbd0e5bfc06ffc",
+      "title": "Hong Kong vows ‘decisive action’ after tourists climb barriers to reach Po Pin Chau",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-      "publishedAt": "2026-12-20T02:00:07.000Z",
-      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+      "publishedAt": "2026-12-21T05:15:21.000Z",
+      "summary": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to block access to an unofficial trail leading to Po Pin Chau in Sai Kung. The Agriculture, Fisheries and Conservation Department issued the warning on Monday after a video circulated online over the weekend. It showed at least five people trying to scale water-filled barriers, about 1.7 metres high, near the East Dam of High Island Reservoir. The footage shows a...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-          "publishedAt": "2026-12-20T02:00:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
-      ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "经济"
-      ],
-      "fingerprint": "29ee35527556209b9f9d3846",
-      "isContinuation": false,
-      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
-      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
-      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3a8f6e6c9bf1e95d",
-      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-      "publishedAt": "2026-12-19T23:00:10.000Z",
-      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-          "publishedAt": "2026-12-19T23:00:10.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
-      ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "trade",
-        "经济"
-      ],
-      "fingerprint": "a95e2b2873c9ca957506cf8f",
-      "isContinuation": false,
-      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
-      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
-      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "dc60e1de5a165b90",
-      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-      "publishedAt": "2026-12-20T04:00:08.000Z",
-      "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn that untapped domestic demand, gaps in infrastructure and capability, and environmental costs could stand in the way of Indonesia becoming a competitive battery and electric-mobility manufacturing hub in Southeast Asia. Fujian-based Contemporary Amperex Technology (CATL) inaugurated...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-          "publishedAt": "2026-12-20T04:00:08.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+          "publishedAt": "2026-12-21T05:15:21.000Z"
         }
       ],
       "sourceCount": 1,
@@ -817,232 +856,205 @@
         "中国重点",
         "军事与安全",
         "科技",
-        "环境"
+        "专题·军事、安全与突发事件"
       ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b1961f5b59e52d8e756f1962",
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "26437463db86294b451a3d7d",
       "isContinuation": false,
-      "titleZh": "宁德时代能否助力印尼实现电动汽车电池雄心？",
-      "summaryZh": "印尼与宁德时代建立合资企业，旨在构建完整的电动汽车供应链。然而分析人士指出，基础设施缺口、国内需求不足及环境成本等挑战，可能阻碍印尼成为东南亚的电池制造中心。",
-      "whyImportant": "该合作对印尼的工业转型至关重要，但其成功与否取决于能否克服多重结构性障碍。",
+      "titleZh": "香港当局誓言对游客翻越围栏前往破边洲采取“果断行动”",
+      "summaryZh": "针对网上流传的游客翻越围栏前往破边洲的视频，香港渔农自然护理署表示将采取果断行动。当局强调这些围栏旨在阻止进入非官方路径，以确保公众安全。",
+      "whyImportant": "此举旨在遏制游客在郊野公园的违规行为，并保障公共安全与生态环境。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9949dd15b00555ed",
-      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+      "id": "af4c148a09dcc999",
+      "title": "Why African traders are pushing back against Chinese discount retailers",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-      "publishedAt": "2026-12-19T20:19:05.000Z",
-      "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+      "publishedAt": "2026-12-20T10:00:09.000Z",
+      "summary": "Customers swarmed Chinese discount retailer Haoduobao when it opened in Nigeria’s northern city of Kano in August, drawn by a simple pitch: every item for 1,900 naira (about US$1.40). But Nigerian merchants who make their living selling Chinese goods were not so happy. Many of these traders have spent years buying goods from China for resale, sourcing stock in commercial centres such as Guangzhou and Yiwu before distributing it through wholesalers, market stalls and shops. They say Chinese-owned...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-          "publishedAt": "2026-12-19T20:19:05.000Z"
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+          "publishedAt": "2026-12-20T10:00:09.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "美国重点",
-        "军事与安全"
+        "经济",
+        "金融",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "96f1a287c04f8972f6e39a15",
+      "isContinuation": false,
+      "titleZh": "为何非洲商人抵制中国折扣零售商",
+      "summaryZh": "中国折扣零售商Haoduobao在尼日利亚卡诺市开业后，因低价策略受到当地消费者欢迎，但引发了当地商人的不满。当地商人认为这些外资零售商威胁到了他们的生计。",
+      "whyImportant": "该现象凸显了中国企业在非洲扩张过程中，与当地传统商业模式之间产生的经济竞争与矛盾。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "930084319afa3f93",
+      "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+      "publishedAt": "2026-12-21T04:56:30.000Z",
+      "summary": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a second local university found that their master’s degree in educational leadership was not recognised in mainland China. A graduate of the Education University of Hong Kong’s (EdU) Leading Innovative Learning Organisations (LILO) master’s programme told the South China Morning Post that about 50 mainland students who completed their degrees last year had found...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+          "publishedAt": "2026-12-21T04:56:30.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
       ],
       "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "b092f5ea23db4660a3a8ec96",
+      "fingerprint": "d07cd6531ce44973647a8ca2",
       "isContinuation": false,
-      "titleZh": "报道称美国认为俄罗斯是塞尔维亚炸药厂爆炸事件的幕后黑手",
-      "summaryZh": "据《纽约时报》报道，美国情报部门认为俄罗斯军事情报机构GRU应对上周末塞尔维亚炸药厂的爆炸事件负责。该事故造成16人死亡，并导致包括多名中国公民在内的1800多人受伤。",
-      "whyImportant": "若指控属实，此事件将加剧地缘政治紧张局势，并引发国际社会对安全威胁的担忧。",
+      "titleZh": "继港大事件后，香港教育大学硕士学位在内地不获认可，更多毕业生陷入困境",
+      "summaryZh": "继香港大学相关课程后，香港教育大学的硕士学位也出现不被内地认可的情况。约50名内地毕业生受到影响，香港教育部门已呼吁院校保护学生利益。",
+      "whyImportant": "学历认证问题直接影响了香港高校内地毕业生的就业前景，并引发了对两地教育衔接的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "01892b60dfd55836",
+      "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+      "publishedAt": "2026-12-20T13:23:52.000Z",
+      "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previously been in good health, developed a fever and cough last Thursday. A day later, she was taken to Princess Margaret Hospital with vomiting and fatigue. Her condition deteriorated in the hospital, and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+          "publishedAt": "2026-12-20T13:23:52.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "6a9ed68427a995c2bc4d315e",
+      "isContinuation": false,
+      "titleZh": "香港警告冬季流感高峰，一名未接种疫苗的6岁女童病情危重",
+      "summaryZh": "香港一名未接种疫苗的6岁女童因感染流感病情危重。卫生防护中心警告称，寒冷天气可能导致流感活动加剧，呼吁公众加强防范。",
+      "whyImportant": "该病例提醒公众在冬季流感高发期保持警惕，并强调了疫苗接种对预防重症的重要性。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "usa": [
     {
-      "id": "344cb1242995acce",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "id": "6fd07bad35504451",
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "publishedAt": "2026-12-19T22:47:05.000Z",
-      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "publishedAt": "2026-12-21T04:51:16.000Z",
+      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-          "publishedAt": "2026-12-19T22:47:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "突发",
-        "经济",
-        "军事与安全",
-        "专题·全球经济与金融"
-      ],
-      "score": 81,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "trade",
-        "经济"
-      ],
-      "fingerprint": "ee13ae5fce964f5088622aa3",
-      "isContinuation": false,
-      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
-      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
-      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1b6bd127319c4af6",
-      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-      "publishedAt": "2026-12-20T03:45:05.000Z",
-      "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared “the theatre of operations” so that it becomes “hell on Earth for any invader”. His comments, in a speech marking the final day of Cuba’s legislative session, came amid speculation that the US could...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-          "publishedAt": "2026-12-20T03:45:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "突发",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 76,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8377ae382047b1eff6ad6b41",
-      "isContinuation": false,
-      "titleZh": "古巴回击特朗普的推翻威胁，警告将使其陷入“人间地狱”",
-      "summaryZh": "古巴总统迪亚斯-卡内尔誓言，任何攻击古巴的行为都将面临“人间地狱”。他表示不希望与美国发生军事对抗，但强调古巴已做好充分准备以应对入侵者。",
-      "whyImportant": "此言论反映了古巴在面对美国潜在军事压力时强硬的防御立场。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b007a8bb00506036",
-      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-      "publishedAt": "2026-12-20T02:24:58.000Z",
-      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm elections. “I hear the few ankle biters out there … I know that there are a few people who wish that we had made even more progress over ‌the last couple of years,” he said, acknowledging the boos. “And I see a few of them...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-          "publishedAt": "2026-12-20T02:24:58.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "6298e267b6f192f47a4a5455",
-      "isContinuation": false,
-      "titleZh": "万斯在“美国节”遭遇抗议，共和党内部对伊朗战争分歧加深",
-      "summaryZh": "美国副总统万斯在凤凰城的保守派集会上多次遭到抗议和嘘声。这一事件凸显了共和党在伊朗战争问题及中期选举失利后的内部路线分歧。",
-      "whyImportant": "共和党内部对外交政策的意见不一可能影响其未来的政治议程。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "644b809a54eee8a9",
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "publishedAt": "2026-12-20T02:47:23.000Z",
-      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "publishedAt": "2026-12-21T04:51:16.000Z"
+        },
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-          "publishedAt": "2026-12-20T02:47:23.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+          "publishedAt": "2026-12-21T03:15:23.000Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "isChina": false,
       "isUsa": true,
       "isNoise": false,
       "tags": [
         "美国重点",
-        "军事与安全"
+        "公共安全"
       ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 68,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "6c285dbb2a2001600f00ed35",
+      "fingerprint": "cf2034139bb7735a503572f0",
       "isContinuation": false,
-      "titleZh": "美国对利比亚的军售能否团结其敌对势力？",
-      "summaryZh": "华盛顿提出的一项价值60亿美元的军售计划正面临利比亚国内深层的政治分歧。该计划还受到多方外国利益竞争的复杂影响。",
-      "whyImportant": "此军售案的成败将影响利比亚的政治稳定及地区地缘政治格局。",
+      "titleZh": "“极其严重”：官员称英美资源公司矿场仍向智利河流排放污染水",
+      "summaryZh": "智利矿业部长表示，尽管当局已下令暂停运营，但英美资源公司仍向河流排放污染水。目前圣地亚哥大都会区已发布健康警报。",
+      "whyImportant": "此次环境污染事件对当地水源安全造成了威胁，并引发了对大型矿企环境监管的严厉批评。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "619f5ed999ef9e56",
-      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-      "publishedAt": "2026-12-19T20:11:03.000Z",
-      "summary": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetting failures, President Trump is taking action to remove Somali nationals who pose risks […] The post Trump Administration Ends the Refugee Status of Somali Nationals appeared first on The White House.",
+      "id": "f1837f9545bea8f5",
+      "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+      "publishedAt": "2026-12-21T04:31:44.000Z",
+      "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop Frankie Valli, frontman with vocal pop group the Four Seasons who epitomised Italian-American charisma and cool, has died aged 92. The news was announced by the Valli family and the Four Seasons Organization on Sunday 20 December, the same day the singer died. Continue reading...",
       "language": "",
-      "region": "usa",
+      "region": "international",
       "crossSources": [
         {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-          "publishedAt": "2026-12-19T20:11:03.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+          "publishedAt": "2026-12-21T04:31:44.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1051,76 +1063,151 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "军事与安全",
         "国际组织"
       ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "f0e3a76205ee0ee2072cc5db",
+      "fingerprint": "446d3a47b8874ab342ae10a5",
       "isContinuation": false,
-      "titleZh": "特朗普政府终止索马里国民的难民身份",
-      "summaryZh": "特朗普总统与国务卿卢比奥已采取行动，授权国土安全部对数千名索马里国民启动驱逐程序。政府声称此举是为了纠正前任政府在审查方面的疏漏并消除安全风险。",
-      "whyImportant": "此政策调整标志着美国移民政策的重大收紧，将直接影响在美索马里群体的法律地位。",
+      "titleZh": "“四季”乐队主唱弗兰基·瓦利去世，享年92岁",
+      "summaryZh": "“四季”乐队主唱、以《Working My Way Back to You》等金曲闻名的弗兰基·瓦利于12月20日去世，享年92岁。他的音乐生涯跨越了多种风格，其故事曾被改编为音乐剧《泽西男孩》。",
+      "whyImportant": "弗兰基·瓦利作为美国流行音乐史上的标志性人物，其离世标志着一个时代的终结。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "fcedd58368ca1f5e",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "publishedAt": "2026-12-21T00:19:42.000Z",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling, and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "publishedAt": "2026-12-21T00:19:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "科技"
+      ],
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0a9fd2617c63122cbb61ee1c",
+      "isContinuation": false,
+      "titleZh": "受英伟达相关担忧影响，美国参议院通过出口管制法案",
+      "summaryZh": "美国参议院通过了一项旨在加强对华先进芯片出口管制的法案，以应对英伟达公司引发的争议。该法案要求企业加强芯片追踪以防走私，并要求盟友限制向中国销售芯片制造设备。",
+      "whyImportant": "此举旨在进一步收紧对华高科技出口，可能加剧全球半导体供应链的紧张局势。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c96339e548e5c97d",
+      "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+      "publishedAt": "2026-12-21T00:30:10.000Z",
+      "summary": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city navigates international perceptions and “cloudy” US-China relations, the outgoing president of the American Chamber of Commerce in the financial hub has said. As he prepared to step down from the post at the end of the year, Eden Woon said Hong Kong had always managed to weather the ups and downs of US-China relations but the city should do more to “bolster”...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+          "publishedAt": "2026-12-21T00:30:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3f384ded45014ee6d8ba8f07",
+      "isContinuation": false,
+      "titleZh": "香港美国商会会长：香港在推广大湾区愿景时须保持独特优势",
+      "summaryZh": "香港美国商会即将离任的会长Eden Woon表示，香港在应对复杂的中美关系时，应谨慎推广大湾区和北部都会区的机遇。他强调香港需进一步巩固其作为国际金融中心的独特地位。",
+      "whyImportant": "该言论反映了在当前地缘政治环境下，国际商界对香港如何平衡区域发展与国际化角色的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3d29bd7a551d9d38",
+      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+      "publishedAt": "2026-12-20T17:31:13.000Z",
+      "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points between the two powers. The three measures have also raised concerns among Washington’s trading partners, some of whom would be affected by the proposed restrictions. “The Nvidia … hearings over the past couple weeks unveiled to Americans that there’s no time to...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "publishedAt": "2026-12-20T17:31:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "科技",
+        "国际组织"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "750be580a4d3fe5081618ccf",
+      "isContinuation": false,
+      "titleZh": "美国参议院通过限制人工智能芯片出口的法案，引发对华担忧",
+      "summaryZh": "美国参议院通过三项法案，旨在收紧对华芯片出口管制，以应对英伟达相关丑闻。此举可能招致北京方面的反制，并引发贸易伙伴对供应链受阻的担忧。",
+      "whyImportant": "法案的通过预示着中美在关键技术领域的博弈将进一步升级，并可能引发稀土等领域的连锁反应。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "watch": [
     {
-      "id": "8489c012e844284b",
-      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-      "publishedAt": "2026-12-20T02:11:53.000Z",
-      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan province in southwestern China, could only crawl by pushing herself with her upper body because of a disability affecting her legs. As a child, she was nicknamed “crab girl” for the way she moved around and had to be carried...",
+      "id": "3ee55328289bc52e",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "publishedAt": "2026-12-21T02:25:07.000Z",
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-          "publishedAt": "2026-12-20T02:11:53.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "国际组织"
-      ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2f4bbaecc5315ef6df529c6a",
-      "isContinuation": false,
-      "titleZh": "“上海爸爸”资助残疾女孩手术，女孩如今在赛场夺金",
-      "summaryZh": "一名曾因腿部残疾只能爬行的15岁云南女孩，在上海爱心人士的资助下接受手术并重获行走能力。她近日在省级残疾人运动会上夺得金牌。",
-      "whyImportant": "这一感人故事展现了社会公益力量对个人命运的积极改变。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bf4e51de5e426756",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T02:00:53.000Z",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T02:00:53.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+          "publishedAt": "2026-12-21T02:25:07.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1129,641 +1216,263 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发"
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c40b266a5bc40fda4a7433d1",
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "0ea0f19f09218aa0e2876181",
       "isContinuation": false,
-      "titleZh": "塞尔维亚寻求国际援助调查工厂爆炸事件",
-      "summaryZh": "塞尔维亚表示不排除导致16人死亡的工厂爆炸案的任何原因。有指控称美国官员将此事件归咎于俄罗斯间谍。",
-      "whyImportant": "该事件引发的国际指责可能加剧塞尔维亚与大国之间的外交紧张关系。",
+      "titleZh": "沙特领导的联军发布拦截胡塞武装导弹的视频",
+      "summaryZh": "沙特领导的联军公布了一段视频，展示了其拦截胡塞武装发射的导弹和无人机的过程。目前该地区局势依然紧张。",
+      "whyImportant": "此举展示了沙特联军在应对胡塞武装袭击时的军事防御能力，凸显了地区安全局势的持续动荡。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "55de99c1e1d5d430",
-      "title": "How Hong Kong can play a vital role in China’s reunification project",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
-      "publishedAt": "2026-12-20T01:30:06.000Z",
-      "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play. Sun, the revolutionary leader who helped bring an end to dynastic rule and establish China’s first republic, occupies a special place in Chinese history. He is widely respected, including on both sides of the Taiwan...",
+      "id": "42483f8405e51ef0",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "publishedAt": "2026-12-20T22:28:58.000Z",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
-          "publishedAt": "2026-12-20T01:30:06.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "publishedAt": "2026-12-20T22:28:58.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "国际组织"
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "721acb733677e3f3174da817",
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "4bd496e1b365e7088eed9183",
       "isContinuation": false,
-      "titleZh": "香港如何在中国的统一大业中发挥关键作用",
-      "summaryZh": "在纪念孙中山诞辰160周年之际，各界反思了国家统一的未竟事业。文章探讨了香港在这一历史进程中可以扮演的独特角色。",
-      "whyImportant": "该讨论涉及香港在国家统一战略中的定位与功能。",
+      "titleZh": "印度矿难死亡人数升至50人，救援进入最后阶段",
+      "summaryZh": "西孟加拉邦煤矿爆炸事故发生一周后，死亡人数已升至50人。当局已告知失踪矿工家属做好最坏打算，救援工作即将结束。",
+      "whyImportant": "此次重大矿难引发了对印度矿业安全标准和监管力度的广泛质疑。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "68ace975d25818b6",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-20T19:04:00.000Z",
+      "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-20T19:04:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
+        "突发"
+      ],
+      "fingerprint": "e8ef0f2ecd19166b52a56b79",
+      "isContinuation": false,
+      "titleZh": "乌克兰称对克里米亚大桥的新一轮打击已完全切断交通",
+      "summaryZh": "乌克兰方面表示，其最新发起的袭击已彻底切断了俄罗斯本土与被占领的克里米亚之间的交通联系。该大桥是俄军重要的后勤补给线。",
+      "whyImportant": "克里米亚大桥交通的中断将严重影响俄军在克里米亚地区的补给能力，对战局产生重要影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "more": [],
   "metadata": {
-    "fetched": 119,
-    "deduplicated": 118,
+    "fetched": 124,
+    "deduplicated": 123,
     "selected": 23,
     "translated": 23,
     "untranslated": 0,
     "minimumRequired": 21,
-    "featured": 6,
+    "featured": 8,
     "dryRun": true,
     "sampleData": false
   },
   "items": [
     {
-      "id": "344cb1242995acce",
-      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "id": "43a78e0cede06e13",
+      "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-      "publishedAt": "2026-12-19T22:47:05.000Z",
-      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activate the search-and-rescue system for the survivors from Friday’s strike. Continue reading...",
+      "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+      "publishedAt": "2026-12-21T05:00:26.000Z",
+      "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had their lives upended by what are described as “disgraceful” changes to immigration rules that determine when skilled workers from abroad can settle in the country. Dozens of Britain’s most senior researchers will write to the home secretary, Shabana Mahmood, on Monday in protest, accusing her of breaking the trust of thousands of scientists who came to the country in good faith, and calling the new rules a threat to British science. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-          "publishedAt": "2026-12-19T22:47:05.000Z"
+          "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+          "publishedAt": "2026-12-21T05:00:26.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
+        "全球焦点",
         "突发",
-        "经济",
         "军事与安全",
-        "专题·全球经济与金融"
+        "国际组织",
+        "专题·军事、安全与突发事件"
       ],
       "score": 81,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "trade",
-        "经济"
+        "war",
+        "军事",
+        "突发"
       ],
-      "fingerprint": "ee13ae5fce964f5088622aa3",
+      "fingerprint": "d5598dcd331843d57b7614fe",
       "isContinuation": false,
-      "titleZh": "美军在太平洋打击涉嫌贩毒船只，造成三人幸存",
-      "summaryZh": "美国军方在东太平洋对一艘涉嫌贩毒的船只发动袭击，目前有三人幸存。这是特朗普政府打击拉丁美洲毒品贩运行动的一部分。",
-      "whyImportant": "此次军事行动体现了美国在打击跨国毒品犯罪方面持续采取强硬的军事手段。",
+      "titleZh": "“可耻”：英国研究人员谴责新的居留规定威胁科学发展",
+      "summaryZh": "英国将外籍技术工人申请永久居留权的等待时间延长了一倍，引发了科学界的强烈不满。多名资深研究人员致信内政大臣，抗议该政策破坏了信任，并警告称这可能威胁到英国的科学研究环境。",
+      "whyImportant": "此举可能导致英国流失高技能科研人才，进而削弱其在全球科学领域的竞争力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ef432138cd499419",
-      "title": "Relics of 10,000-year-old marine civilisation unearthed in eastern China",
+      "id": "1a0432f19bb5451b",
+      "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-      "publishedAt": "2026-12-20T04:00:14.000Z",
-      "summary": "In northern Ningbo, Zhejiang province, not far from China’s east coast, a routine pre-construction geological survey for a wholesale seafood market unexpectedly breached an ancient “time capsule” – a slice of prehistory sealed nearly 40 metres (over 130 feet) underground. When a deep-drilling mechanical rig extracted soil samples mixed with pottery shards, animal bones and marine shells from the deep silt, archaeologists realised they had encountered not just a prehistoric human refuse heap but...",
+      "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+      "publishedAt": "2026-12-21T04:00:04.000Z",
+      "summary": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about prospects for the sale and any subsequent ones, a key figure in cross-strait studies said. Nevertheless, tensions in the Taiwan Strait were likely to rise in the run-up to Taiwan’s 2028 leadership election, according to Sun Yafu, a former deputy director of the mainland’s Taiwan Affairs Office. Sun also warned that Japan’s moves around the strait warranted...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/science/article/3378672/relics-10000-year-old-marine-civilisation-unearthed-eastern-china",
-          "publishedAt": "2026-12-20T04:00:14.000Z"
+          "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+          "publishedAt": "2026-12-21T04:00:04.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融",
-        "能源",
-        "国际组织",
-        "专题·全球经济与金融"
+        "美国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 78,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 75,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "market",
-        "金融"
+        "war",
+        "军事"
       ],
-      "fingerprint": "7d5f1ec83f9c8a453126a1ce",
+      "fingerprint": "48593626097a26adc619e80d",
       "isContinuation": false,
-      "titleZh": "中国东部出土万年前海洋文明遗迹",
-      "summaryZh": "在浙江宁波的一次施工前地质勘探中，考古人员意外发现了埋藏于地下约40米的史前遗迹。通过钻探提取的土壤样本中包含陶片、动物骨骼和海洋贝壳，证实了此处存在古人类活动遗迹。",
-      "whyImportant": "这一发现为研究中国沿海地区的史前文明及人类活动提供了重要考古证据。",
+      "titleZh": "前官员：北京将美国搁置140亿美元对台军售视为对其诚意的考验",
+      "summaryZh": "前国台办副主任孙亚夫表示，北京将美国搁置对台军售视为对其诚意的测试。他同时警告称，随着2028年台湾地区领导人选举临近，台海紧张局势可能会进一步加剧。",
+      "whyImportant": "这反映了中国大陆对美台军事关系的持续关注，并预示着未来台海局势可能面临更多挑战。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "7e9b3aa4f7e9f8ce",
-      "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+      "id": "3cddaaa27878505e",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "publishedAt": "2026-12-21T04:07:50.000Z",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the formalities to mark the opening of the 61st parliament. Standing in the entrance hall – where Victoria’s treaty is displayed – she could hardly have missed the roar from outside. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "publishedAt": "2026-12-21T04:07:50.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "外交",
+        "专题·军事、安全与突发事件",
+        "持续关注"
+      ],
+      "score": 72,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "8eabe60204008ce779078a40",
+      "isContinuation": true,
+      "hasNewDevelopment": true,
+      "titleZh": "数千人抗议维多利亚州联盟党废除澳大利亚首个原住民条约的计划",
+      "summaryZh": "在维多利亚州新议会开幕之际，数千名抗议者聚集在墨尔本市中心，反对州长杰西·威尔逊废除原住民条约的承诺。抗议者在议会大厦外表达强烈不满，要求政府尊重并保留这一具有历史意义的条约。",
+      "whyImportant": "该事件凸显了澳大利亚政府与原住民群体在和解进程及政策延续性上的深刻矛盾。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6ddbd0e5bfc06ffc",
+      "title": "Hong Kong vows ‘decisive action’ after tourists climb barriers to reach Po Pin Chau",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-      "publishedAt": "2026-12-20T02:00:07.000Z",
-      "summary": "Hong Kong’s high construction costs are reshaping the economics of property development, squeezing returns on industrial projects and forcing investors, contractors and suppliers to find new ways to make them viable. Building industrial and logistics facilities in the city cost nearly, or more than, US$2,500 per square metre, over 60 per cent above the Asia-Pacific region’s average, according to a report published by property consultancy JLL in late October. At the same time, rents for modern...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+      "publishedAt": "2026-12-21T05:15:21.000Z",
+      "summary": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to block access to an unofficial trail leading to Po Pin Chau in Sai Kung. The Agriculture, Fisheries and Conservation Department issued the warning on Monday after a video circulated online over the weekend. It showed at least five people trying to scale water-filled barriers, about 1.7 metres high, near the East Dam of High Island Reservoir. The footage shows a...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
-          "publishedAt": "2026-12-20T02:00:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
-      ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "经济"
-      ],
-      "fingerprint": "29ee35527556209b9f9d3846",
-      "isContinuation": false,
-      "titleZh": "香港建筑成本高企迫使工业地产项目转型",
-      "summaryZh": "香港工业地产的建筑成本远高于亚太地区平均水平，导致项目投资回报率受到挤压。开发商和投资者正被迫寻求新的模式，以确保工业及物流设施项目的可行性。",
-      "whyImportant": "高昂的建筑成本正在重塑香港工业地产市场的经济逻辑与开发策略。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3a8f6e6c9bf1e95d",
-      "title": "East Timor took precautions over Asean-linked Hong Kong centre after report: Gusmao",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-      "publishedAt": "2026-12-19T23:00:10.000Z",
-      "summary": "East Timor’s prime minister has said his country immediately took precautions over potential collaborations with a new Asean-linked economic and trade centre in Hong Kong, after a South China Morning Post report about a controversial co-founder. The SCMP reported on Saturday morning that Liu Chi, or Charles C. Liu, one of the founders of the Asean Hong Kong Economic and Trade Centre, was the subject of a civil lawsuit brought by the US Securities and Exchange Commission (SEC) in 2016, over the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
-          "publishedAt": "2026-12-19T23:00:10.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "专题·全球经济与金融"
-      ],
-      "score": 66,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "trade",
-        "经济"
-      ],
-      "fingerprint": "a95e2b2873c9ca957506cf8f",
-      "isContinuation": false,
-      "titleZh": "东帝汶总理称已对涉东盟香港中心采取预防措施",
-      "summaryZh": "在媒体报道东盟香港经贸中心联合创始人刘驰曾卷入美国证券交易委员会的民事诉讼后，东帝汶总理表示该国已立即采取预防措施。政府对与该中心的潜在合作保持警惕。",
-      "whyImportant": "此举反映了东帝汶政府在处理涉及争议背景的国际商业合作时采取了谨慎的风险管理态度。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f3cd52df59374af0",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-      "publishedAt": "2026-12-19T20:52:16.000Z",
-      "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "publishedAt": "2026-12-19T20:52:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "金融",
-        "军事与安全",
-        "专题·全球经济与金融"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "bank",
-        "金融"
-      ],
-      "fingerprint": "e4c13a3afafa4d93985a7b49",
-      "isContinuation": false,
-      "titleZh": "以色列在约旦河西岸实施大规模行动限制",
-      "summaryZh": "以色列在被占领的约旦河西岸发动了大规模军事行动，并关闭了超过50个检查站。此举旨在加强对该地区的管控。",
-      "whyImportant": "此举进一步加剧了该地区的紧张局势，并对当地居民的日常生活造成了严重影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "6874971a9131a38e",
-      "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-      "publishedAt": "2026-12-19T15:19:00.000Z",
-      "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-          "publishedAt": "2026-12-19T15:19:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "金融",
-        "军事与安全",
-        "国际组织",
-        "专题·全球经济与金融"
-      ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": true,
-      "topicKeywords": [
-        "market",
-        "金融"
-      ],
-      "fingerprint": "0c7e03d00cb55c30cb7f3c30",
-      "isContinuation": false,
-      "titleZh": "入店行窃者因使用自制喷火器攻击超市员工被判入狱",
-      "summaryZh": "一名男子在诺丁汉的超市行窃时，使用打火机和气雾罐制成的简易喷火器攻击保安。该男子最终被判处八年监禁。",
-      "whyImportant": "该案件凸显了零售业员工在面对暴力犯罪时所面临的安全风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ce86e9eb33ee66db",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "publishedAt": "2026-12-20T03:07:36.000Z",
-      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "publishedAt": "2026-12-20T03:07:36.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "环境"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "5b0764936e2696052a164e05",
-      "isContinuation": false,
-      "titleZh": "威廉王子时隔13年将访问澳大利亚，悉尼被选为“为地球奋斗奖”主办城市",
-      "summaryZh": "威廉王子宣布悉尼将主办2027年“为地球奋斗奖”，该奖项旨在资助环保项目。预计威廉王子将于明年访问澳大利亚，这将是他十多年来的首次访问。",
-      "whyImportant": "此举旨在提升澳大利亚在国际环保议程中的地位，并加强英国王室与澳大利亚的联系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "282956d092089d24",
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-      "publishedAt": "2026-12-20T02:27:23.000Z",
-      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-          "publishedAt": "2026-12-20T02:27:23.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "3c5286395ad63a9c033e8f21",
-      "isContinuation": false,
-      "titleZh": "澳大利亚的夏季网络攻击潮：为何“黑客末日”可能远未结束",
-      "summaryZh": "澳大利亚正面临频繁的网络攻击，大量企业和客户的数据遭到泄露。专家警告称，在人工智能技术的推动下，此类数据泄露事件未来可能会持续增加。",
-      "whyImportant": "网络安全威胁的常态化对澳大利亚的商业环境和个人隐私保护构成了严峻挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c321bbb59a1a3c5c",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "publishedAt": "2026-12-20T00:29:45.000Z",
-      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "publishedAt": "2026-12-20T00:29:45.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b64d244d31dddcaa427bcdf2",
-      "isContinuation": false,
-      "titleZh": "澳大利亚内政部及多家零售商遭遇网络攻击，全国严阵以待",
-      "summaryZh": "澳大利亚内政部因遭受网络攻击被迫关闭部分在线服务，零售商Kmart和Aldi也受到波及。政府正努力应对这一波由人工智能驱动的攻击浪潮。",
-      "whyImportant": "政府核心部门受袭凸显了国家关键基础设施在面对现代网络威胁时的脆弱性。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d821d2248de94085",
-      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "publishedAt": "2026-12-20T00:05:33.000Z",
-      "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-          "publishedAt": "2026-12-20T00:05:33.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f48d3b99565efe577a646ca9",
-      "isContinuation": false,
-      "titleZh": "古巴总统警告：若美国入侵将引发“人间地狱”",
-      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔发表声明，警告称任何针对古巴的军事攻击都将导致灾难性的后果。他强调古巴将坚决抵御外部入侵。",
-      "whyImportant": "此言论反映了古巴与美国之间持续紧张的地缘政治关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "befb144b51d4521c",
-      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-      "publishedAt": "2026-12-19T23:43:01.000Z",
-      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "publishedAt": "2026-12-19T23:43:01.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全",
-        "环境"
-      ],
-      "score": 63,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ff466fcf5712c7786ea74388",
-      "isContinuation": false,
-      "titleZh": "如何追溯澳大利亚的高温历史？古树提供关键线索",
-      "summaryZh": "科学家通过分析塔斯马尼亚古树的样本，研究了过去两千年的气候变化。研究表明，澳大利亚目前的气温可能已达到十万年来的最高水平。",
-      "whyImportant": "这项研究为理解全球气候变暖的长期趋势提供了重要的科学证据。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b7d67774d7ba6639",
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-      "publishedAt": "2026-12-20T03:55:02.000Z",
-      "summary": "Australia’s most powerful government department has come under cyber attack.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "publishedAt": "2026-12-20T03:55:02.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b2964306cc54692c97722af7",
-      "isContinuation": false,
-      "titleZh": "澳大利亚内政部遭遇网络攻击",
-      "summaryZh": "澳大利亚政府的核心部门内政部近日遭到网络攻击。目前相关部门正在评估受影响的范围。",
-      "whyImportant": "政府部门遭袭引发了公众对国家数据安全和行政系统稳定性的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7c15a53a025aa32c",
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "publishedAt": "2026-12-20T03:32:09.000Z",
-      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-          "publishedAt": "2026-12-20T03:32:09.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "480ca62c937e979449cbd3c4",
-      "isContinuation": false,
-      "titleZh": "土耳其东部发生5.7级地震",
-      "summaryZh": "周日上午，土耳其凡省发生5.7级地震。监控录像记录下了地震发生的瞬间。",
-      "whyImportant": "此次地震可能造成当地基础设施受损及人员伤亡，引发社会关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "cce8a56b30b03607",
-      "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-      "publishedAt": "2026-12-20T03:19:54.000Z",
-      "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots. The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-          "publishedAt": "2026-12-20T03:19:54.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2ffe3dcc88defbf5801e1b21",
-      "isContinuation": false,
-      "titleZh": "澳洲航空飞行员因薪资待遇问题罢工，导致圣诞航班取消",
-      "summaryZh": "由于澳洲航空与其部分飞行员之间长期存在的劳资纠纷，部分圣诞期间的航班被迫取消。此次纠纷仅影响澳洲航空旗下运营区域航线的18架空客A220飞机，约占其国内航班总数的12%。",
-      "whyImportant": "罢工行动扰乱了圣诞假期的航空运输，对区域性旅客出行造成了直接影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "dc60e1de5a165b90",
-      "title": "Can China’s CATL power Indonesia’s EV battery ambitions?",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-      "publishedAt": "2026-12-20T04:00:08.000Z",
-      "summary": "Indonesia’s new joint venture with the world’s largest maker of electric-vehicle batteries has given the country a major boost in its bid to build a comprehensive EV supply chain, according to analysts. But they warn that untapped domestic demand, gaps in infrastructure and capability, and environmental costs could stand in the way of Indonesia becoming a competitive battery and electric-mobility manufacturing hub in Southeast Asia. Fujian-based Contemporary Amperex Technology (CATL) inaugurated...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378640/can-chinas-catl-power-indonesias-ev-battery-ambitions",
-          "publishedAt": "2026-12-20T04:00:08.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+          "publishedAt": "2026-12-21T05:15:21.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1774,263 +1483,38 @@
         "中国重点",
         "军事与安全",
         "科技",
-        "环境"
+        "专题·军事、安全与突发事件"
       ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b1961f5b59e52d8e756f1962",
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "26437463db86294b451a3d7d",
       "isContinuation": false,
-      "titleZh": "宁德时代能否助力印尼实现电动汽车电池雄心？",
-      "summaryZh": "印尼与宁德时代建立合资企业，旨在构建完整的电动汽车供应链。然而分析人士指出，基础设施缺口、国内需求不足及环境成本等挑战，可能阻碍印尼成为东南亚的电池制造中心。",
-      "whyImportant": "该合作对印尼的工业转型至关重要，但其成功与否取决于能否克服多重结构性障碍。",
+      "titleZh": "香港当局誓言对游客翻越围栏前往破边洲采取“果断行动”",
+      "summaryZh": "针对网上流传的游客翻越围栏前往破边洲的视频，香港渔农自然护理署表示将采取果断行动。当局强调这些围栏旨在阻止进入非官方路径，以确保公众安全。",
+      "whyImportant": "此举旨在遏制游客在郊野公园的违规行为，并保障公共安全与生态环境。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9949dd15b00555ed",
-      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+      "id": "61e1f1436736128d",
+      "title": "Crimea bridge traffic halted after new Ukrainian drone, missile attack",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-      "publishedAt": "2026-12-19T20:19:05.000Z",
-      "summary": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated much of the small town of Baric, some 30km (20 miles) southwest of Belgrade, and injured more than 1,800 people, including more than 20 Chinese nationals. The Times report cited anonymous American officials and an allied...",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+      "publishedAt": "2026-12-20T20:36:16.000Z",
+      "summary": "Traffic on a symbolic bridge linking annexed Crimea to Russia was suspended Monday, a day after a Ukrainian attack in the lead-up to a Christmas ceasefire between the warring countries. Ukraine fired more than 200 drones and missiles in the latest assault on the already-damaged bridge, according to Sergei Aksyonov, Russia’s official administering the peninsula it annexed in 2014. “The enemy has once again attacked the Crimean Bridge,” Aksyonov said on the state-backed Max social media platform....",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-          "publishedAt": "2026-12-19T20:19:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "军事与安全"
-      ],
-      "score": 62,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b092f5ea23db4660a3a8ec96",
-      "isContinuation": false,
-      "titleZh": "报道称美国认为俄罗斯是塞尔维亚炸药厂爆炸事件的幕后黑手",
-      "summaryZh": "据《纽约时报》报道，美国情报部门认为俄罗斯军事情报机构GRU应对上周末塞尔维亚炸药厂的爆炸事件负责。该事故造成16人死亡，并导致包括多名中国公民在内的1800多人受伤。",
-      "whyImportant": "若指控属实，此事件将加剧地缘政治紧张局势，并引发国际社会对安全威胁的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1b6bd127319c4af6",
-      "title": "Cuba fires back at Trump’s toppling threats with ‘hell on Earth’ warning",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-      "publishedAt": "2026-12-20T03:45:05.000Z",
-      "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find “hell on Earth”, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana had prepared “the theatre of operations” so that it becomes “hell on Earth for any invader”. His comments, in a speech marking the final day of Cuba’s legislative session, came amid speculation that the US could...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-          "publishedAt": "2026-12-20T03:45:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "突发",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 76,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8377ae382047b1eff6ad6b41",
-      "isContinuation": false,
-      "titleZh": "古巴回击特朗普的推翻威胁，警告将使其陷入“人间地狱”",
-      "summaryZh": "古巴总统迪亚斯-卡内尔誓言，任何攻击古巴的行为都将面临“人间地狱”。他表示不希望与美国发生军事对抗，但强调古巴已做好充分准备以应对入侵者。",
-      "whyImportant": "此言论反映了古巴在面对美国潜在军事压力时强硬的防御立场。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b007a8bb00506036",
-      "title": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-      "publishedAt": "2026-12-20T02:24:58.000Z",
-      "summary": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the Iran war and its future following losses in last month’s midterm elections. “I hear the few ankle biters out there … I know that there are a few people who wish that we had made even more progress over ‌the last couple of years,” he said, acknowledging the boos. “And I see a few of them...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
-          "publishedAt": "2026-12-20T02:24:58.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 65,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "6298e267b6f192f47a4a5455",
-      "isContinuation": false,
-      "titleZh": "万斯在“美国节”遭遇抗议，共和党内部对伊朗战争分歧加深",
-      "summaryZh": "美国副总统万斯在凤凰城的保守派集会上多次遭到抗议和嘘声。这一事件凸显了共和党在伊朗战争问题及中期选举失利后的内部路线分歧。",
-      "whyImportant": "共和党内部对外交政策的意见不一可能影响其未来的政治议程。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "644b809a54eee8a9",
-      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "publishedAt": "2026-12-20T02:47:23.000Z",
-      "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-          "publishedAt": "2026-12-20T02:47:23.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "6c285dbb2a2001600f00ed35",
-      "isContinuation": false,
-      "titleZh": "美国对利比亚的军售能否团结其敌对势力？",
-      "summaryZh": "华盛顿提出的一项价值60亿美元的军售计划正面临利比亚国内深层的政治分歧。该计划还受到多方外国利益竞争的复杂影响。",
-      "whyImportant": "此军售案的成败将影响利比亚的政治稳定及地区地缘政治格局。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "619f5ed999ef9e56",
-      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
-      "source": "The White House",
-      "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-      "publishedAt": "2026-12-19T20:11:03.000Z",
-      "summary": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetting failures, President Trump is taking action to remove Somali nationals who pose risks […] The post Trump Administration Ends the Refugee Status of Somali Nationals appeared first on The White House.",
-      "language": "",
-      "region": "usa",
-      "crossSources": [
-        {
-          "source": "The White House",
-          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
-          "publishedAt": "2026-12-19T20:11:03.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 61,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f0e3a76205ee0ee2072cc5db",
-      "isContinuation": false,
-      "titleZh": "特朗普政府终止索马里国民的难民身份",
-      "summaryZh": "特朗普总统与国务卿卢比奥已采取行动，授权国土安全部对数千名索马里国民启动驱逐程序。政府声称此举是为了纠正前任政府在审查方面的疏漏并消除安全风险。",
-      "whyImportant": "此政策调整标志着美国移民政策的重大收紧，将直接影响在美索马里群体的法律地位。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8489c012e844284b",
-      "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-      "publishedAt": "2026-12-20T02:11:53.000Z",
-      "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people in Shanghai. Li Yaofen, from Yunnan province in southwestern China, could only crawl by pushing herself with her upper body because of a disability affecting her legs. As a child, she was nicknamed “crab girl” for the way she moved around and had to be carried...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
-          "publishedAt": "2026-12-20T02:11:53.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "国际组织"
-      ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2f4bbaecc5315ef6df529c6a",
-      "isContinuation": false,
-      "titleZh": "“上海爸爸”资助残疾女孩手术，女孩如今在赛场夺金",
-      "summaryZh": "一名曾因腿部残疾只能爬行的15岁云南女孩，在上海爱心人士的资助下接受手术并重获行走能力。她近日在省级残疾人运动会上夺得金牌。",
-      "whyImportant": "这一感人故事展现了社会公益力量对个人命运的积极改变。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bf4e51de5e426756",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T02:00:53.000Z",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T02:00:53.000Z"
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+          "publishedAt": "2026-12-20T20:36:16.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2039,35 +1523,376 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发"
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "c40b266a5bc40fda4a7433d1",
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "missile",
+        "attack",
+        "ceasefire"
+      ],
+      "fingerprint": "4585c8c7e1702a0ad9e28389",
       "isContinuation": false,
-      "titleZh": "塞尔维亚寻求国际援助调查工厂爆炸事件",
-      "summaryZh": "塞尔维亚表示不排除导致16人死亡的工厂爆炸案的任何原因。有指控称美国官员将此事件归咎于俄罗斯间谍。",
-      "whyImportant": "该事件引发的国际指责可能加剧塞尔维亚与大国之间的外交紧张关系。",
+      "titleZh": "乌克兰发动新一轮无人机和导弹袭击后，克里米亚大桥交通中断",
+      "summaryZh": "在圣诞停火协议前夕，乌克兰对连接克里米亚与俄罗斯的大桥发动了大规模袭击，导致交通被迫中断。据俄方官员称，此次袭击涉及超过200枚无人机和导弹，造成了进一步的破坏。",
+      "whyImportant": "此次袭击加剧了俄乌冲突的紧张局势，并对关键基础设施的安全性提出了严峻挑战。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "55de99c1e1d5d430",
-      "title": "How Hong Kong can play a vital role in China’s reunification project",
+      "id": "960b58006b6499bd",
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+      "publishedAt": "2026-12-21T05:01:25.000Z",
+      "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry. Health authorities have flagged more than 100 shortages so far this year, with formal alerts issued for items ranging from painkillers and high blood pressure medicines through to drugs that alleviate the side-effects of chemotherapy and help patients with pancreatic disease and cystic fibrosis. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+          "publishedAt": "2026-12-21T05:01:25.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "20d269b5f56763d34ffed5b4",
+      "isContinuation": false,
+      "titleZh": "药剂师警告：药品供应危机正危及英国患者安全",
+      "summaryZh": "英国今年已报告超过100起药品短缺事件，其中近十分之一被认为对患者安全构成高风险。短缺药物涵盖了从止痛药到化疗辅助药物等多种必需品，引发了医疗界的严重担忧。",
+      "whyImportant": "药品供应短缺直接威胁到患者的治疗连续性，并可能导致严重的公共卫生后果。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dc62b3888f3d870b",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "publishedAt": "2026-12-21T04:34:18.000Z",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+          "publishedAt": "2026-12-21T04:34:18.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "6789bc3e49d0c130a7838447",
+      "isContinuation": false,
+      "titleZh": "关键政治联盟撤回对马来西亚总理安瓦尔·易卜拉欣的支持",
+      "summaryZh": "国民阵线联盟领导人宣布其所有部长将辞职，这一举动可能导致马来西亚政府倒台并引发提前大选。安瓦尔·易卜拉欣的执政联盟目前面临严峻的政治危机。",
+      "whyImportant": "此举可能导致马来西亚政局陷入动荡，并对该国的政策稳定性和经济发展产生重大影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "98e9db7488e22cb0",
+      "title": "Families wait for worst as India mine rescue enters final push",
       "source": "SCMP",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
-      "publishedAt": "2026-12-20T01:30:06.000Z",
-      "summary": "The commemorations in China marking the 160th anniversary of Dr Sun Yat-sen’s birth offered an occasion to honour one of its most celebrated historical figures, and an opportunity to reflect on the unfinished task of national reunification and the important role Hong Kong can play. Sun, the revolutionary leader who helped bring an end to dynastic rule and establish China’s first republic, occupies a special place in Chinese history. He is widely respected, including on both sides of the Taiwan...",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+      "publishedAt": "2026-12-20T10:46:05.000Z",
+      "summary": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are searching for about eight remaining people, Satish Jha, chairman of mine owner Eastern Coalfields, told Reuters, while the company said 35 bodies had ‌been recovered. The December 13 explosion in the state of West Bengal, possibly triggered...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/opinion/china-opinion/article/3378356/how-hong-kong-can-play-vital-role-chinas-reunification-project",
-          "publishedAt": "2026-12-20T01:30:06.000Z"
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
+          "publishedAt": "2026-12-20T10:46:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "5c1ffbf2e2d42b1024c071b3",
+      "isContinuation": false,
+      "titleZh": "印度矿难救援进入最后阶段，家属被告知做好最坏打算",
+      "summaryZh": "印度东部一座煤矿发生爆炸一周后，救援人员仍在搜寻最后几名失踪者。目前已确认50人遇难，当局已要求家属做好最坏的心理准备。",
+      "whyImportant": "这起重大矿难事故再次引发了对印度矿业安全标准和监管力度的广泛质疑。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "86084e36f1294739",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+      "publishedAt": "2026-12-21T03:41:30.000Z",
+      "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+          "publishedAt": "2026-12-21T03:41:30.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "security",
+        "军事"
+      ],
+      "fingerprint": "bd2b283c29b402482eafaa4f",
+      "isContinuation": false,
+      "titleZh": "伊拉克与库尔德当局在紧张局势下达成边境协议",
+      "summaryZh": "伊拉克政府与库尔德地区当局同意建立联合指挥部，以协调国际边境的安全行动。此举旨在缓解双方在边境地区的紧张关系并加强安全管控。",
+      "whyImportant": "该协议有助于稳定伊拉克境内的安全局势，并促进中央政府与库尔德自治区之间的合作。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b02e810c8a40be10",
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "publishedAt": "2026-12-20T23:31:20.000Z",
+      "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email, free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales mid-north coast on 12 September 2014. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+          "publishedAt": "2026-12-20T23:31:20.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "f92e303ca4190299bb281fa5",
+      "isContinuation": false,
+      "titleZh": "威廉·泰瑞尔失踪案：验尸官对这名三岁男童2014年的失踪案给出开放性结论",
+      "summaryZh": "尽管经过七年多的调查，验尸官哈丽特·格雷厄姆表示，目前没有足够的证据对威廉·泰瑞尔的失踪原因做出结论性判断。这名男童于2014年在新南威尔士州失踪，至今下落不明。",
+      "whyImportant": "该案的悬而未决持续引发公众对儿童安全及司法调查效率的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b6f630e8f5dfa3fd",
+      "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+      "publishedAt": "2026-12-20T12:44:28.000Z",
+      "summary": "One person was killed and several others wounded by an unidentified shooter in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group Hezbollah began breaking up, Health Ministry officials said. The deadly incident has driven home fears of an outbreak of sectarian violence, as Hezbollah stages near-daily protests across the capital in an attempt to force the government to reverse decisions outlawing the Shiite Muslim group’s military...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+          "publishedAt": "2026-12-20T12:44:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "bea735ef9a777acabe5830f4",
+      "isContinuation": false,
+      "titleZh": "黎巴嫩真主党举行贝鲁特最大规模反政府集会后发生致命枪击事件",
+      "summaryZh": "黎巴嫩卫生部官员称，在真主党组织的大规模反政府集会结束后不久，贝鲁特发生枪击事件，造成一人死亡，多人受伤。此次事件引发了人们对教派暴力冲突升级的担忧。",
+      "whyImportant": "该事件加剧了黎巴嫩国内的政治紧张局势，并增加了该国爆发教派冲突的风险。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af91aad58c6d1f3d",
+      "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+      "publishedAt": "2026-12-21T02:37:28.000Z",
+      "summary": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers and deputy ministers set to resign their cabinet positions. Its chairman, Deputy Prime Minister Ahmad Zahid Hamidi, said the United Malays National Organisation had consistently called for the immediate dissolution of parliament to seek a fresh mandate from voters. “Umno and BN announced that they no longer support the...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+          "publishedAt": "2026-12-21T02:37:28.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "098ae0b09e8cb6de0e742d64",
+      "isContinuation": false,
+      "titleZh": "马来西亚国民阵线退出安瓦尔政府",
+      "summaryZh": "马来西亚国民阵线（BN）周一宣布撤回对安瓦尔总理政府的支持，其所有内阁成员将辞职。该联盟主席扎希德表示，他们一直呼吁解散议会以寻求新的民意授权。",
+      "whyImportant": "此举导致马来西亚执政联盟失去关键支持，引发了该国政局的不确定性。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af4c148a09dcc999",
+      "title": "Why African traders are pushing back against Chinese discount retailers",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+      "publishedAt": "2026-12-20T10:00:09.000Z",
+      "summary": "Customers swarmed Chinese discount retailer Haoduobao when it opened in Nigeria’s northern city of Kano in August, drawn by a simple pitch: every item for 1,900 naira (about US$1.40). But Nigerian merchants who make their living selling Chinese goods were not so happy. Many of these traders have spent years buying goods from China for resale, sourcing stock in commercial centres such as Guangzhou and Yiwu before distributing it through wholesalers, market stalls and shops. They say Chinese-owned...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378663/why-african-traders-are-pushing-back-against-chinese-discount-retailers",
+          "publishedAt": "2026-12-20T10:00:09.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "经济",
+        "金融",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "96f1a287c04f8972f6e39a15",
+      "isContinuation": false,
+      "titleZh": "为何非洲商人抵制中国折扣零售商",
+      "summaryZh": "中国折扣零售商Haoduobao在尼日利亚卡诺市开业后，因低价策略受到当地消费者欢迎，但引发了当地商人的不满。当地商人认为这些外资零售商威胁到了他们的生计。",
+      "whyImportant": "该现象凸显了中国企业在非洲扩张过程中，与当地传统商业模式之间产生的经济竞争与矛盾。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "930084319afa3f93",
+      "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+      "publishedAt": "2026-12-21T04:56:30.000Z",
+      "summary": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a second local university found that their master’s degree in educational leadership was not recognised in mainland China. A graduate of the Education University of Hong Kong’s (EdU) Leading Innovative Learning Organisations (LILO) master’s programme told the South China Morning Post that about 50 mainland students who completed their degrees last year had found...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+          "publishedAt": "2026-12-21T04:56:30.000Z"
         }
       ],
       "sourceCount": 1,
@@ -2078,16 +1903,373 @@
         "中国重点",
         "国际组织"
       ],
-      "score": 60,
-      "topic": "economy-finance",
-      "topicName": "全球经济与金融",
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "721acb733677e3f3174da817",
+      "fingerprint": "d07cd6531ce44973647a8ca2",
       "isContinuation": false,
-      "titleZh": "香港如何在中国的统一大业中发挥关键作用",
-      "summaryZh": "在纪念孙中山诞辰160周年之际，各界反思了国家统一的未竟事业。文章探讨了香港在这一历史进程中可以扮演的独特角色。",
-      "whyImportant": "该讨论涉及香港在国家统一战略中的定位与功能。",
+      "titleZh": "继港大事件后，香港教育大学硕士学位在内地不获认可，更多毕业生陷入困境",
+      "summaryZh": "继香港大学相关课程后，香港教育大学的硕士学位也出现不被内地认可的情况。约50名内地毕业生受到影响，香港教育部门已呼吁院校保护学生利益。",
+      "whyImportant": "学历认证问题直接影响了香港高校内地毕业生的就业前景，并引发了对两地教育衔接的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "01892b60dfd55836",
+      "title": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+      "publishedAt": "2026-12-20T13:23:52.000Z",
+      "summary": "An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previously been in good health, developed a fever and cough last Thursday. A day later, she was taken to Princess Margaret Hospital with vomiting and fatigue. Her condition deteriorated in the hospital, and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+          "publishedAt": "2026-12-20T13:23:52.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "6a9ed68427a995c2bc4d315e",
+      "isContinuation": false,
+      "titleZh": "香港警告冬季流感高峰，一名未接种疫苗的6岁女童病情危重",
+      "summaryZh": "香港一名未接种疫苗的6岁女童因感染流感病情危重。卫生防护中心警告称，寒冷天气可能导致流感活动加剧，呼吁公众加强防范。",
+      "whyImportant": "该病例提醒公众在冬季流感高发期保持警惕，并强调了疫苗接种对预防重症的重要性。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6fd07bad35504451",
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "publishedAt": "2026-12-21T04:51:16.000Z",
+      "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site. The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "publishedAt": "2026-12-21T04:51:16.000Z"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+          "publishedAt": "2026-12-21T03:15:23.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "公共安全"
+      ],
+      "score": 68,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "cf2034139bb7735a503572f0",
+      "isContinuation": false,
+      "titleZh": "“极其严重”：官员称英美资源公司矿场仍向智利河流排放污染水",
+      "summaryZh": "智利矿业部长表示，尽管当局已下令暂停运营，但英美资源公司仍向河流排放污染水。目前圣地亚哥大都会区已发布健康警报。",
+      "whyImportant": "此次环境污染事件对当地水源安全造成了威胁，并引发了对大型矿企环境监管的严厉批评。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f1837f9545bea8f5",
+      "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+      "publishedAt": "2026-12-21T04:31:44.000Z",
+      "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop Frankie Valli, frontman with vocal pop group the Four Seasons who epitomised Italian-American charisma and cool, has died aged 92. The news was announced by the Valli family and the Four Seasons Organization on Sunday 20 December, the same day the singer died. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+          "publishedAt": "2026-12-21T04:31:44.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "国际组织"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "446d3a47b8874ab342ae10a5",
+      "isContinuation": false,
+      "titleZh": "“四季”乐队主唱弗兰基·瓦利去世，享年92岁",
+      "summaryZh": "“四季”乐队主唱、以《Working My Way Back to You》等金曲闻名的弗兰基·瓦利于12月20日去世，享年92岁。他的音乐生涯跨越了多种风格，其故事曾被改编为音乐剧《泽西男孩》。",
+      "whyImportant": "弗兰基·瓦利作为美国流行音乐史上的标志性人物，其离世标志着一个时代的终结。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "fcedd58368ca1f5e",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "publishedAt": "2026-12-21T00:19:42.000Z",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling, and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "publishedAt": "2026-12-21T00:19:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "科技"
+      ],
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "0a9fd2617c63122cbb61ee1c",
+      "isContinuation": false,
+      "titleZh": "受英伟达相关担忧影响，美国参议院通过出口管制法案",
+      "summaryZh": "美国参议院通过了一项旨在加强对华先进芯片出口管制的法案，以应对英伟达公司引发的争议。该法案要求企业加强芯片追踪以防走私，并要求盟友限制向中国销售芯片制造设备。",
+      "whyImportant": "此举旨在进一步收紧对华高科技出口，可能加剧全球半导体供应链的紧张局势。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c96339e548e5c97d",
+      "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+      "publishedAt": "2026-12-21T00:30:10.000Z",
+      "summary": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city navigates international perceptions and “cloudy” US-China relations, the outgoing president of the American Chamber of Commerce in the financial hub has said. As he prepared to step down from the post at the end of the year, Eden Woon said Hong Kong had always managed to weather the ups and downs of US-China relations but the city should do more to “bolster”...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+          "publishedAt": "2026-12-21T00:30:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3f384ded45014ee6d8ba8f07",
+      "isContinuation": false,
+      "titleZh": "香港美国商会会长：香港在推广大湾区愿景时须保持独特优势",
+      "summaryZh": "香港美国商会即将离任的会长Eden Woon表示，香港在应对复杂的中美关系时，应谨慎推广大湾区和北部都会区的机遇。他强调香港需进一步巩固其作为国际金融中心的独特地位。",
+      "whyImportant": "该言论反映了在当前地缘政治环境下，国际商界对香港如何平衡区域发展与国际化角色的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3d29bd7a551d9d38",
+      "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+      "publishedAt": "2026-12-20T17:31:13.000Z",
+      "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points between the two powers. The three measures have also raised concerns among Washington’s trading partners, some of whom would be affected by the proposed restrictions. “The Nvidia … hearings over the past couple weeks unveiled to Americans that there’s no time to...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "publishedAt": "2026-12-20T17:31:13.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "科技",
+        "国际组织"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "750be580a4d3fe5081618ccf",
+      "isContinuation": false,
+      "titleZh": "美国参议院通过限制人工智能芯片出口的法案，引发对华担忧",
+      "summaryZh": "美国参议院通过三项法案，旨在收紧对华芯片出口管制，以应对英伟达相关丑闻。此举可能招致北京方面的反制，并引发贸易伙伴对供应链受阻的担忧。",
+      "whyImportant": "法案的通过预示着中美在关键技术领域的博弈将进一步升级，并可能引发稀土等领域的连锁反应。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3ee55328289bc52e",
+      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+      "publishedAt": "2026-12-21T02:25:07.000Z",
+      "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+          "publishedAt": "2026-12-21T02:25:07.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "0ea0f19f09218aa0e2876181",
+      "isContinuation": false,
+      "titleZh": "沙特领导的联军发布拦截胡塞武装导弹的视频",
+      "summaryZh": "沙特领导的联军公布了一段视频，展示了其拦截胡塞武装发射的导弹和无人机的过程。目前该地区局势依然紧张。",
+      "whyImportant": "此举展示了沙特联军在应对胡塞武装袭击时的军事防御能力，凸显了地区安全局势的持续动荡。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "42483f8405e51ef0",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "publishedAt": "2026-12-20T22:28:58.000Z",
+      "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "publishedAt": "2026-12-20T22:28:58.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "4bd496e1b365e7088eed9183",
+      "isContinuation": false,
+      "titleZh": "印度矿难死亡人数升至50人，救援进入最后阶段",
+      "summaryZh": "西孟加拉邦煤矿爆炸事故发生一周后，死亡人数已升至50人。当局已告知失踪矿工家属做好最坏打算，救援工作即将结束。",
+      "whyImportant": "此次重大矿难引发了对印度矿业安全标准和监管力度的广泛质疑。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "68ace975d25818b6",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+      "publishedAt": "2026-12-20T19:04:00.000Z",
+      "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+      "language": "en",
+      "region": "europe",
+      "crossSources": [
+        {
+          "source": "DW",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+          "publishedAt": "2026-12-20T19:04:00.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
+        "突发"
+      ],
+      "fingerprint": "e8ef0f2ecd19166b52a56b79",
+      "isContinuation": false,
+      "titleZh": "乌克兰称对克里米亚大桥的新一轮打击已完全切断交通",
+      "summaryZh": "乌克兰方面表示，其最新发起的袭击已彻底切断了俄罗斯本土与被占领的克里米亚之间的交通联系。该大桥是俄军重要的后勤补给线。",
+      "whyImportant": "克里米亚大桥交通的中断将严重影响俄军在克里米亚地区的补给能力，对战局产生重要影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
