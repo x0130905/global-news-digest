@@ -1,135 +1,385 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:49:30.256Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:22:53.900Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "usa",
-    "name": "美国政策与全球影响",
-    "description": "关注美国政治、外交、经济政策及其国际外溢效应",
-    "query": "United States policy economy diplomacy security",
+    "slug": "security",
+    "name": "军事、安全与突发事件",
+    "description": "追踪冲突、军备、公共安全和仍在发展的重大事件",
+    "query": "military security conflict breaking crisis",
     "keywords": [
-      "united states",
-      "u.s.",
-      "american",
-      "washington",
-      "white house",
-      "美国",
-      "华盛顿",
-      "白宫",
-      "美联储"
+      "military",
+      "war",
+      "missile",
+      "security",
+      "attack",
+      "ceasefire",
+      "军事",
+      "战争",
+      "导弹",
+      "袭击",
+      "停火",
+      "突发"
     ],
-    "accent": "#3b82f6"
+    "accent": "#f97316"
   },
-  "overview": "今日专题“美国政策与全球影响”。共筛选 21 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "overview": "今日专题“军事、安全与突发事件”。共筛选 21 个高价值事件，重点关注中国相关进展、全球外交、经济与安全动态。",
   "featured": [
     {
-      "id": "b5c8d942cae83be7",
-      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "publishedAt": "2026-12-26T00:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "突发",
-        "外交",
-        "军事与安全",
-        "专题·美国政策与全球影响"
-      ],
-      "score": 81,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": true,
-      "topicKeywords": [
-        "washington",
-        "美国"
-      ],
-      "fingerprint": "8afff85ec637addbcb927ab7",
-      "isContinuation": false,
-      "titleZh": "伊朗战争直播：德黑兰认为美国在停火谈判上并无实质性举动",
-      "summaryZh": "伊朗外交部长阿巴斯·阿拉格希表示，自美国中期选举以来，华盛顿方面尚未在停火谈判中采取任何严肃举措。目前局势依然紧张，各方外交努力进展缓慢。",
-      "whyImportant": "美伊在停火谈判上的僵局持续，增加了地区冲突进一步升级的风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e1ab7434c1e85e02",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "id": "9990bba9ab46c1e2",
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "publishedAt": "2026-12-25T06:00:44.000Z",
-      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "publishedAt": "2026-12-28T05:03:56.000Z",
+      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email, free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-          "publishedAt": "2026-12-25T06:00:44.000Z"
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "publishedAt": "2026-12-28T05:03:56.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "金融",
-        "专题·美国政策与全球影响"
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "环境",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 52,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 76,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "washington",
-        "美国"
+        "war",
+        "军事",
+        "突发"
       ],
-      "fingerprint": "bdaeaf0602129789b8a1193c",
+      "fingerprint": "3792cec75aadf864bbaf8e55",
       "isContinuation": false,
-      "titleZh": "美国在巴勒斯坦土地上新建耶路撒冷大使馆引发担忧",
-      "summaryZh": "美国在东耶路撒冷巴勒斯坦家庭的土地上建设大使馆，被视为对以色列长期土地征用政策的认可。巴勒斯坦土地所有者家庭担心，在以色列批准西岸新建住房的背景下，局势不会发生改变。",
-      "whyImportant": "此举进一步加剧了关于美国在中东领土争端中立场的中立性争议。",
+      "titleZh": "气旋威胁解除，澳大利亚昆士兰州北部遭遇强降雨",
+      "summaryZh": "澳大利亚昆士兰州北部遭遇强风暴袭击，气象局确认未形成气旋。尽管气旋威胁解除，但当地仍面临山洪暴发的风险。",
+      "whyImportant": "该事件反映了极端天气对澳大利亚北部地区基础设施和居民安全的持续威胁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3c31450e99ea548d",
+      "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+      "publishedAt": "2026-12-28T05:50:06.000Z",
+      "summary": "The first land tender for developing student hostels in Hong Kong’s New Territories offers the most attractive site out of three plots due to its location, but experts have warned that high construction costs may dampen interest and prompt developers to push up rents. Tang Fei, an education sector lawmaker, said on Monday that the plot in Siu Lek Yuen in Sha Tin could provide opportunities for developers tapping into growing demand for student hostels, but also potentially drive up dormitory...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+          "publishedAt": "2026-12-28T05:50:06.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "01c6539a2da0b6e63e38d23a",
+      "isContinuation": false,
+      "titleZh": "专家：建筑成本高昂或推高香港沙田学生宿舍项目租金",
+      "summaryZh": "香港新界首个学生宿舍用地招标因地理位置优越备受关注，但专家警告高昂的建筑成本可能削弱开发商兴趣并推高租金。立法会议员指出，该项目虽能满足学生住宿需求，但也可能带来价格压力。",
+      "whyImportant": "该项目反映了香港在应对学生住宿短缺问题时，面临成本与可负担性之间的平衡难题。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "62a2a8640f1d56f7",
+      "title": "Three blasts rock Lebanon’s Beirut suburbs",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "publishedAt": "2026-12-28T01:52:16.000Z",
+      "summary": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+          "publishedAt": "2026-12-28T01:52:16.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "e2afda7c0819b5ee9a647bd2",
+      "isContinuation": false,
+      "titleZh": "三起爆炸震动黎巴嫩贝鲁特郊区",
+      "summaryZh": "黎巴嫩议员表示，贝鲁特郊区发生的爆炸是由一家鞋厂的事故引起的。目前没有人员伤亡报告。",
+      "whyImportant": "在地区局势紧张的背景下，此类爆炸事件引发了公众对安全状况的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b7c9c1c2128f367f",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "publishedAt": "2026-12-28T06:14:26.000Z",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email, free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "publishedAt": "2026-12-28T06:14:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "环境",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 68,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "cde76c27bec2c57cebd24d3b",
+      "isContinuation": false,
+      "titleZh": "澳大利亚部分地区预报极端高温和灾难性火灾风险，墨尔本气温将达40摄氏度",
+      "summaryZh": "维多利亚州和南澳大利亚州面临极端高温和灾难性火灾威胁，墨尔本气温预计将升至40摄氏度。受此影响，当地大型音乐节被迫取消部分活动。",
+      "whyImportant": "极端高温天气对澳大利亚的公共安全、能源供应及大型户外活动构成了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af53d24f441ac17e",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:17:14.000Z",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-28T00:17:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "外交",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "361a304bcfa2440d9c7f402c",
+      "isContinuation": false,
+      "titleZh": "特朗普的燃料禁运如何摧毁古巴的医疗保健系统",
+      "summaryZh": "联合国警告称，在美国制裁下，古巴的医疗危机不断加深。这使得古巴经历了历史上最困难的一年。",
+      "whyImportant": "此报道凸显了国际制裁对受制裁国基本民生和公共卫生系统的深远负面影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "eb8adc93e3c02836",
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "publishedAt": "2026-12-28T00:01:05.000Z",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+          "publishedAt": "2026-12-28T00:01:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "经济",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "c884bf7a7ebd8736d29f1381",
+      "isContinuation": false,
+      "titleZh": "英国工会联盟：政府不能通过让工人实际工资缩水来解决生活成本危机",
+      "summaryZh": "英国工会联盟警告称，政府必须确保工人在2027年从经济增长中受益。研究显示，平均工资的实际增长水平远低于金融危机前的预期。",
+      "whyImportant": "该议题反映了英国长期工资停滞与生活成本危机之间的矛盾，对政府经济政策提出了挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d788803368ee15c9",
+      "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "publishedAt": "2026-12-27T22:04:26.000Z",
+      "summary": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal authority needed to protect advanced chips. “Importantly, the Export Controls Modernisation Act of...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+          "publishedAt": "2026-12-27T22:04:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "9c62668fe71ab9911b591c1c",
+      "isContinuation": false,
+      "titleZh": "特朗普态度反转：不会签署“误导性”对华芯片法案，但将允许其生效",
+      "summaryZh": "美国总统特朗普表示不会签署针对中国的芯片控制法案，但将允许其自动生效。他认为该法案是不必要的，且可能对美中关系造成严重损害。",
+      "whyImportant": "此举显示了美国政府在对华科技政策上的复杂立场及其对双边关系的潜在影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8abadba118ac87ed",
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "publishedAt": "2026-12-27T12:44:01.000Z",
+      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+          "publishedAt": "2026-12-27T12:44:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 63,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "ceasefire",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "373938117c90bfcee27a1d04",
+      "isContinuation": false,
+      "titleZh": "伯纳姆誓言加快将冻结的俄罗斯资产移交给基辅",
+      "summaryZh": "英国首相伯纳姆表示，将推动欧洲领导人寻找途径，将价值2230亿英镑的俄罗斯主权资产移交给乌克兰。他认为此举可能改变乌克兰战争的进程。",
+      "whyImportant": "动用冻结资产作为战争援助是国际地缘政治中的重大举措，可能对俄乌冲突产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "global": [
     {
-      "id": "9b05422579fdb08f",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+      "id": "9990bba9ab46c1e2",
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "publishedAt": "2026-12-26T05:10:34.000Z",
-      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "publishedAt": "2026-12-28T05:03:56.000Z",
+      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email, free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "publishedAt": "2026-12-26T05:10:34.000Z"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-          "publishedAt": "2026-12-26T02:00:36.000Z"
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "publishedAt": "2026-12-28T05:03:56.000Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "isChina": false,
       "isUsa": false,
       "isNoise": false,
@@ -137,226 +387,250 @@
         "全球焦点",
         "突发",
         "军事与安全",
-        "持续关注"
+        "环境",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 72,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "21d7450d1c70b5d5c7634c9c",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "基辅市长称圣诞停火结束后基辅遭导弹袭击",
-      "summaryZh": "在俄乌双方为期48小时的圣诞停火结束后，乌克兰首都基辅遭到导弹袭击。此次袭击造成至少11人受伤，并导致部分地区电力和供水中断。",
-      "whyImportant": "此次袭击标志着俄乌冲突在短暂的节日停火后迅速升级，加剧了当地的人道主义危机。",
+      "score": 76,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "3792cec75aadf864bbaf8e55",
+      "isContinuation": false,
+      "titleZh": "气旋威胁解除，澳大利亚昆士兰州北部遭遇强降雨",
+      "summaryZh": "澳大利亚昆士兰州北部遭遇强风暴袭击，气象局确认未形成气旋。尽管气旋威胁解除，但当地仍面临山洪暴发的风险。",
+      "whyImportant": "该事件反映了极端天气对澳大利亚北部地区基础设施和居民安全的持续威胁。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "8a2f18fbdbb1c722",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "publishedAt": "2026-12-26T05:27:33.000Z",
-      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "id": "62a2a8640f1d56f7",
+      "title": "Three blasts rock Lebanon’s Beirut suburbs",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "publishedAt": "2026-12-28T01:52:16.000Z",
+      "summary": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
       "language": "",
-      "region": "international",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "publishedAt": "2026-12-26T05:27:33.000Z"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T05:23:39.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+          "publishedAt": "2026-12-28T01:52:16.000Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "军事与安全"
+        "突发",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "e2afda7c0819b5ee9a647bd2",
+      "isContinuation": false,
+      "titleZh": "三起爆炸震动黎巴嫩贝鲁特郊区",
+      "summaryZh": "黎巴嫩议员表示，贝鲁特郊区发生的爆炸是由一家鞋厂的事故引起的。目前没有人员伤亡报告。",
+      "whyImportant": "在地区局势紧张的背景下，此类爆炸事件引发了公众对安全状况的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b7c9c1c2128f367f",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "publishedAt": "2026-12-28T06:14:26.000Z",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email, free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "publishedAt": "2026-12-28T06:14:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "环境",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 68,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "cde76c27bec2c57cebd24d3b",
+      "isContinuation": false,
+      "titleZh": "澳大利亚部分地区预报极端高温和灾难性火灾风险，墨尔本气温将达40摄氏度",
+      "summaryZh": "维多利亚州和南澳大利亚州面临极端高温和灾难性火灾威胁，墨尔本气温预计将升至40摄氏度。受此影响，当地大型音乐节被迫取消部分活动。",
+      "whyImportant": "极端高温天气对澳大利亚的公共安全、能源供应及大型户外活动构成了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af53d24f441ac17e",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:17:14.000Z",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-28T00:17:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "外交",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "361a304bcfa2440d9c7f402c",
+      "isContinuation": false,
+      "titleZh": "特朗普的燃料禁运如何摧毁古巴的医疗保健系统",
+      "summaryZh": "联合国警告称，在美国制裁下，古巴的医疗危机不断加深。这使得古巴经历了历史上最困难的一年。",
+      "whyImportant": "此报道凸显了国际制裁对受制裁国基本民生和公共卫生系统的深远负面影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "eb8adc93e3c02836",
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "publishedAt": "2026-12-28T00:01:05.000Z",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+          "publishedAt": "2026-12-28T00:01:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "经济",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "c884bf7a7ebd8736d29f1381",
+      "isContinuation": false,
+      "titleZh": "英国工会联盟：政府不能通过让工人实际工资缩水来解决生活成本危机",
+      "summaryZh": "英国工会联盟警告称，政府必须确保工人在2027年从经济增长中受益。研究显示，平均工资的实际增长水平远低于金融危机前的预期。",
+      "whyImportant": "该议题反映了英国长期工资停滞与生活成本危机之间的矛盾，对政府经济政策提出了挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8abadba118ac87ed",
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "publishedAt": "2026-12-27T12:44:01.000Z",
+      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+          "publishedAt": "2026-12-27T12:44:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
       "score": 63,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "96282e186feaea1d7a245065",
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "ceasefire",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "373938117c90bfcee27a1d04",
       "isContinuation": false,
-      "titleZh": "巴西一家养老院发生火灾，造成至少14人死亡",
-      "summaryZh": "巴西南部圣卡塔琳娜州的一家养老院在圣诞节当天发生火灾。事故造成至少14人死亡，另有8人受伤，目前当地政府正在调查起火原因。",
-      "whyImportant": "这起悲剧性的养老院火灾引发了公众对弱势群体居住安全保障的关注。",
+      "titleZh": "伯纳姆誓言加快将冻结的俄罗斯资产移交给基辅",
+      "summaryZh": "英国首相伯纳姆表示，将推动欧洲领导人寻找途径，将价值2230亿英镑的俄罗斯主权资产移交给乌克兰。他认为此举可能改变乌克兰战争的进程。",
+      "whyImportant": "动用冻结资产作为战争援助是国际地缘政治中的重大举措，可能对俄乌冲突产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "22a9bda61c386485",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T05:10:00.000Z",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T05:10:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 57,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "483fbb874531997ddc605aa5",
-      "isContinuation": false,
-      "titleZh": "日本防卫大臣承认士兵死亡事件中存在沟通失误",
-      "summaryZh": "一名年轻士兵在训练期间疑似被殴打致死，该案件在日本社会引起了巨大震动。日本防卫大臣对此承认在处理过程中存在沟通失误。",
-      "whyImportant": "此事件暴露了日本自卫队内部管理与训练纪律方面的问题，引发了公众对军队内部暴力行为的强烈质疑。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3c8f55b030eb188a",
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "publishedAt": "2026-12-26T05:16:38.000Z",
-      "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-          "publishedAt": "2026-12-26T05:16:38.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "0a3d96880023c988929f86c2",
-      "isContinuation": false,
-      "titleZh": "美军军舰现身古巴附近，军事紧张局势升级",
-      "summaryZh": "美国海军“赫歇尔·伍迪·威廉姆斯”号军舰被发现出现在古巴海岸附近。在美古关系紧张的背景下，此举引发了外界对美国可能采取军事行动的担忧。",
-      "whyImportant": "美军在古巴周边的军事部署加剧了该地区的紧张局势，引发了国际社会对地缘政治冲突的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "614765f9d071927d",
-      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-      "publishedAt": "2026-12-26T05:01:44.000Z",
-      "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-          "publishedAt": "2026-12-26T05:01:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "6dec7e1a307e37e3b1260cdd",
-      "isContinuation": false,
-      "titleZh": "半岛电视台独家报道：巴勒斯坦妇女讲述遭以色列军队虐待经历",
-      "summaryZh": "巴勒斯坦妇女西哈姆·坦塔什讲述了以色列士兵在突袭其住所时对其进行殴打，并在事后与其合影的经历。该报道揭露了冲突中平民遭受虐待的指控。",
-      "whyImportant": "此类指控进一步加剧了国际社会对巴以冲突中人权问题的关注与争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bf10a6de565abf63",
-      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-      "publishedAt": "2026-12-26T04:53:51.000Z",
-      "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-          "publishedAt": "2026-12-26T04:53:51.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "国际组织"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8200d6d0f28928a7c9396e86",
-      "isContinuation": false,
-      "titleZh": "艾森科特将恢复向反对派领导人内塔尼亚胡提供定期简报",
-      "summaryZh": "以色列总理表示将恢复此前中断的向反对派领导人内塔尼亚胡提供定期简报的惯例。内塔尼亚胡此前曾呼吁举行更多反政府抗议活动。",
-      "whyImportant": "此举被视为以色列国内政治沟通机制的修复，旨在缓解政府与反对派之间的紧张关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f345eca18a9a63b2",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "id": "1df7d8a0ebd33567",
+      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "publishedAt": "2026-12-25T22:54:57.000Z",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+      "publishedAt": "2026-12-27T20:34:30.000Z",
+      "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid assessment of the Republicans’ electoral rout in November’s midterms. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publishedAt": "2026-12-25T22:54:57.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+          "publishedAt": "2026-12-27T20:34:30.000Z"
         }
       ],
       "sourceCount": 1,
@@ -366,36 +640,39 @@
       "tags": [
         "全球焦点",
         "军事与安全",
-        "科技",
-        "国际组织"
+        "国际组织",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "403d1766c4c7c6f3e26c8a84",
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "993a866b1d213506a20e36ba",
       "isContinuation": false,
-      "titleZh": "芬兰上空疑似出现俄罗斯导弹，北约将加强防御",
-      "summaryZh": "芬兰报告称两天前领空遭侵犯，疑似为俄罗斯巡航导弹所为。北约秘书长马克·吕特表示，北约将继续加强东翼的安全防御措施。",
-      "whyImportant": "此次领空侵犯事件进一步加剧了北约与俄罗斯之间的紧张关系，促使北约强化其边境防御战略。",
+      "titleZh": "小特朗普称，为共和党竞选已变得“更加困难”",
+      "summaryZh": "小特朗普在播客中承认，为他父亲的共和党竞选变得愈发艰难。他表示担心这会损害个人信誉，并暗示总统背书的影响力已大不如前。",
+      "whyImportant": "这一表态揭示了美国共和党内部对于选举策略和政治影响力的深刻反思与担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "dc30a24d099c2ad9",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "id": "d2a11d8dc79d9705",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "publishedAt": "2026-12-25T21:54:32.000Z",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "publishedAt": "2026-12-27T18:18:58.000Z",
+      "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-          "publishedAt": "2026-12-25T21:54:32.000Z"
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "publishedAt": "2026-12-27T18:18:58.000Z"
         }
       ],
       "sourceCount": 1,
@@ -404,111 +681,125 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
+        "军事与安全",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "war",
+        "军事"
+      ],
+      "fingerprint": "40f6b31f6d0a6c75788536df",
+      "isContinuation": false,
+      "titleZh": "以色列升级在黎巴嫩的军事行动，空袭目标指向真主党",
+      "summaryZh": "以色列在黎巴嫩东部贝卡地区发动了一系列空袭，目标包括真主党的武器库。这是以色列新任总理上台后，针对黎巴嫩军事行动升级的一部分。",
+      "whyImportant": "以色列军事行动的升级加剧了中东地区的紧张局势，引发了国际社会对冲突进一步扩大的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0acab085b340fcca",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T01:13:42.000Z",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T01:13:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 61,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "军事"
+      ],
+      "fingerprint": "9c25664b1e58ef861866a0fd",
+      "isContinuation": false,
+      "titleZh": "喀麦隆Tiakola演唱会发生踩踏事故致21人死亡，组织者被拘留",
+      "summaryZh": "喀麦隆政府部长表示，Ngoa-Ekelle军用体育场涌入的观众远超其承载能力。此次严重踩踏事故已造成21人死亡。",
+      "whyImportant": "该事件凸显了大型公共活动中安全管理和容量控制的严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9f92ca6717abf94a",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T17:51:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 61,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
         "突发"
       ],
-      "score": 55,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f8ba4f892ff07e549e81ec8c",
+      "fingerprint": "7f8255cb2c1ed801156b2087",
       "isContinuation": false,
-      "titleZh": "俄乌停火结束，双方互指违规但未发生大规模袭击",
-      "summaryZh": "俄乌双方为期三阶段节日停火中的第一阶段已于周五晚结束，期间未发生大规模袭击。尽管双方互相指责对方违反停火协议，但俄罗斯拒绝了延长停火的呼吁。",
-      "whyImportant": "停火协议的未能延长表明俄乌双方在冲突立场上依然僵持不下，和平前景依然渺茫。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "39ce4705fa08215e",
-      "title": "Christmas mass in Syria’s Idlib signals village’s comeback after years of dispossession",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379376/christmas-mass-syrias-idlib-signals-villages-comeback-after-years-dispossession",
-      "publishedAt": "2026-12-26T03:15:06.000Z",
-      "summary": "More than 100 worshippers filed into the stone church in the Syrian village of al-Quniyah Friday for Christmas morning mass among white columns decked out with wreaths and red ribbons. Their numbers have swelled since last year’s holidays, congregants say, a sign of improving times in the village surrounded by olive groves, one of a few Christian enclaves in Idlib province. For years during Syria’s nearly 14-year civil war, the area was controlled by Islamist rebel groups, while many of the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379376/christmas-mass-syrias-idlib-signals-villages-comeback-after-years-dispossession",
-          "publishedAt": "2026-12-26T03:15:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "bc2fde3d7e0ed9f865947060",
-      "isContinuation": false,
-      "titleZh": "叙利亚伊德利卜的圣诞弥撒标志着该村庄在多年流离失所后的回归",
-      "summaryZh": "叙利亚伊德利卜省阿尔库尼耶村的石砌教堂举行了圣诞弥撒，参与人数较去年显著增加。随着局势改善，这个曾经被伊斯兰叛军控制的基督教聚居区正逐渐恢复往日的生机。",
-      "whyImportant": "该事件反映了叙利亚部分地区在长期内战后的社会生活正在缓慢复苏。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fabc841839712615",
-      "title": "Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-      "publishedAt": "2026-12-26T03:00:10.000Z",
-      "summary": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. The decision by the Barisan Nasional (BN) coalition to pull its support for Anwar in December capped a year in which his once-unlikely allies became increasingly fierce electoral rivals, while a series of controversies tested the prime minister and his administration’s reformist credentials. Anwar,...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-          "publishedAt": "2026-12-26T03:00:10.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b813ccd642a0a4b98a16730a",
-      "isContinuation": false,
-      "titleZh": "2026年的马来西亚：安瓦尔的盟友如何转变为竞争对手并考验其政府",
-      "summaryZh": "马来西亚总理安瓦尔在2026年底面临严峻的执政挑战，国民阵线撤回了对其政府的支持。曾经的盟友转变为激烈的选举竞争对手，加之多项争议事件，使安瓦尔的改革议程受到严重考验。",
-      "whyImportant": "执政联盟的动荡对马来西亚的政治稳定及安瓦尔政府的改革前景构成了直接威胁。",
+      "titleZh": "以色列空袭中丧生的真主党指挥官举行葬礼",
+      "summaryZh": "这是自加迪·艾森科特本月初出任总理以来，以色列对真主党发动的最重大袭击。目前相关地区局势持续紧张。",
+      "whyImportant": "此次袭击标志着以色列与真主党之间的冲突进一步升级，引发地区安全担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "4b3dec7b24143091",
-      "title": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+      "id": "3c31450e99ea548d",
+      "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-      "publishedAt": "2026-12-26T05:00:09.000Z",
-      "summary": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura. GLP-1 receptor agonists are part of an increasingly popular class of medications used for weight management and to treat diabetes. In a recent...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+      "publishedAt": "2026-12-28T05:50:06.000Z",
+      "summary": "The first land tender for developing student hostels in Hong Kong’s New Territories offers the most attractive site out of three plots due to its location, but experts have warned that high construction costs may dampen interest and prompt developers to push up rents. Tang Fei, an education sector lawmaker, said on Monday that the plot in Siu Lek Yuen in Sha Tin could provide opportunities for developers tapping into growing demand for student hostels, but also potentially drive up dormitory...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-          "publishedAt": "2026-12-26T05:00:09.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+          "publishedAt": "2026-12-28T05:50:06.000Z"
         }
       ],
       "sourceCount": 1,
@@ -517,35 +808,124 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融"
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "01c6539a2da0b6e63e38d23a",
+      "isContinuation": false,
+      "titleZh": "专家：建筑成本高昂或推高香港沙田学生宿舍项目租金",
+      "summaryZh": "香港新界首个学生宿舍用地招标因地理位置优越备受关注，但专家警告高昂的建筑成本可能削弱开发商兴趣并推高租金。立法会议员指出，该项目虽能满足学生住宿需求，但也可能带来价格压力。",
+      "whyImportant": "该项目反映了香港在应对学生住宿短缺问题时，面临成本与可负担性之间的平衡难题。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d788803368ee15c9",
+      "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "publishedAt": "2026-12-27T22:04:26.000Z",
+      "summary": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal authority needed to protect advanced chips. “Importantly, the Export Controls Modernisation Act of...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+          "publishedAt": "2026-12-27T22:04:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "9c62668fe71ab9911b591c1c",
+      "isContinuation": false,
+      "titleZh": "特朗普态度反转：不会签署“误导性”对华芯片法案，但将允许其生效",
+      "summaryZh": "美国总统特朗普表示不会签署针对中国的芯片控制法案，但将允许其自动生效。他认为该法案是不必要的，且可能对美中关系造成严重损害。",
+      "whyImportant": "此举显示了美国政府在对华科技政策上的复杂立场及其对双边关系的潜在影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d6490d1847c9f00f",
+      "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+      "publishedAt": "2026-12-27T10:39:55.000Z",
+      "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet Caixin. Settlement accounts linked to direct bank-enterprise payment services involving more than 50 third-party payment providers were targeted, Caixin reported on...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "publishedAt": "2026-12-27T10:39:55.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "军事与安全",
+        "科技",
+        "专题·军事、安全与突发事件"
       ],
       "score": 62,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "bc9e165510f0e229dad5ed18",
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "security",
+        "军事"
+      ],
+      "fingerprint": "b46c6868e450ff905c8e5da9",
       "isContinuation": false,
-      "titleZh": "报告称2027年全球对中国GLP-1市场的争夺将愈演愈烈",
-      "summaryZh": "全球制药巨头正加大力度争夺中国糖尿病和减肥药物市场，礼来、诺和诺德与中国本土药企之间的竞争预计在明年进一步升级。GLP-1受体激动剂作为体重管理和糖尿病治疗药物，其市场需求正持续增长。",
-      "whyImportant": "中国庞大的医疗市场吸引了全球药企的激烈竞争，将影响未来相关药物的供应与价格格局。",
+      "titleZh": "报告：人工智能黑客攻击中国企业银行支付链接，造成数百万损失",
+      "summaryZh": "据财新报道，黑客利用人工智能工具攻击了企业与中国银行之间的支付系统，导致至少一家公司损失数百万人民币。此次攻击涉及超过50家第三方支付提供商的结算账户。",
+      "whyImportant": "该事件揭示了企业金融系统在面对AI驱动的网络攻击时存在的严重安全漏洞。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9af99f86a32fd64b",
-      "title": "Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday, an 18% increase",
+      "id": "04a3a4e2d3ec606f",
+      "title": "Choi murder trial, scams and a space first: who and what shaped Hong Kong in 2026",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-      "publishedAt": "2026-12-26T04:40:35.000Z",
-      "summary": "The number of visitors to Hong Kong over the first two days of the Christmas holiday has increased by 18 per cent compared with the same period last year, with those from mainland China up by 22 per cent. Immigration statistics reviewed by the South China Morning Post on Saturday also showed that Hongkongers made 1,249,814 outbound trips on December 24 and 25, slightly fewer than the 1,255,367 recorded on those dates in 2025. Hong Kong welcomed 331,637 visitors on Thursday and Friday, marking an...",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+      "publishedAt": "2026-12-28T02:00:32.000Z",
+      "summary": "Resignations at the top, blockbuster trials, AI-era scams – and even animals – defined Hong Kong’s news cycle in 2026. Some commanded sympathy, others drew fierce scrutiny or awe, and together they captured the full swing of public life in the city. The Post looks back at the figures who dominated the headlines over the past year. Lai Ka-ying Hong Kong shot for the stars in 2026 as Lai Ka-ying made history as the city’s first astronaut when she took part in the Shenzhou-23 mission. The mission...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-          "publishedAt": "2026-12-26T04:40:35.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+          "publishedAt": "2026-12-28T02:00:32.000Z"
         }
       ],
       "sourceCount": 1,
@@ -553,35 +933,37 @@
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点"
+        "中国重点",
+        "科技",
+        "国际组织"
       ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "2af8a308765886e8d86c852c",
+      "fingerprint": "c777404c9b6386357f4f57fe",
       "isContinuation": false,
-      "titleZh": "香港圣诞假期前两天访港旅客超33万人次，增长18%",
-      "summaryZh": "圣诞假期首两日，香港共接待访港旅客331,637人次，较去年同期增长18%，其中内地旅客增长22%。与此同时，香港居民在同期的出境人次略低于去年水平。",
-      "whyImportant": "访港旅客数据的增长显示出香港旅游业在节假日期间的复苏势头。",
+      "titleZh": "蔡天凤案审判、诈骗案与太空首秀：2026年香港大事记",
+      "summaryZh": "2026年的香港新闻由高层辞职、重大审判及AI诈骗等事件定义。其中，黎嘉莹作为香港首位宇航员参与神舟二十三号任务，成为年度焦点。",
+      "whyImportant": "回顾年度重大事件有助于梳理香港在社会、科技及司法领域的发展脉络。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e83730827ccd2e70",
-      "title": "Palace Museum’s new branch north of Beijing aims to create new cultural and tourist hub",
+      "id": "f81824a312999ed3",
+      "title": "Chinese boy, 9, goes viral translating for parents’ foreign clients after 2 years of English",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub",
-      "publishedAt": "2026-12-26T04:00:06.000Z",
-      "summary": "Fresh details of the delayed plans to expand the Palace Museum have been unveiled, with officials saying they hoped to transform the new branch in the north of the city into a cultural and tourism hub. Work on the site in a village in Beijing’s northwestern Haidian district, about 30km (19 miles) from the Forbidden City, began in December 2022 with the goal of making more of the museum’s extensive collection accessible to the public. The campus consists of 12 halls with 33,000 square metres...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
+      "publishedAt": "2026-12-28T02:00:10.000Z",
+      "summary": "A nine-year-old boy in eastern China who has studied English for only two years has gone viral on social media for acting as an English translator as his parents do business with foreigners. As reported by Zhejiang TV, the boy, nicknamed Yangyang, is a Primary Four student in Yiwu, Zhejiang province. A video clip posted by his mother, Hou, in late November drew significant attention online. It shows Yangyang helping his father, who owns a bicycle repair shop, speak with a foreign customer over...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub",
-          "publishedAt": "2026-12-26T04:00:06.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
+          "publishedAt": "2026-12-28T02:00:10.000Z"
         }
       ],
       "sourceCount": 1,
@@ -589,197 +971,39 @@
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点"
+        "中国重点",
+        "国际组织"
       ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "2d36b047fd59f05ec31df5ee",
+      "fingerprint": "04da686eb56f0cc6f33a4666",
       "isContinuation": false,
-      "titleZh": "故宫博物院北京北部新馆旨在打造文化旅游新中心",
-      "summaryZh": "故宫博物院位于北京海淀区的新馆建设细节披露，该项目旨在通过12个展厅展示更多馆藏文物。新馆距离紫禁城约30公里，预计将成为北京北部重要的文化与旅游枢纽。",
-      "whyImportant": "新馆的建设将扩大故宫文物的展示空间，并促进北京北部地区的文化旅游发展。",
+      "titleZh": "中国9岁男孩学英语两年，为父母的外国客户当翻译走红网络",
+      "summaryZh": "浙江义乌一名小学四年级学生因在父母的自行车修理店为外国客户提供翻译而走红。视频显示，他仅学习英语两年便能流利沟通。",
+      "whyImportant": "该事件反映了中国家庭对语言教育的重视以及社交媒体对个人成长故事的传播力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
-    },
+    }
+  ],
+  "usa": [],
+  "watch": [
     {
-      "id": "90aff02431b9b9a7",
-      "title": "China warns of global economic chaos over US chip law",
+      "id": "4228a7be445e63de",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52.000Z",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T14:01:20.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "经济",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fad86e402b042625478a453b",
-      "isContinuation": false,
-      "titleZh": "中国警告美国芯片法案可能引发全球经济混乱",
-      "summaryZh": "针对美国的芯片法案，中方发出警告称其可能导致全球经济动荡。特朗普此前也承认，该立法可能会引发大规模贸易战甚至更严重的后果。",
-      "whyImportant": "美中在半导体领域的政策博弈加剧，引发了国际社会对全球贸易环境恶化的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f84295e04b3d160f",
-      "title": "Members of ‘drinking club with a running problem’ dash for charity in Hong Kong",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong",
-      "publishedAt": "2026-12-26T02:15:07.000Z",
-      "summary": "Wearing Santa hats and decked out in festive gear, 131 people gathered in Sun Yat Sen Memorial Park in Hong Kong for a charity run earlier this month. The trail of the 37th Santa Hash on December 6 circled around the Central-Sheung Wan-High West area with checkpoints scattered across hiking trails, hills and busy streets. The Santa Hash and other hash club running events distinguish themselves from regular jogging clubs through an unconventional tradition, with members playfully describing...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong",
-          "publishedAt": "2026-12-26T02:15:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点"
-      ],
-      "score": 55,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "87f0a646a6a90513b5de4426",
-      "isContinuation": false,
-      "titleZh": "香港“有跑步问题的饮酒俱乐部”成员举行慈善跑",
-      "summaryZh": "131名成员身着节日装束，在香港举行了第37届圣诞慈善跑活动。该俱乐部以独特的传统和非传统的跑步方式闻名，通过此类活动为慈善事业筹集资金。",
-      "whyImportant": "此类民间慈善活动展示了香港社区在节假日期间的活跃度与公益参与热情。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "usa": [
-    {
-      "id": "b5c8d942cae83be7",
-      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "publishedAt": "2026-12-26T00:00:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "突发",
-        "外交",
-        "军事与安全",
-        "专题·美国政策与全球影响"
-      ],
-      "score": 81,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": true,
-      "topicKeywords": [
-        "washington",
-        "美国"
-      ],
-      "fingerprint": "8afff85ec637addbcb927ab7",
-      "isContinuation": false,
-      "titleZh": "伊朗战争直播：德黑兰认为美国在停火谈判上并无实质性举动",
-      "summaryZh": "伊朗外交部长阿巴斯·阿拉格希表示，自美国中期选举以来，华盛顿方面尚未在停火谈判中采取任何严肃举措。目前局势依然紧张，各方外交努力进展缓慢。",
-      "whyImportant": "美伊在停火谈判上的僵局持续，增加了地区冲突进一步升级的风险。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e1ab7434c1e85e02",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "publishedAt": "2026-12-25T06:00:44.000Z",
-      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-          "publishedAt": "2026-12-25T06:00:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "金融",
-        "专题·美国政策与全球影响"
-      ],
-      "score": 52,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": true,
-      "topicKeywords": [
-        "washington",
-        "美国"
-      ],
-      "fingerprint": "bdaeaf0602129789b8a1193c",
-      "isContinuation": false,
-      "titleZh": "美国在巴勒斯坦土地上新建耶路撒冷大使馆引发担忧",
-      "summaryZh": "美国在东耶路撒冷巴勒斯坦家庭的土地上建设大使馆，被视为对以色列长期土地征用政策的认可。巴勒斯坦土地所有者家庭担心，在以色列批准西岸新建住房的背景下，局势不会发生改变。",
-      "whyImportant": "此举进一步加剧了关于美国在中东领土争端中立场的中立性争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    }
-  ],
-  "watch": [
-    {
-      "id": "50e1ad26ed45185a",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "publishedAt": "2026-12-26T02:14:08.000Z",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-          "publishedAt": "2026-12-26T02:14:08.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T23:05:52.000Z"
         }
       ],
       "sourceCount": 1,
@@ -788,109 +1012,123 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "外交"
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "49490ddd78f5eb2d8f2bc60f",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "d8197edbe56544f9ea682230",
       "isContinuation": false,
-      "titleZh": "伊朗将澳大利亚海军列为恐怖组织以进行政治报复",
-      "summaryZh": "作为对澳大利亚将伊朗伊斯兰革命卫队列为恐怖组织的回应，伊朗政府宣布将澳大利亚皇家海军定性为恐怖组织。伊朗外交部长称此举违反了国际法基本原则，是澳大利亚反伊朗政策的延续。",
-      "whyImportant": "这一外交对抗升级反映了伊朗与西方国家之间日益紧张的政治关系。",
+      "titleZh": "泽连斯基称赞仅使用乌克兰国产弹道导弹和巡航导弹对俄发动的袭击",
+      "summaryZh": "乌克兰领导人表示，该国已实现年底前将国产弹道导弹投入实战的目标。此次袭击标志着乌克兰在自主武器研发方面取得进展。",
+      "whyImportant": "乌克兰国产导弹的投入使用可能改变战场态势，并提升其军事自主能力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e817c0709cea8ed0",
-      "title": "China vet treats lions, bears in ‘real-life Zootopia’ clinic, exposing wildlife vet shortage",
+      "id": "2f718647b194b63a",
+      "title": "ISS astronauts need third spacewalk to finish cooling system repair",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage",
-      "publishedAt": "2026-12-26T02:00:14.000Z",
-      "summary": "A Chinese veterinarian and his animal hospital have gone viral for treating a diverse range of animals, from household pets to lions and bears, highlighting people’s growing attachment to animals in China. Mingyu Animal Hospital, on the outskirts of Shijiazhuang in northern China’s Hebei province, became an online sensation after posting footage of a variety of animals – including lions, capybaras and marmosets – receiving treatment. The hospital earned the nickname “real-life Zootopia”. Its...",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+      "publishedAt": "2026-12-27T21:14:30.000Z",
+      "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, Nasa said. A pump on one of the station’s two cooling systems failed on December 21, prompting urgent repairs that have so far required astronauts to spend more than 12 hours outside the space lab. Nasa said a third walk would be required to finish installing the replacement pump module, and would take place no earlier than...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage",
-          "publishedAt": "2026-12-26T02:00:14.000Z"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+          "publishedAt": "2026-12-27T21:14:30.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点"
+        "全球焦点",
+        "突发",
+        "科技",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fd501ead4df2072f49b57daa",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "6a5ad4142e94cb239c719355",
       "isContinuation": false,
-      "titleZh": "中国兽医在“现实版疯狂动物城”诊所救治狮熊，折射野生动物兽医短缺",
-      "summaryZh": "河北石家庄一家动物医院因救治狮子、水豚等多种动物而在网络走红，被网友称为“现实版疯狂动物城”。该现象反映了中国民众对动物情感联系的增强，同时也暴露了专业野生动物兽医资源的匮乏。",
-      "whyImportant": "该事件凸显了中国在宠物医疗之外，对野生动物专业护理需求与供给之间的矛盾。",
+      "titleZh": "国际空间站宇航员需进行第三次太空行走以完成冷却系统维修",
+      "summaryZh": "两名宇航员周日进行了第二次太空行走，以修复国际空间站受损的冷却系统。美国国家航空航天局表示，由于更换泵模块的工作尚未完成，仍需进行第三次太空行走。",
+      "whyImportant": "此次维修任务对于保障国际空间站的正常运行和宇航员的安全至关重要。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "1cae1cf2219bcd99",
-      "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-      "publishedAt": "2026-12-26T01:30:11.000Z",
-      "summary": "North Korean leader Kim Jong-un attended the grand ⁠opening of a ⁠ski resort with his family, celebrating what state media said on Saturday was a reminder of the “level of civilised life” he wants to provide for the people. Kim praised the ‌scenic Samjiyon mountain resort near the border with China as an accomplishment of “a high level of qualification”, proving the success of the ruling Workers’ Party’s revolutionary construction policy, KCNA state news agency said. “He hoped that the area will...",
+      "id": "c432fd0ca6663f7d",
+      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "publishedAt": "2026-12-27T14:00:56.000Z",
+      "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email, free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-          "publishedAt": "2026-12-26T01:30:11.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+          "publishedAt": "2026-12-27T14:00:56.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点"
+        "全球焦点",
+        "突发",
+        "经济",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "a0d848d939ee55713d04a999",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "ece1c6140e4d74374ff681e3",
       "isContinuation": false,
-      "titleZh": "朝鲜金正恩出席滑雪场开业仪式，称其为“文明生活”的标志",
-      "summaryZh": "朝鲜领导人金正恩携家人出席了三池渊滑雪场的开业典礼。官方媒体称该度假村展示了朝鲜劳动党建设政策的成功，并体现了金正恩为民众提供“高水平文明生活”的目标。",
-      "whyImportant": "此举旨在通过展示国家建设成就来强化朝鲜国内的政治宣传与社会愿景。",
+      "titleZh": "澳大利亚经济今年阴云密布，2027年能否迎来转机？",
+      "summaryZh": "澳大利亚在2026年经历了艰难的经济环境，市场对2027年的前景仍持不确定态度。分析人士正在探讨经济衰退的可能性以及房价的未来走势。",
+      "whyImportant": "澳大利亚的经济走向直接影响该国民众的生活水平及全球市场的相关预期。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "more": [
     {
-      "id": "15ff652b47f269ed",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "id": "6c783cdc58165c68",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:18:38.000Z",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "publishedAt": "2026-12-27T20:37:26.000Z",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-          "publishedAt": "2026-12-25T20:18:38.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "publishedAt": "2026-12-27T20:37:26.000Z"
         }
       ],
       "sourceCount": 1,
@@ -899,140 +1137,431 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "0a03d21ebf695453ae7055e2",
+      "isContinuation": false,
+      "titleZh": "胡塞武装向也门塔伊兹发射14枚弹道导弹和无人机",
+      "summaryZh": "也门被围困城市塔伊兹的战斗持续升级。当地官员呼吁加强对该地区的保护措施。",
+      "whyImportant": "该地区的军事冲突加剧了人道主义危机，并对当地局势的稳定性构成威胁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "44edcabdf2f337b7",
+      "title": "Vodafone UK says digital business hit in latest cyberattack",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+      "publishedAt": "2026-12-27T17:10:11.000Z",
+      "summary": "British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The company said “limited information” about some customers was accessed and that affected users were told by email on Sunday. The incident did not affect communications services, it added. Vodafone merged with Three last year to create Britain’s biggest mobile phone network VodafoneThree with around 28...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+          "publishedAt": "2026-12-27T17:10:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
         "突发"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "44e8dac074bf3423adfe1c66",
+      "fingerprint": "e6a7b3261a28838ac79126ba",
       "isContinuation": false,
-      "titleZh": "圣诞停火结束，乌克兰民众担忧袭击重燃",
-      "summaryZh": "在圣诞节期间，乌克兰主要城市经历了由美国斡旋的短暂停火。随着停火期结束，民众对战火重燃感到担忧。",
-      "whyImportant": "短暂的平静结束后，乌克兰局势的不确定性再次引发国际社会对冲突升级的关注。",
+      "titleZh": "沃达丰英国公司称其数字业务遭受网络攻击",
+      "summaryZh": "英国电信公司沃达丰表示，上周其部分数字业务遭到网络攻击，导致少量客户信息泄露。公司强调，此次事件未影响其通信服务，受影响用户已收到通知。",
+      "whyImportant": "此次数据泄露事件凸显了大型电信运营商在网络安全方面面临的持续挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8ae5fcfaad7c3da1",
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "publishedAt": "2026-12-27T15:25:24.000Z",
+      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has said there is momentum towards unification. He said the Irish cabinet would be presented with new proposals for the “next natural step” towards constitutional change early next year. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+          "publishedAt": "2026-12-27T15:25:24.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 58,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "36c6d3cdc64981fda090e277",
+      "isContinuation": false,
+      "titleZh": "英国政府称北爱尔兰多数民众希望脱离联合王国的说法“毫无根据”",
+      "summaryZh": "针对爱尔兰候任总理西蒙·哈里斯关于推动爱尔兰统一的言论，英国政府表示目前没有证据表明北爱尔兰多数民众希望脱离英国。哈里斯此前表示，爱尔兰内阁将于明年初讨论宪法变革的相关提案。",
+      "whyImportant": "这一立场分歧反映了英国与爱尔兰在北爱尔兰政治地位问题上的敏感外交关系。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "metadata": {
-    "fetched": 114,
-    "deduplicated": 112,
+    "fetched": 127,
+    "deduplicated": 122,
     "selected": 21,
     "translated": 21,
     "untranslated": 0,
     "minimumRequired": 21,
-    "featured": 2,
+    "featured": 8,
     "dryRun": true,
     "sampleData": false
   },
   "items": [
     {
-      "id": "b5c8d942cae83be7",
-      "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "summary": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
+      "id": "9990bba9ab46c1e2",
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "publishedAt": "2026-12-28T05:03:56.000Z",
+      "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email, free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading...",
       "language": "",
-      "region": "middle-east",
+      "region": "international",
       "crossSources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-          "publishedAt": "2026-12-26T00:00:00.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "publishedAt": "2026-12-28T05:03:56.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
+        "全球焦点",
         "突发",
-        "外交",
         "军事与安全",
-        "专题·美国政策与全球影响"
+        "环境",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 81,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 76,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": true,
       "topicKeywords": [
-        "washington",
-        "美国"
+        "war",
+        "军事",
+        "突发"
       ],
-      "fingerprint": "8afff85ec637addbcb927ab7",
+      "fingerprint": "3792cec75aadf864bbaf8e55",
       "isContinuation": false,
-      "titleZh": "伊朗战争直播：德黑兰认为美国在停火谈判上并无实质性举动",
-      "summaryZh": "伊朗外交部长阿巴斯·阿拉格希表示，自美国中期选举以来，华盛顿方面尚未在停火谈判中采取任何严肃举措。目前局势依然紧张，各方外交努力进展缓慢。",
-      "whyImportant": "美伊在停火谈判上的僵局持续，增加了地区冲突进一步升级的风险。",
+      "titleZh": "气旋威胁解除，澳大利亚昆士兰州北部遭遇强降雨",
+      "summaryZh": "澳大利亚昆士兰州北部遭遇强风暴袭击，气象局确认未形成气旋。尽管气旋威胁解除，但当地仍面临山洪暴发的风险。",
+      "whyImportant": "该事件反映了极端天气对澳大利亚北部地区基础设施和居民安全的持续威胁。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e1ab7434c1e85e02",
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "publishedAt": "2026-12-25T06:00:44.000Z",
-      "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken from some of the city’s most prominent Palestinian families. Continue reading...",
+      "id": "3c31450e99ea548d",
+      "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+      "publishedAt": "2026-12-28T05:50:06.000Z",
+      "summary": "The first land tender for developing student hostels in Hong Kong’s New Territories offers the most attractive site out of three plots due to its location, but experts have warned that high construction costs may dampen interest and prompt developers to push up rents. Tang Fei, an education sector lawmaker, said on Monday that the plot in Siu Lek Yuen in Sha Tin could provide opportunities for developers tapping into growing demand for student hostels, but also potentially drive up dormitory...",
       "language": "",
-      "region": "international",
+      "region": "china",
       "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-          "publishedAt": "2026-12-25T06:00:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "金融",
-        "专题·美国政策与全球影响"
-      ],
-      "score": 52,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": true,
-      "topicKeywords": [
-        "washington",
-        "美国"
-      ],
-      "fingerprint": "bdaeaf0602129789b8a1193c",
-      "isContinuation": false,
-      "titleZh": "美国在巴勒斯坦土地上新建耶路撒冷大使馆引发担忧",
-      "summaryZh": "美国在东耶路撒冷巴勒斯坦家庭的土地上建设大使馆，被视为对以色列长期土地征用政策的认可。巴勒斯坦土地所有者家庭担心，在以色列批准西岸新建住房的背景下，局势不会发生改变。",
-      "whyImportant": "此举进一步加剧了关于美国在中东领土争端中立场的中立性争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9b05422579fdb08f",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-      "publishedAt": "2026-12-26T05:10:34.000Z",
-      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "publishedAt": "2026-12-26T05:10:34.000Z"
-        },
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
-          "publishedAt": "2026-12-26T02:00:36.000Z"
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+          "publishedAt": "2026-12-28T05:50:06.000Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 70,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "01c6539a2da0b6e63e38d23a",
+      "isContinuation": false,
+      "titleZh": "专家：建筑成本高昂或推高香港沙田学生宿舍项目租金",
+      "summaryZh": "香港新界首个学生宿舍用地招标因地理位置优越备受关注，但专家警告高昂的建筑成本可能削弱开发商兴趣并推高租金。立法会议员指出，该项目虽能满足学生住宿需求，但也可能带来价格压力。",
+      "whyImportant": "该项目反映了香港在应对学生住宿短缺问题时，面临成本与可负担性之间的平衡难题。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "62a2a8640f1d56f7",
+      "title": "Three blasts rock Lebanon’s Beirut suburbs",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "publishedAt": "2026-12-28T01:52:16.000Z",
+      "summary": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+          "publishedAt": "2026-12-28T01:52:16.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 69,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "e2afda7c0819b5ee9a647bd2",
+      "isContinuation": false,
+      "titleZh": "三起爆炸震动黎巴嫩贝鲁特郊区",
+      "summaryZh": "黎巴嫩议员表示，贝鲁特郊区发生的爆炸是由一家鞋厂的事故引起的。目前没有人员伤亡报告。",
+      "whyImportant": "在地区局势紧张的背景下，此类爆炸事件引发了公众对安全状况的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b7c9c1c2128f367f",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "publishedAt": "2026-12-28T06:14:26.000Z",
+      "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email, free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "publishedAt": "2026-12-28T06:14:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "环境",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 68,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "cde76c27bec2c57cebd24d3b",
+      "isContinuation": false,
+      "titleZh": "澳大利亚部分地区预报极端高温和灾难性火灾风险，墨尔本气温将达40摄氏度",
+      "summaryZh": "维多利亚州和南澳大利亚州面临极端高温和灾难性火灾威胁，墨尔本气温预计将升至40摄氏度。受此影响，当地大型音乐节被迫取消部分活动。",
+      "whyImportant": "极端高温天气对澳大利亚的公共安全、能源供应及大型户外活动构成了严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "af53d24f441ac17e",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-28T00:17:14.000Z",
+      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "publishedAt": "2026-12-28T00:17:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "外交",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "361a304bcfa2440d9c7f402c",
+      "isContinuation": false,
+      "titleZh": "特朗普的燃料禁运如何摧毁古巴的医疗保健系统",
+      "summaryZh": "联合国警告称，在美国制裁下，古巴的医疗危机不断加深。这使得古巴经历了历史上最困难的一年。",
+      "whyImportant": "此报道凸显了国际制裁对受制裁国基本民生和公共卫生系统的深远负面影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "eb8adc93e3c02836",
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "publishedAt": "2026-12-28T00:01:05.000Z",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the global financial crisis of 2008. The study showed that, had wages continued rising at the same pace as before the crash, the worker would now be taking home £18,400 more each year. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+          "publishedAt": "2026-12-28T00:01:05.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "经济",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 65,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "c884bf7a7ebd8736d29f1381",
+      "isContinuation": false,
+      "titleZh": "英国工会联盟：政府不能通过让工人实际工资缩水来解决生活成本危机",
+      "summaryZh": "英国工会联盟警告称，政府必须确保工人在2027年从经济增长中受益。研究显示，平均工资的实际增长水平远低于金融危机前的预期。",
+      "whyImportant": "该议题反映了英国长期工资停滞与生活成本危机之间的矛盾，对政府经济政策提出了挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d788803368ee15c9",
+      "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+      "publishedAt": "2026-12-27T22:04:26.000Z",
+      "summary": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal authority needed to protect advanced chips. “Importantly, the Export Controls Modernisation Act of...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+          "publishedAt": "2026-12-27T22:04:26.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 64,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "9c62668fe71ab9911b591c1c",
+      "isContinuation": false,
+      "titleZh": "特朗普态度反转：不会签署“误导性”对华芯片法案，但将允许其生效",
+      "summaryZh": "美国总统特朗普表示不会签署针对中国的芯片控制法案，但将允许其自动生效。他认为该法案是不必要的，且可能对美中关系造成严重损害。",
+      "whyImportant": "此举显示了美国政府在对华科技政策上的复杂立场及其对双边关系的潜在影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8abadba118ac87ed",
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "publishedAt": "2026-12-27T12:44:01.000Z",
+      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+          "publishedAt": "2026-12-27T12:44:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
       "isChina": false,
       "isUsa": false,
       "isNoise": false,
@@ -1040,226 +1569,40 @@
         "全球焦点",
         "突发",
         "军事与安全",
-        "持续关注"
-      ],
-      "score": 72,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "21d7450d1c70b5d5c7634c9c",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "基辅市长称圣诞停火结束后基辅遭导弹袭击",
-      "summaryZh": "在俄乌双方为期48小时的圣诞停火结束后，乌克兰首都基辅遭到导弹袭击。此次袭击造成至少11人受伤，并导致部分地区电力和供水中断。",
-      "whyImportant": "此次袭击标志着俄乌冲突在短暂的节日停火后迅速升级，加剧了当地的人道主义危机。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "8a2f18fbdbb1c722",
-      "title": "At least 14 die in retirement home fire in Brazil",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-      "publishedAt": "2026-12-26T05:27:33.000Z",
-      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "publishedAt": "2026-12-26T05:27:33.000Z"
-        },
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T05:23:39.000Z"
-        }
-      ],
-      "sourceCount": 2,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
+        "专题·军事、安全与突发事件"
       ],
       "score": 63,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "96282e186feaea1d7a245065",
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "ceasefire",
+        "军事",
+        "突发"
+      ],
+      "fingerprint": "373938117c90bfcee27a1d04",
       "isContinuation": false,
-      "titleZh": "巴西一家养老院发生火灾，造成至少14人死亡",
-      "summaryZh": "巴西南部圣卡塔琳娜州的一家养老院在圣诞节当天发生火灾。事故造成至少14人死亡，另有8人受伤，目前当地政府正在调查起火原因。",
-      "whyImportant": "这起悲剧性的养老院火灾引发了公众对弱势群体居住安全保障的关注。",
+      "titleZh": "伯纳姆誓言加快将冻结的俄罗斯资产移交给基辅",
+      "summaryZh": "英国首相伯纳姆表示，将推动欧洲领导人寻找途径，将价值2230亿英镑的俄罗斯主权资产移交给乌克兰。他认为此举可能改变乌克兰战争的进程。",
+      "whyImportant": "动用冻结资产作为战争援助是国际地缘政治中的重大举措，可能对俄乌冲突产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "22a9bda61c386485",
-      "title": "Japan's defence minister admits communication failures in soldier's death",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T05:10:00.000Z",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T05:10:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 57,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "483fbb874531997ddc605aa5",
-      "isContinuation": false,
-      "titleZh": "日本防卫大臣承认士兵死亡事件中存在沟通失误",
-      "summaryZh": "一名年轻士兵在训练期间疑似被殴打致死，该案件在日本社会引起了巨大震动。日本防卫大臣对此承认在处理过程中存在沟通失误。",
-      "whyImportant": "此事件暴露了日本自卫队内部管理与训练纪律方面的问题，引发了公众对军队内部暴力行为的强烈质疑。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3c8f55b030eb188a",
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "publishedAt": "2026-12-26T05:16:38.000Z",
-      "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-          "publishedAt": "2026-12-26T05:16:38.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "0a3d96880023c988929f86c2",
-      "isContinuation": false,
-      "titleZh": "美军军舰现身古巴附近，军事紧张局势升级",
-      "summaryZh": "美国海军“赫歇尔·伍迪·威廉姆斯”号军舰被发现出现在古巴海岸附近。在美古关系紧张的背景下，此举引发了外界对美国可能采取军事行动的担忧。",
-      "whyImportant": "美军在古巴周边的军事部署加剧了该地区的紧张局势，引发了国际社会对地缘政治冲突的关注。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "614765f9d071927d",
-      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-      "publishedAt": "2026-12-26T05:01:44.000Z",
-      "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-          "publishedAt": "2026-12-26T05:01:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "6dec7e1a307e37e3b1260cdd",
-      "isContinuation": false,
-      "titleZh": "半岛电视台独家报道：巴勒斯坦妇女讲述遭以色列军队虐待经历",
-      "summaryZh": "巴勒斯坦妇女西哈姆·坦塔什讲述了以色列士兵在突袭其住所时对其进行殴打，并在事后与其合影的经历。该报道揭露了冲突中平民遭受虐待的指控。",
-      "whyImportant": "此类指控进一步加剧了国际社会对巴以冲突中人权问题的关注与争议。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bf10a6de565abf63",
-      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-      "publishedAt": "2026-12-26T04:53:51.000Z",
-      "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-          "publishedAt": "2026-12-26T04:53:51.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "国际组织"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8200d6d0f28928a7c9396e86",
-      "isContinuation": false,
-      "titleZh": "艾森科特将恢复向反对派领导人内塔尼亚胡提供定期简报",
-      "summaryZh": "以色列总理表示将恢复此前中断的向反对派领导人内塔尼亚胡提供定期简报的惯例。内塔尼亚胡此前曾呼吁举行更多反政府抗议活动。",
-      "whyImportant": "此举被视为以色列国内政治沟通机制的修复，旨在缓解政府与反对派之间的紧张关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f345eca18a9a63b2",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "id": "1df7d8a0ebd33567",
+      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-      "publishedAt": "2026-12-25T22:54:57.000Z",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+      "publishedAt": "2026-12-27T20:34:30.000Z",
+      "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid assessment of the Republicans’ electoral rout in November’s midterms. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publishedAt": "2026-12-25T22:54:57.000Z"
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+          "publishedAt": "2026-12-27T20:34:30.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1269,147 +1612,246 @@
       "tags": [
         "全球焦点",
         "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "993a866b1d213506a20e36ba",
+      "isContinuation": false,
+      "titleZh": "小特朗普称，为共和党竞选已变得“更加困难”",
+      "summaryZh": "小特朗普在播客中承认，为他父亲的共和党竞选变得愈发艰难。他表示担心这会损害个人信誉，并暗示总统背书的影响力已大不如前。",
+      "whyImportant": "这一表态揭示了美国共和党内部对于选举策略和政治影响力的深刻反思与担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d2a11d8dc79d9705",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "publishedAt": "2026-12-27T18:18:58.000Z",
+      "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facilities. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "publishedAt": "2026-12-27T18:18:58.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "公共安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "war",
+        "军事"
+      ],
+      "fingerprint": "40f6b31f6d0a6c75788536df",
+      "isContinuation": false,
+      "titleZh": "以色列升级在黎巴嫩的军事行动，空袭目标指向真主党",
+      "summaryZh": "以色列在黎巴嫩东部贝卡地区发动了一系列空袭，目标包括真主党的武器库。这是以色列新任总理上台后，针对黎巴嫩军事行动升级的一部分。",
+      "whyImportant": "以色列军事行动的升级加剧了中东地区的紧张局势，引发了国际社会对冲突进一步扩大的担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0acab085b340fcca",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T01:13:42.000Z",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T01:13:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 61,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "military",
+        "军事"
+      ],
+      "fingerprint": "9c25664b1e58ef861866a0fd",
+      "isContinuation": false,
+      "titleZh": "喀麦隆Tiakola演唱会发生踩踏事故致21人死亡，组织者被拘留",
+      "summaryZh": "喀麦隆政府部长表示，Ngoa-Ekelle军用体育场涌入的观众远超其承载能力。此次严重踩踏事故已造成21人死亡。",
+      "whyImportant": "该事件凸显了大型公共活动中安全管理和容量控制的严峻挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9f92ca6717abf94a",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T17:51:10.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 61,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
+        "突发"
+      ],
+      "fingerprint": "7f8255cb2c1ed801156b2087",
+      "isContinuation": false,
+      "titleZh": "以色列空袭中丧生的真主党指挥官举行葬礼",
+      "summaryZh": "这是自加迪·艾森科特本月初出任总理以来，以色列对真主党发动的最重大袭击。目前相关地区局势持续紧张。",
+      "whyImportant": "此次袭击标志着以色列与真主党之间的冲突进一步升级，引发地区安全担忧。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d6490d1847c9f00f",
+      "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+      "publishedAt": "2026-12-27T10:39:55.000Z",
+      "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet Caixin. Settlement accounts linked to direct bank-enterprise payment services involving more than 50 third-party payment providers were targeted, Caixin reported on...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "publishedAt": "2026-12-27T10:39:55.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "金融",
+        "军事与安全",
+        "科技",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 62,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "security",
+        "军事"
+      ],
+      "fingerprint": "b46c6868e450ff905c8e5da9",
+      "isContinuation": false,
+      "titleZh": "报告：人工智能黑客攻击中国企业银行支付链接，造成数百万损失",
+      "summaryZh": "据财新报道，黑客利用人工智能工具攻击了企业与中国银行之间的支付系统，导致至少一家公司损失数百万人民币。此次攻击涉及超过50家第三方支付提供商的结算账户。",
+      "whyImportant": "该事件揭示了企业金融系统在面对AI驱动的网络攻击时存在的严重安全漏洞。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "04a3a4e2d3ec606f",
+      "title": "Choi murder trial, scams and a space first: who and what shaped Hong Kong in 2026",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+      "publishedAt": "2026-12-28T02:00:32.000Z",
+      "summary": "Resignations at the top, blockbuster trials, AI-era scams – and even animals – defined Hong Kong’s news cycle in 2026. Some commanded sympathy, others drew fierce scrutiny or awe, and together they captured the full swing of public life in the city. The Post looks back at the figures who dominated the headlines over the past year. Lai Ka-ying Hong Kong shot for the stars in 2026 as Lai Ka-ying made history as the city’s first astronaut when she took part in the Shenzhou-23 mission. The mission...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+          "publishedAt": "2026-12-28T02:00:32.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
         "科技",
         "国际组织"
       ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "403d1766c4c7c6f3e26c8a84",
+      "fingerprint": "c777404c9b6386357f4f57fe",
       "isContinuation": false,
-      "titleZh": "芬兰上空疑似出现俄罗斯导弹，北约将加强防御",
-      "summaryZh": "芬兰报告称两天前领空遭侵犯，疑似为俄罗斯巡航导弹所为。北约秘书长马克·吕特表示，北约将继续加强东翼的安全防御措施。",
-      "whyImportant": "此次领空侵犯事件进一步加剧了北约与俄罗斯之间的紧张关系，促使北约强化其边境防御战略。",
+      "titleZh": "蔡天凤案审判、诈骗案与太空首秀：2026年香港大事记",
+      "summaryZh": "2026年的香港新闻由高层辞职、重大审判及AI诈骗等事件定义。其中，黎嘉莹作为香港首位宇航员参与神舟二十三号任务，成为年度焦点。",
+      "whyImportant": "回顾年度重大事件有助于梳理香港在社会、科技及司法领域的发展脉络。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "dc30a24d099c2ad9",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "publishedAt": "2026-12-25T21:54:32.000Z",
-      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-          "publishedAt": "2026-12-25T21:54:32.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发"
-      ],
-      "score": 55,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "f8ba4f892ff07e549e81ec8c",
-      "isContinuation": false,
-      "titleZh": "俄乌停火结束，双方互指违规但未发生大规模袭击",
-      "summaryZh": "俄乌双方为期三阶段节日停火中的第一阶段已于周五晚结束，期间未发生大规模袭击。尽管双方互相指责对方违反停火协议，但俄罗斯拒绝了延长停火的呼吁。",
-      "whyImportant": "停火协议的未能延长表明俄乌双方在冲突立场上依然僵持不下，和平前景依然渺茫。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "39ce4705fa08215e",
-      "title": "Christmas mass in Syria’s Idlib signals village’s comeback after years of dispossession",
+      "id": "f81824a312999ed3",
+      "title": "Chinese boy, 9, goes viral translating for parents’ foreign clients after 2 years of English",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379376/christmas-mass-syrias-idlib-signals-villages-comeback-after-years-dispossession",
-      "publishedAt": "2026-12-26T03:15:06.000Z",
-      "summary": "More than 100 worshippers filed into the stone church in the Syrian village of al-Quniyah Friday for Christmas morning mass among white columns decked out with wreaths and red ribbons. Their numbers have swelled since last year’s holidays, congregants say, a sign of improving times in the village surrounded by olive groves, one of a few Christian enclaves in Idlib province. For years during Syria’s nearly 14-year civil war, the area was controlled by Islamist rebel groups, while many of the...",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
+      "publishedAt": "2026-12-28T02:00:10.000Z",
+      "summary": "A nine-year-old boy in eastern China who has studied English for only two years has gone viral on social media for acting as an English translator as his parents do business with foreigners. As reported by Zhejiang TV, the boy, nicknamed Yangyang, is a Primary Four student in Yiwu, Zhejiang province. A video clip posted by his mother, Hou, in late November drew significant attention online. It shows Yangyang helping his father, who owns a bicycle repair shop, speak with a foreign customer over...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379376/christmas-mass-syrias-idlib-signals-villages-comeback-after-years-dispossession",
-          "publishedAt": "2026-12-26T03:15:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "bc2fde3d7e0ed9f865947060",
-      "isContinuation": false,
-      "titleZh": "叙利亚伊德利卜的圣诞弥撒标志着该村庄在多年流离失所后的回归",
-      "summaryZh": "叙利亚伊德利卜省阿尔库尼耶村的石砌教堂举行了圣诞弥撒，参与人数较去年显著增加。随着局势改善，这个曾经被伊斯兰叛军控制的基督教聚居区正逐渐恢复往日的生机。",
-      "whyImportant": "该事件反映了叙利亚部分地区在长期内战后的社会生活正在缓慢复苏。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "fabc841839712615",
-      "title": "Malaysia in 2026: how Anwar’s allies turned rivals and put his government to the test",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-      "publishedAt": "2026-12-26T03:00:10.000Z",
-      "summary": "At the start of 2026, Malaysian Prime Minister Anwar Ibrahim was facing questions over his commitment to reform. He ends the year facing a more pressing challenge – keeping his government together. The decision by the Barisan Nasional (BN) coalition to pull its support for Anwar in December capped a year in which his once-unlikely allies became increasingly fierce electoral rivals, while a series of controversies tested the prime minister and his administration’s reformist credentials. Anwar,...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3379318/malaysia-2026-how-anwars-allies-turned-rivals-and-put-his-government-test",
-          "publishedAt": "2026-12-26T03:00:10.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "军事与安全"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b813ccd642a0a4b98a16730a",
-      "isContinuation": false,
-      "titleZh": "2026年的马来西亚：安瓦尔的盟友如何转变为竞争对手并考验其政府",
-      "summaryZh": "马来西亚总理安瓦尔在2026年底面临严峻的执政挑战，国民阵线撤回了对其政府的支持。曾经的盟友转变为激烈的选举竞争对手，加之多项争议事件，使安瓦尔的改革议程受到严重考验。",
-      "whyImportant": "执政联盟的动荡对马来西亚的政治稳定及安瓦尔政府的改革前景构成了直接威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "4b3dec7b24143091",
-      "title": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-      "publishedAt": "2026-12-26T05:00:09.000Z",
-      "summary": "Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China’s diabetes and obesity drug market, with fiercer competition expected among Eli Lilly, Novo Nordisk and leading Chinese drug makers. The rivalry over GLP-1 was set to grow even fiercer next year, said Jialin Zhang, head of China healthcare research at Nomura. GLP-1 receptor agonists are part of an increasingly popular class of medications used for weight management and to treat diabetes. In a recent...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
-          "publishedAt": "2026-12-26T05:00:09.000Z"
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
+          "publishedAt": "2026-12-28T02:00:10.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1418,181 +1860,117 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "金融"
+        "国际组织"
       ],
-      "score": 62,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "bc9e165510f0e229dad5ed18",
+      "fingerprint": "04da686eb56f0cc6f33a4666",
       "isContinuation": false,
-      "titleZh": "报告称2027年全球对中国GLP-1市场的争夺将愈演愈烈",
-      "summaryZh": "全球制药巨头正加大力度争夺中国糖尿病和减肥药物市场，礼来、诺和诺德与中国本土药企之间的竞争预计在明年进一步升级。GLP-1受体激动剂作为体重管理和糖尿病治疗药物，其市场需求正持续增长。",
-      "whyImportant": "中国庞大的医疗市场吸引了全球药企的激烈竞争，将影响未来相关药物的供应与价格格局。",
+      "titleZh": "中国9岁男孩学英语两年，为父母的外国客户当翻译走红网络",
+      "summaryZh": "浙江义乌一名小学四年级学生因在父母的自行车修理店为外国客户提供翻译而走红。视频显示，他仅学习英语两年便能流利沟通。",
+      "whyImportant": "该事件反映了中国家庭对语言教育的重视以及社交媒体对个人成长故事的传播力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9af99f86a32fd64b",
-      "title": "Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday, an 18% increase",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-      "publishedAt": "2026-12-26T04:40:35.000Z",
-      "summary": "The number of visitors to Hong Kong over the first two days of the Christmas holiday has increased by 18 per cent compared with the same period last year, with those from mainland China up by 22 per cent. Immigration statistics reviewed by the South China Morning Post on Saturday also showed that Hongkongers made 1,249,814 outbound trips on December 24 and 25, slightly fewer than the 1,255,367 recorded on those dates in 2025. Hong Kong welcomed 331,637 visitors on Thursday and Friday, marking an...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379381/over-331000-visitors-hong-kong-first-2-days-christmas-holiday-18-increase",
-          "publishedAt": "2026-12-26T04:40:35.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2af8a308765886e8d86c852c",
-      "isContinuation": false,
-      "titleZh": "香港圣诞假期前两天访港旅客超33万人次，增长18%",
-      "summaryZh": "圣诞假期首两日，香港共接待访港旅客331,637人次，较去年同期增长18%，其中内地旅客增长22%。与此同时，香港居民在同期的出境人次略低于去年水平。",
-      "whyImportant": "访港旅客数据的增长显示出香港旅游业在节假日期间的复苏势头。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e83730827ccd2e70",
-      "title": "Palace Museum’s new branch north of Beijing aims to create new cultural and tourist hub",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub",
-      "publishedAt": "2026-12-26T04:00:06.000Z",
-      "summary": "Fresh details of the delayed plans to expand the Palace Museum have been unveiled, with officials saying they hoped to transform the new branch in the north of the city into a cultural and tourism hub. Work on the site in a village in Beijing’s northwestern Haidian district, about 30km (19 miles) from the Forbidden City, began in December 2022 with the goal of making more of the museum’s extensive collection accessible to the public. The campus consists of 12 halls with 33,000 square metres...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3379357/palace-museums-new-branch-north-beijing-aims-create-new-cultural-and-tourist-hub",
-          "publishedAt": "2026-12-26T04:00:06.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点"
-      ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "2d36b047fd59f05ec31df5ee",
-      "isContinuation": false,
-      "titleZh": "故宫博物院北京北部新馆旨在打造文化旅游新中心",
-      "summaryZh": "故宫博物院位于北京海淀区的新馆建设细节披露，该项目旨在通过12个展厅展示更多馆藏文物。新馆距离紫禁城约30公里，预计将成为北京北部重要的文化与旅游枢纽。",
-      "whyImportant": "新馆的建设将扩大故宫文物的展示空间，并促进北京北部地区的文化旅游发展。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "90aff02431b9b9a7",
-      "title": "China warns of global economic chaos over US chip law",
+      "id": "4228a7be445e63de",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-25T14:01:20.000Z",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52.000Z",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T14:01:20.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T23:05:52.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "经济",
-        "军事与安全"
+        "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 56,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fad86e402b042625478a453b",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "d8197edbe56544f9ea682230",
       "isContinuation": false,
-      "titleZh": "中国警告美国芯片法案可能引发全球经济混乱",
-      "summaryZh": "针对美国的芯片法案，中方发出警告称其可能导致全球经济动荡。特朗普此前也承认，该立法可能会引发大规模贸易战甚至更严重的后果。",
-      "whyImportant": "美中在半导体领域的政策博弈加剧，引发了国际社会对全球贸易环境恶化的担忧。",
+      "titleZh": "泽连斯基称赞仅使用乌克兰国产弹道导弹和巡航导弹对俄发动的袭击",
+      "summaryZh": "乌克兰领导人表示，该国已实现年底前将国产弹道导弹投入实战的目标。此次袭击标志着乌克兰在自主武器研发方面取得进展。",
+      "whyImportant": "乌克兰国产导弹的投入使用可能改变战场态势，并提升其军事自主能力。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "f84295e04b3d160f",
-      "title": "Members of ‘drinking club with a running problem’ dash for charity in Hong Kong",
+      "id": "2f718647b194b63a",
+      "title": "ISS astronauts need third spacewalk to finish cooling system repair",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong",
-      "publishedAt": "2026-12-26T02:15:07.000Z",
-      "summary": "Wearing Santa hats and decked out in festive gear, 131 people gathered in Sun Yat Sen Memorial Park in Hong Kong for a charity run earlier this month. The trail of the 37th Santa Hash on December 6 circled around the Central-Sheung Wan-High West area with checkpoints scattered across hiking trails, hills and busy streets. The Santa Hash and other hash club running events distinguish themselves from regular jogging clubs through an unconventional tradition, with members playfully describing...",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+      "publishedAt": "2026-12-27T21:14:30.000Z",
+      "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, Nasa said. A pump on one of the station’s two cooling systems failed on December 21, prompting urgent repairs that have so far required astronauts to spend more than 12 hours outside the space lab. Nasa said a third walk would be required to finish installing the replacement pump module, and would take place no earlier than...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379331/members-drinking-club-running-problem-dash-charity-hong-kong",
-          "publishedAt": "2026-12-26T02:15:07.000Z"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+          "publishedAt": "2026-12-27T21:14:30.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点"
+        "全球焦点",
+        "突发",
+        "科技",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 55,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "87f0a646a6a90513b5de4426",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "6a5ad4142e94cb239c719355",
       "isContinuation": false,
-      "titleZh": "香港“有跑步问题的饮酒俱乐部”成员举行慈善跑",
-      "summaryZh": "131名成员身着节日装束，在香港举行了第37届圣诞慈善跑活动。该俱乐部以独特的传统和非传统的跑步方式闻名，通过此类活动为慈善事业筹集资金。",
-      "whyImportant": "此类民间慈善活动展示了香港社区在节假日期间的活跃度与公益参与热情。",
+      "titleZh": "国际空间站宇航员需进行第三次太空行走以完成冷却系统维修",
+      "summaryZh": "两名宇航员周日进行了第二次太空行走，以修复国际空间站受损的冷却系统。美国国家航空航天局表示，由于更换泵模块的工作尚未完成，仍需进行第三次太空行走。",
+      "whyImportant": "此次维修任务对于保障国际空间站的正常运行和宇航员的安全至关重要。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "50e1ad26ed45185a",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "id": "c432fd0ca6663f7d",
+      "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "publishedAt": "2026-12-26T02:14:08.000Z",
-      "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "publishedAt": "2026-12-27T14:00:56.000Z",
+      "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email, free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outlook is for an uncertain and potentially equally tough 2027. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-          "publishedAt": "2026-12-26T02:14:08.000Z"
+          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+          "publishedAt": "2026-12-27T14:00:56.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1601,107 +1979,39 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "外交"
+        "突发",
+        "经济",
+        "专题·军事、安全与突发事件"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "49490ddd78f5eb2d8f2bc60f",
+      "score": 60,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "突发"
+      ],
+      "fingerprint": "ece1c6140e4d74374ff681e3",
       "isContinuation": false,
-      "titleZh": "伊朗将澳大利亚海军列为恐怖组织以进行政治报复",
-      "summaryZh": "作为对澳大利亚将伊朗伊斯兰革命卫队列为恐怖组织的回应，伊朗政府宣布将澳大利亚皇家海军定性为恐怖组织。伊朗外交部长称此举违反了国际法基本原则，是澳大利亚反伊朗政策的延续。",
-      "whyImportant": "这一外交对抗升级反映了伊朗与西方国家之间日益紧张的政治关系。",
+      "titleZh": "澳大利亚经济今年阴云密布，2027年能否迎来转机？",
+      "summaryZh": "澳大利亚在2026年经历了艰难的经济环境，市场对2027年的前景仍持不确定态度。分析人士正在探讨经济衰退的可能性以及房价的未来走势。",
+      "whyImportant": "澳大利亚的经济走向直接影响该国民众的生活水平及全球市场的相关预期。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e817c0709cea8ed0",
-      "title": "China vet treats lions, bears in ‘real-life Zootopia’ clinic, exposing wildlife vet shortage",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage",
-      "publishedAt": "2026-12-26T02:00:14.000Z",
-      "summary": "A Chinese veterinarian and his animal hospital have gone viral for treating a diverse range of animals, from household pets to lions and bears, highlighting people’s growing attachment to animals in China. Mingyu Animal Hospital, on the outskirts of Shijiazhuang in northern China’s Hebei province, became an online sensation after posting footage of a variety of animals – including lions, capybaras and marmosets – receiving treatment. The hospital earned the nickname “real-life Zootopia”. Its...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379369/china-vet-treats-lions-bears-real-life-zootopia-clinic-exposing-wildlife-vet-shortage",
-          "publishedAt": "2026-12-26T02:00:14.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fd501ead4df2072f49b57daa",
-      "isContinuation": false,
-      "titleZh": "中国兽医在“现实版疯狂动物城”诊所救治狮熊，折射野生动物兽医短缺",
-      "summaryZh": "河北石家庄一家动物医院因救治狮子、水豚等多种动物而在网络走红，被网友称为“现实版疯狂动物城”。该现象反映了中国民众对动物情感联系的增强，同时也暴露了专业野生动物兽医资源的匮乏。",
-      "whyImportant": "该事件凸显了中国在宠物医疗之外，对野生动物专业护理需求与供给之间的矛盾。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1cae1cf2219bcd99",
-      "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-      "publishedAt": "2026-12-26T01:30:11.000Z",
-      "summary": "North Korean leader Kim Jong-un attended the grand ⁠opening of a ⁠ski resort with his family, celebrating what state media said on Saturday was a reminder of the “level of civilised life” he wants to provide for the people. Kim praised the ‌scenic Samjiyon mountain resort near the border with China as an accomplishment of “a high level of qualification”, proving the success of the ruling Workers’ Party’s revolutionary construction policy, KCNA state news agency said. “He hoped that the area will...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-          "publishedAt": "2026-12-26T01:30:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点"
-      ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "a0d848d939ee55713d04a999",
-      "isContinuation": false,
-      "titleZh": "朝鲜金正恩出席滑雪场开业仪式，称其为“文明生活”的标志",
-      "summaryZh": "朝鲜领导人金正恩携家人出席了三池渊滑雪场的开业典礼。官方媒体称该度假村展示了朝鲜劳动党建设政策的成功，并体现了金正恩为民众提供“高水平文明生活”的目标。",
-      "whyImportant": "此举旨在通过展示国家建设成就来强化朝鲜国内的政治宣传与社会愿景。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "15ff652b47f269ed",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "id": "6c783cdc58165c68",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "publishedAt": "2026-12-25T20:18:38.000Z",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "publishedAt": "2026-12-27T20:37:26.000Z",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-          "publishedAt": "2026-12-25T20:18:38.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "publishedAt": "2026-12-27T20:37:26.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1710,18 +2020,106 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
+        "军事与安全",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "missile",
+        "军事"
+      ],
+      "fingerprint": "0a03d21ebf695453ae7055e2",
+      "isContinuation": false,
+      "titleZh": "胡塞武装向也门塔伊兹发射14枚弹道导弹和无人机",
+      "summaryZh": "也门被围困城市塔伊兹的战斗持续升级。当地官员呼吁加强对该地区的保护措施。",
+      "whyImportant": "该地区的军事冲突加剧了人道主义危机，并对当地局势的稳定性构成威胁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "44edcabdf2f337b7",
+      "title": "Vodafone UK says digital business hit in latest cyberattack",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+      "publishedAt": "2026-12-27T17:10:11.000Z",
+      "summary": "British telecommunications company Vodafone said Sunday that some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected. The company said “limited information” about some customers was accessed and that affected users were told by email on Sunday. The incident did not affect communications services, it added. Vodafone merged with Three last year to create Britain’s biggest mobile phone network VodafoneThree with around 28...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+          "publishedAt": "2026-12-27T17:10:11.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 59,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "attack",
         "突发"
       ],
-      "score": 54,
-      "topic": "usa",
-      "topicName": "美国政策与全球影响",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "44e8dac074bf3423adfe1c66",
+      "fingerprint": "e6a7b3261a28838ac79126ba",
       "isContinuation": false,
-      "titleZh": "圣诞停火结束，乌克兰民众担忧袭击重燃",
-      "summaryZh": "在圣诞节期间，乌克兰主要城市经历了由美国斡旋的短暂停火。随着停火期结束，民众对战火重燃感到担忧。",
-      "whyImportant": "短暂的平静结束后，乌克兰局势的不确定性再次引发国际社会对冲突升级的关注。",
+      "titleZh": "沃达丰英国公司称其数字业务遭受网络攻击",
+      "summaryZh": "英国电信公司沃达丰表示，上周其部分数字业务遭到网络攻击，导致少量客户信息泄露。公司强调，此次事件未影响其通信服务，受影响用户已收到通知。",
+      "whyImportant": "此次数据泄露事件凸显了大型电信运营商在网络安全方面面临的持续挑战。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8ae5fcfaad7c3da1",
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "publishedAt": "2026-12-27T15:25:24.000Z",
+      "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland’s incoming taoiseach said he would step up planning for reunification. Simon Harris, the tánaiste (deputy leader) who is to take over as taoiseach in late 2027 under the terms of the coalition deal, has said there is momentum towards unification. He said the Irish cabinet would be presented with new proposals for the “next natural step” towards constitutional change early next year. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+          "publishedAt": "2026-12-27T15:25:24.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "国际组织",
+        "专题·军事、安全与突发事件"
+      ],
+      "score": 58,
+      "topic": "security",
+      "topicName": "军事、安全与突发事件",
+      "topicMatch": true,
+      "topicKeywords": [
+        "war",
+        "军事"
+      ],
+      "fingerprint": "36c6d3cdc64981fda090e277",
+      "isContinuation": false,
+      "titleZh": "英国政府称北爱尔兰多数民众希望脱离联合王国的说法“毫无根据”",
+      "summaryZh": "针对爱尔兰候任总理西蒙·哈里斯关于推动爱尔兰统一的言论，英国政府表示目前没有证据表明北爱尔兰多数民众希望脱离英国。哈里斯此前表示，爱尔兰内阁将于明年初讨论宪法变革的相关提案。",
+      "whyImportant": "这一立场分歧反映了英国与爱尔兰在北爱尔兰政治地位问题上的敏感外交关系。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
