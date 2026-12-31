@@ -1,86 +1,43 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T06:18:38.871Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T06:15:43.604Z",
   "timezone": "Asia/Shanghai",
   "topic": {
-    "slug": "climate-safety",
-    "name": "气候、环境与公共安全",
-    "description": "追踪极端天气、灾害、公共卫生与环境政策",
-    "query": "climate environment disaster public safety health emergency",
+    "slug": "global-governance",
+    "name": "全球治理与外交",
+    "description": "追踪国际组织、峰会、制裁、谈判与地缘关系变化",
+    "query": "diplomacy international relations summit sanctions United Nations",
     "keywords": [
-      "climate",
-      "environment",
-      "wildfire",
-      "flood",
-      "disaster",
-      "health emergency",
-      "气候",
-      "环境",
-      "山火",
-      "洪水",
-      "灾害",
-      "公共安全"
+      "diplomacy",
+      "summit",
+      "sanction",
+      "treaty",
+      "united nations",
+      "外交",
+      "峰会",
+      "制裁",
+      "条约",
+      "联合国"
     ],
-    "accent": "#84cc16"
+    "accent": "#8b5cf6"
   },
-  "overview": "今日专题“气候、环境与公共安全”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
-  "featured": [
+  "overview": "今日专题“全球治理与外交”。共筛选 23 个高价值事件，重点关注中国相关进展、美国相关进展及全球外交、经济与安全动态。",
+  "featured": [],
+  "global": [
     {
-      "id": "496be193bca4b8a5",
-      "title": "Taiwanese F-16 fighters collide during training mission in the US",
+      "id": "9d915cf151f3d357",
+      "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-      "publishedAt": "2026-12-30T05:56:15.000Z",
-      "summary": "Taiwan’s air force confirmed on Wednesday that two of its F-16 Block 20 fighter jets had collided during a training mission in the United States, with all three pilots escaping safely. The accident, involving two Taiwanese pilots and an American instructor, has drawn renewed attention to a low-profile military training programme between Taipei and Washington that has been running for three decades. Taiwan’s Air Force Command said the two fighters – one single-seat and one two-seat aircraft –...",
+      "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+      "publishedAt": "2026-12-31T05:00:23.000Z",
+      "summary": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital banking and payment systems. French Prime Minister Sebastien Lecornu warned on Wednesday that the country was facing a wave of cyberattacks of “unprecedented” scale and intensity, fuelled by AI, as the European Central Bank (ECB) and several governments urged people to keep cash on...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-          "publishedAt": "2026-12-30T05:56:15.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "军事与安全",
-        "公共安全",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 79,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "公共安全"
-      ],
-      "fingerprint": "21186381f840db17429a9f2d",
-      "isContinuation": false,
-      "titleZh": "台湾F-16战机在美国训练期间发生碰撞",
-      "summaryZh": "台湾空军证实，两架F-16 Block 20战机在美国进行训练任务时发生碰撞，三名飞行员均安全逃生。此次事故涉及台美双方人员，引发了外界对双方长期低调军事训练项目的关注。",
-      "whyImportant": "此次事故不仅涉及军事装备损失，还凸显了台美之间持续存在的军事合作关系。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "4bd7ddb8203db449",
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T02:28:36.000Z",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T02:28:36.000Z"
+          "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+          "publishedAt": "2026-12-31T05:00:23.000Z"
         }
       ],
       "sourceCount": 1,
@@ -89,41 +46,188 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "环境",
-        "专题·气候、环境与公共安全"
+        "突发",
+        "金融",
+        "军事与安全",
+        "科技"
       ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "flood",
-        "环境"
-      ],
-      "fingerprint": "d6b7669942ac54d6ec8490dc",
+      "score": 70,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "169f89796c01500f40c8ef2d",
       "isContinuation": false,
-      "titleZh": "美国东北部遭风暴袭击致4人死亡，西海岸严阵以待应对恶劣天气",
-      "summaryZh": "美国东北部地区在经历上周的强风暴后，再次遭受恶劣天气袭击，导致大面积停电和道路积水。目前该地区已有4人因风暴死亡，西海岸也正为即将到来的恶劣天气做准备。",
-      "whyImportant": "极端天气对美国多地基础设施造成严重破坏，并对公共安全构成直接威胁。",
+      "titleZh": "现金再次为王？人工智能网络攻击赋予实体货币新生命",
+      "summaryZh": "随着人工智能驱动的网络攻击威胁到数字银行和支付系统的稳定性，全球正重新审视实体货币的价值。法国总理勒科尔努警告称该国正面临前所未有的AI网络攻击，欧洲央行及多国政府已建议民众储备现金。",
+      "whyImportant": "数字支付系统的脆弱性促使各国重新评估现金在应对大规模网络安全威胁时的避险作用。",
       "summaryMode": "ai",
       "translationStatus": "translated"
-    }
-  ],
-  "global": [
+    },
     {
-      "id": "f9dcf87838179074",
-      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+      "id": "d9a5cbfd126a3341",
+      "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+      "publishedAt": "2026-12-31T06:00:42.000Z",
+      "summary": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation “They broke out all the windows and the door, and then they started coming inside our house,” Ladislav Jakab said. “I had to leave it the moment it was attacked.” Jakab lived with his wife and daughter in the Shankill area of Belfast, until violence arrived on his doorstep on 9 June. “We ran upstairs, all of us and the dog, holding the door closed together in our bedroom,” Jakab said. “The masked people started coming downstairs into our house and wrecking the place. Breaking everything in the living room, all our furniture, our TV, everything smashed up and broken. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+          "publishedAt": "2026-12-31T06:00:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "国际组织"
+      ],
+      "score": 67,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "545c4e1c25ce71aed8375d70",
+      "isContinuation": false,
+      "titleZh": "“一切都被砸毁了”：贝尔法斯特六月种族主义袭击后的惨状",
+      "summaryZh": "在六月份贝尔法斯特发生的种族主义暴力事件中，许多家庭被迫逃离家园，至今仍居住在临时住所。受害者描述了蒙面暴徒闯入家中进行破坏和洗劫的恐怖经历。",
+      "whyImportant": "此事件凸显了北爱尔兰地区持续存在的种族紧张局势及其对移民家庭造成的深远心理与生活创伤。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b8ecd74e19489040",
+      "title": "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
+      "publishedAt": "2026-12-31T06:04:46.000Z",
+      "summary": "Three Hongkongers, including a four-year-old girl, have died and another has been seriously injured after a car crash in Japan. State news agency Xinhua on Thursday, citing the Chinese consulate in Niigata, said that four tourists from Hong Kong were involved in a traffic accident in the coastal Japanese city at around 9pm the previous day. Three of the Hongkongers died in the accident, while one was seriously injured and hospitalised, the news agency reported. Japanese media outlets reported...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
+          "publishedAt": "2026-12-31T06:04:46.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "公共安全"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3ec404af5bab70ef701ddac3",
+      "isContinuation": false,
+      "titleZh": "日本新潟发生三车相撞事故，3名香港人（含一名4岁女童）遇难",
+      "summaryZh": "三名香港游客在日本新潟市的一起三车相撞事故中不幸身亡，另有一人受重伤送医。中国驻新潟总领馆已确认该事故涉及四名香港游客。",
+      "whyImportant": "这起严重的交通事故引发了对海外旅游安全及领事保护工作的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7d679721b22e1ff3",
+      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-      "publishedAt": "2026-12-30T04:59:25.000Z",
-      "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+      "publishedAt": "2026-12-31T06:01:34.000Z",
+      "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-          "publishedAt": "2026-12-30T04:59:25.000Z"
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "publishedAt": "2026-12-31T06:01:34.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "58c60618f99034ef7d0798a2",
+      "isContinuation": false,
+      "titleZh": "兰多·诺里斯及奥运冠军入选英国新年授勋名单",
+      "summaryZh": "凭借在2025年赢得首个F1世界冠军，兰多·诺里斯因对赛车运动和慈善事业的贡献被授予大英帝国员佐勋章（MBE）。",
+      "whyImportant": "该授勋表彰了运动员在体育竞技及社会公益方面的杰出成就。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0fb72f6876146f91",
+      "title": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+      "publishedAt": "2026-12-31T06:00:14.000Z",
+      "summary": "China has debuted an amphibious “tank killer” featuring a 12-tube missile launcher, as the People’s Liberation Army accelerates its push for the heavy firepower needed for a potential Taiwan Strait assault. The new vehicle can be seen speeding across the water, alongside a fleet of other amphibious vehicles, in a video released by the PLA Eastern Theatre Command on Wednesday of an exercise involving Type 072A tank landing ships. The vehicle, which appears to be built on a Type 05 tracked...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+          "publishedAt": "2026-12-31T06:00:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "c0a88dcbe62128eca2696b8b",
+      "isContinuation": false,
+      "titleZh": "解放军在对台登陆演习视频中展示配备导弹的“坦克杀手”",
+      "summaryZh": "中国人民解放军东部战区发布演习视频，展示了一款配备12管导弹发射器的新型两栖“坦克杀手”车辆。该装备旨在提升部队在潜在台海冲突中的重火力打击能力。",
+      "whyImportant": "新型两栖作战装备的亮相反映了中国军队在两栖登陆作战能力上的持续升级。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d82ed01335235d03",
+      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "publishedAt": "2026-12-31T00:40:46.000Z",
+      "summary": "Sudanese army source says there are indications Al Jazeera team was deliberately targeted in drone attack on hotel.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "publishedAt": "2026-12-31T00:40:46.000Z"
         }
       ],
       "sourceCount": 1,
@@ -135,33 +239,33 @@
         "突发",
         "军事与安全"
       ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "4386b251624304bf13f65d4c",
+      "fingerprint": "5d120f46861ae298a667809d",
       "isContinuation": false,
-      "titleZh": "韩国情报机构称朝鲜2026年窃取了创纪录的70亿美元加密货币",
-      "summaryZh": "这笔创纪录的金额包括10月份针对币安的盗窃案。韩国情报机构警告称，明年可能会出现更多由人工智能驱动的攻击。",
-      "whyImportant": "此事件凸显了朝鲜利用网络犯罪规避制裁的威胁日益严重，并对全球加密货币安全构成挑战。",
+      "titleZh": "半岛电视台摄影师埃尔塔耶布·哈桑在苏丹遭无人机袭击身亡",
+      "summaryZh": "苏丹军队消息人士称，有迹象表明半岛电视台的团队在针对酒店的无人机袭击中遭到蓄意针对。该事件导致摄影师埃尔塔耶布·哈桑不幸遇难。",
+      "whyImportant": "针对媒体人员的袭击引发了国际社会对战区新闻工作者安全保障的严重关切。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "3ca9187e2eb9d37f",
-      "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+      "id": "60681a4a72ba6520",
+      "title": "AI in 2027: What experts and investment banks predict",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-      "publishedAt": "2026-12-30T05:31:31.000Z",
-      "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+      "publishedAt": "2026-12-31T05:52:50.000Z",
+      "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
       "language": "",
       "region": "middle-east",
       "crossSources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-          "publishedAt": "2026-12-30T05:31:31.000Z"
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+          "publishedAt": "2026-12-31T05:52:50.000Z"
         }
       ],
       "sourceCount": 1,
@@ -170,73 +274,75 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "经济",
-        "军事与安全"
+        "金融",
+        "军事与安全",
+        "科技"
       ],
       "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "28ba85bdbb899682af27c10d",
+      "fingerprint": "2adcdda743cd1ef8ff49c5d1",
       "isContinuation": false,
-      "titleZh": "据报道，安东尼·戴维斯在奇才队的大交易中转会至勇士队",
-      "summaryZh": "33岁的奇才队球星戴维斯曾五次入选NBA最佳阵容，是联盟中最具统治力的大个子球员之一。目前有报道称他将通过重磅交易加盟勇士队。",
-      "whyImportant": "这一潜在的球员变动将显著改变NBA的竞争格局，并对勇士队的夺冠前景产生重大影响。",
+      "titleZh": "2027年的AI：专家与投资银行的预测",
+      "summaryZh": "预计2027年人工智能领域的投入将持续激增。随着AI代理在工作中的普及，相关安全威胁也将随之扩大。",
+      "whyImportant": "AI技术的快速演进与应用普及将对全球经济结构及网络安全格局产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "5d664384ba4dd995",
-      "title": "Hong Kong’s fine for ex-HKMA chief’s fintech start-up thwarts firm’s stablecoin ambitions",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions",
-      "publishedAt": "2026-12-30T05:00:07.000Z",
-      "summary": "The Hong Kong Monetary Authority (HKMA) has fined RD Wallet Technologies, a fintech start-up founded by the regulator’s former chief executive Norman Chan Tak-lam, underscoring the high compliance bar facing the city’s digital asset firms. The HKMA said on Monday that it had ordered RD Wallet to pay HK$1.4 million (US$178,550) in fines following an investigation into the firm’s anti-money-laundering and counterterrorist financing conduct. From November 2023 to March 2025, the company failed to...",
+      "id": "be472458df72201f",
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "publishedAt": "2026-12-31T05:00:40.000Z",
+      "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism towards its rulers. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions",
-          "publishedAt": "2026-12-30T05:00:07.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+          "publishedAt": "2026-12-31T05:00:40.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
+      "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "军事与安全"
+        "全球焦点",
+        "军事与安全",
+        "能源"
       ],
       "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "1a49ff88e56a1ce693764d2b",
+      "fingerprint": "db33b2129f2523742b1db066",
       "isContinuation": false,
-      "titleZh": "香港金管局对前总裁创办的金融科技初创公司罚款，阻碍其稳定币雄心",
-      "summaryZh": "香港金管局因反洗钱和反恐融资合规问题，对陈德霖创办的RD Wallet Technologies处以140万港元罚款。此举凸显了香港对数字资产公司严格的合规要求。",
-      "whyImportant": "该处罚表明香港监管机构在推动金融科技发展的同时，对合规性保持零容忍态度，这对行业参与者具有警示意义。",
+      "titleZh": "美伊紧张关系的“51年”：特朗普的时间线为何发生变化？",
+      "summaryZh": "特朗普将美伊敌对关系的起点追溯至伊斯兰革命之前，这一时间线的调整可能反映了他对伊朗政策的深层态度。分析认为，石油利益在其中扮演了重要角色。",
+      "whyImportant": "对美伊历史冲突起点的不同解读，揭示了特朗普政府处理伊朗问题时可能采取的强硬立场与战略逻辑。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "45a8e7c7108b770a",
-      "title": "New consortium awarded 10-year contract to run Hong Kong’s Kai Tak Cruise Terminal",
+      "id": "ec74631e1b85b0d3",
+      "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-      "publishedAt": "2026-12-30T04:45:00.000Z",
-      "summary": "Hong Kong has awarded a 10-year contract to operate Kai Tak Cruise Terminal to a joint venture formed by a global port giant and a maritime heavyweight, and tasked the consortium to meet stricter new performance targets when it takes over in 2028. The new operator, Hong Kong Cruise Terminal Management Company Limited, will be required to pay the government a fixed monthly rent of about HK$417,000 (US$53,200) and a variable rent calculated at 8 per cent of its annual gross receipts, and fulfil...",
+      "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+      "publishedAt": "2026-12-31T03:00:15.000Z",
+      "summary": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production. The December 22-23 event was hosted by the People’s Liberation Army National University of Defence Technology (NUDT) in the central city of Changsha, where it is based. Its aim was to bring researchers and manufacturers together on a more permanent basis, with...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-          "publishedAt": "2026-12-30T04:45:00.000Z"
+          "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+          "publishedAt": "2026-12-31T03:00:15.000Z"
         }
       ],
       "sourceCount": 1,
@@ -248,264 +354,77 @@
         "军事与安全",
         "科技"
       ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "bd3c2089edcc0a88ed586b40",
+      "fingerprint": "fd8751a2fc4566aff2d9b237",
       "isContinuation": false,
-      "titleZh": "新财团获得香港启德邮轮码头10年运营合同",
-      "summaryZh": "香港政府将启德邮轮码头的10年运营权授予了一家由全球港口巨头和海事企业组成的合资公司。新运营商需在2028年接手后满足更严格的绩效目标，并支付固定租金及分成。",
-      "whyImportant": "此举旨在提升香港邮轮旅游业的运营效率和服务水平，以巩固其作为区域邮轮枢纽的地位。",
+      "titleZh": "中国是世界工厂，能否将更多工业实力转化为军事用途？",
+      "summaryZh": "中国国防科技大学近期举办会议，展示了百余项创新成果，旨在推动军事科研成果的转化与生产。此次活动旨在建立研究人员与制造商之间的长期合作机制，以响应北京方面加强军民融合的号召。",
+      "whyImportant": "此举反映了中国致力于提升国防工业自主创新能力，并加速军事技术向实际生产力的转化。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "1ec3d9a0e330b5e5",
-      "title": "Kowloon Tong station reopens after bomb squad finds only power banks in luggage",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-      "publishedAt": "2026-12-30T04:35:38.000Z",
-      "summary": "Hong Kong’s Kowloon Tong MTR station has fully reopened after bomb disposal officers confirmed that a suspicious piece of luggage found in the concourse contained only two power banks. According to a police source, a member of the public spotted the unattended item near Exit D at about 11.30am on Wednesday and alerted authorities. The MTR Corporation temporarily closed Exits A1, A2 and E during the police operation and urged commuters to use other exits. Officers from the police Explosive...",
+      "id": "1497b9879a6f124e",
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "publishedAt": "2026-12-31T02:27:02.000Z",
+      "summary": "A Brazilian Supreme Court justice on Wednesday rejected a request to reduce former president Jair Bolsonaro’s 27-year sentence for plotting a coup, despite the approval of a law designed to reduce such punishments. “Because the legal requirements have not been met, I am upholding the sentence imposed on Jair Messias Bolsonaro in full,” Justice Alexandre de Moraes wrote in a ruling seen by Agence France-Presse. The far-right former leader, who served as president from 2019 to 2022, was convicted...",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-          "publishedAt": "2026-12-30T04:35:38.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ea6fb1c4b2002aa7d008eb42",
-      "isContinuation": false,
-      "titleZh": "九龙塘站重开，炸弹处理组确认行李中仅为充电宝",
-      "summaryZh": "香港九龙塘地铁站因发现可疑行李曾部分关闭，炸弹处理专家到场调查后确认行李内仅有两个充电宝。目前车站已恢复正常运营。",
-      "whyImportant": "此次事件反映了香港公共交通系统在面对潜在安全威胁时的高效响应机制，同时也提醒公众注意遗留物品可能引发的社会恐慌。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b0dde9ca6daa3565",
-      "title": "Russia fires missiles on Ukrainian capital hours before New Year truce",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-      "publishedAt": "2026-12-29T16:51:25.000Z",
-      "summary": "Blasts rang out over the Ukrainian capital on Wednesday morning from a Russian missile attack, hours after President Volodymyr Zelensky warned Russia was planning a massive strike ahead of a New Year truce. There were at least four loud explosions shortly after midnight, minutes after the air force said ballistic missiles were incoming and air raid sirens blared out, Agence France-Presse said. Kyiv Mayor Vitali Klitschko said hits had been recorded at two sites on the eastern bank of the Dnipro...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:27:02.000Z"
+        },
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-          "publishedAt": "2026-12-29T16:51:25.000Z"
+          "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
+          "publishedAt": "2026-12-30T23:30:00.000Z"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "isChina": false,
       "isUsa": false,
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "金融",
-        "军事与安全"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "24ac0375a5743627242365e9",
-      "isContinuation": false,
-      "titleZh": "俄罗斯在新年停火前夕向乌克兰首都发射导弹",
-      "summaryZh": "在乌克兰总统泽连斯基警告俄罗斯可能发动大规模袭击后，基辅周三凌晨遭到导弹袭击。爆炸发生在第聂伯河东岸的两个地点，目前伤亡情况尚在评估中。",
-      "whyImportant": "此次袭击进一步加剧了俄乌冲突的紧张局势，并使新年期间实现停火的可能性变得更加渺茫。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "441682ef7fd1540a",
-      "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
-      "publishedAt": "2026-12-30T03:20:08.000Z",
-      "summary": "Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing. 1. Tung Chee-hwa’s rise to first Hong Kong chief executive and elder statesman A shipping tycoon who was thrust onto the international stage as Hong Kong’s first chief executive and went on to become an elder statesman and consummate diplomat, Tung Chee-hwa died aged 89 and will be remembered as a defining figure of the city’s modern history. 2. Zhu...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
-          "publishedAt": "2026-12-30T03:20:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
         "国际组织"
       ],
       "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "e044d9c02b331ed0b81410b6",
+      "fingerprint": "6bc04737eb32318d6d117350",
       "isContinuation": false,
-      "titleZh": "从董建华到朱镕基：香港与中国内地失去重要人物的一年",
-      "summaryZh": "回顾今年去世的重量级人物，包括香港首任行政长官董建华和前中国国务院总理朱镕基。他们分别在香港现代史和中国经济改革中留下了深远影响。",
-      "whyImportant": "这些历史性人物的离世标志着一个时代的结束，引发了社会对他们政治遗产和历史贡献的广泛回顾与缅怀。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "c788d1c4bcf09e6f",
-      "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-      "publishedAt": "2026-12-30T03:00:16.000Z",
-      "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hybrid cars would receive a subsidy equivalent to 12 per cent of the vehicle’s price, capped at 20,000 yuan. The move marks an extension of...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-          "publishedAt": "2026-12-30T03:00:16.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "a5785f4eaff83cdf452731cc",
-      "isContinuation": false,
-      "titleZh": "中国为首次购买电动汽车的消费者提供12%补贴，以提振疲软的汽车市场",
-      "summaryZh": "中国政府宣布为首次购买纯电动及插电式混合动力汽车的消费者提供车价12%的补贴，上限为2万元人民币。此举旨在刺激低迷的汽车消费市场。",
-      "whyImportant": "该政策通过直接经济激励，有望在短期内提振国内新能源汽车销量，并推动绿色交通转型。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e89ecc56f5d7db85",
-      "title": "突发 ， 美军两架F - 16战机在机场发生碰撞 ； 中方 ： 敦促美方立即停止对古巴的军事行动 ； 普京 ： 坚定支持古巴 ； 京东启动 涅槃计划 丨每经早参",
-      "source": "nbd.com.cn",
-      "url": "https://www.nbd.com.cn/articles/2026-12-30/4690972.html",
-      "publishedAt": "2026-12-29T23:45:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
-      "crossSources": [
-        {
-          "source": "nbd.com.cn",
-          "url": "https://www.nbd.com.cn/articles/2026-12-30/4690972.html",
-          "publishedAt": "2026-12-29T23:45:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 59,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "a74d1ea4163a2eca018f1521",
-      "isContinuation": false,
-      "titleZh": "突发：美军两架F-16战机在机场发生碰撞；中方敦促美方立即停止对古巴的军事行动；普京表示坚定支持古巴；京东启动“涅槃计划”",
-      "summaryZh": "美军两架F-16战机在机场发生碰撞事故。中国外交部敦促美方立即停止对古巴的军事行动，俄罗斯总统普京对此表示坚定支持古巴。",
-      "whyImportant": "此事件涉及美军装备事故及古巴局势引发的国际外交博弈，对地缘政治稳定具有重要影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "4bd7ddb8203db449",
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T02:28:36.000Z",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T02:28:36.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "环境",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "flood",
-        "环境"
-      ],
-      "fingerprint": "d6b7669942ac54d6ec8490dc",
-      "isContinuation": false,
-      "titleZh": "美国东北部遭风暴袭击致4人死亡，西海岸严阵以待应对恶劣天气",
-      "summaryZh": "美国东北部地区在经历上周的强风暴后，再次遭受恶劣天气袭击，导致大面积停电和道路积水。目前该地区已有4人因风暴死亡，西海岸也正为即将到来的恶劣天气做准备。",
-      "whyImportant": "极端天气对美国多地基础设施造成严重破坏，并对公共安全构成直接威胁。",
+      "titleZh": "巴西最高法院法官驳回博索纳罗的减刑请求",
+      "summaryZh": "尽管巴西出台了旨在减轻刑罚的新法律，但最高法院法官亚历山大·德·莫赖斯仍驳回了前总统博索纳罗对其政变阴谋罪27年刑期的减刑请求。法官表示，由于未满足法律要求，博索纳罗的判决将维持原判。",
+      "whyImportant": "该裁决显示了巴西司法机构在处理前领导人政变指控时保持了严厉立场，未受政治环境变化的影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "china": [
     {
-      "id": "24568c74bdcf98ce",
-      "title": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
-      "publishedAt": "2026-12-30T02:00:08.000Z",
-      "summary": "The US air strikes on Cuba may not affect China directly but they do have implications for Beijing in defence, economic security and diplomacy, according to observers. The attack on a military facility and naval shipyard in Havana’s port on Monday was the third major American intervention this year. In January, the US mounted a raid in Caracas, capturing Venezuelan leader Nicolas Maduro, and in late February, American forces joined the Israeli military in strikes on Iran, killing supreme leader...",
+      "id": "4cde75a1bd592a13",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T05:26:06.000Z",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
-          "publishedAt": "2026-12-30T02:00:08.000Z"
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T05:26:06.000Z"
         }
       ],
       "sourceCount": 1,
@@ -515,119 +434,36 @@
       "tags": [
         "中国重点",
         "美国重点",
-        "突发",
-        "外交",
-        "经济",
-        "军事与安全",
-        "持续关注"
+        "金融",
+        "军事与安全"
       ],
-      "score": 83,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 74,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "b3e19d191d9cdcbfd16ab0ee",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "古巴、伊朗与委内瑞拉：美国的三次袭击及其对中国的影响",
-      "summaryZh": "观察人士指出，美国近期对古巴的空袭虽未直接影响中国，但在国防、经济安全和外交层面具有深远意义。这是美国今年继委内瑞拉和伊朗行动后的第三次重大军事干预。",
-      "whyImportant": "美国频繁的军事干预行动引发了国际社会对全球地缘政治格局及中国外部安全环境的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "496be193bca4b8a5",
-      "title": "Taiwanese F-16 fighters collide during training mission in the US",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-      "publishedAt": "2026-12-30T05:56:15.000Z",
-      "summary": "Taiwan’s air force confirmed on Wednesday that two of its F-16 Block 20 fighter jets had collided during a training mission in the United States, with all three pilots escaping safely. The accident, involving two Taiwanese pilots and an American instructor, has drawn renewed attention to a low-profile military training programme between Taipei and Washington that has been running for three decades. Taiwan’s Air Force Command said the two fighters – one single-seat and one two-seat aircraft –...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-          "publishedAt": "2026-12-30T05:56:15.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "军事与安全",
-        "公共安全",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 79,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "公共安全"
-      ],
-      "fingerprint": "21186381f840db17429a9f2d",
+      "fingerprint": "a1124ef7672f72a2f347b2a2",
       "isContinuation": false,
-      "titleZh": "台湾F-16战机在美国训练期间发生碰撞",
-      "summaryZh": "台湾空军证实，两架F-16 Block 20战机在美国进行训练任务时发生碰撞，三名飞行员均安全逃生。此次事故涉及台美双方人员，引发了外界对双方长期低调军事训练项目的关注。",
-      "whyImportant": "此次事故不仅涉及军事装备损失，还凸显了台美之间持续存在的军事合作关系。",
+      "titleZh": "特朗普签署法案禁止中国汽车进入美国市场",
+      "summaryZh": "出于对国家安全和就业问题的担忧，华盛顿采取了数十年来汽车行业最重大的行动之一。该措施旨在限制中国汽车进入美国市场。",
+      "whyImportant": "此举标志着美中贸易摩擦在汽车制造业领域的进一步升级，将对全球汽车供应链产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ea69fb5ef2c3bb9b",
-      "title": "Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
-      "publishedAt": "2026-12-30T06:00:08.000Z",
-      "summary": "Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue into next year. It marks a contrasting scene to the booming initial public offering (IPO) market, which is set to be the world’s second largest in terms of fundraising size, and also casts a long shadow on mainland Chinese firms as they attempt to get floated in...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
-          "publishedAt": "2026-12-30T06:00:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fe9f610c334e2dd1a1b86e6a",
-      "isContinuation": false,
-      "titleZh": "香港强制退市数量创三年新高，监管力度持续加强",
-      "summaryZh": "随着监管机构加强执法并提高复牌门槛，香港市场的强制退市数量预计将创下三年来的最高水平。尽管IPO市场表现强劲，但退市潮和长期停牌现象仍对内地企业赴港上市产生负面影响。",
-      "whyImportant": "香港资本市场监管趋严，对上市公司的合规性要求提高，影响了市场生态及企业融资环境。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "34ad576b12cd8d20",
-      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "id": "3261b27178f81151",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
       "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-      "publishedAt": "2026-12-30T05:40:44.000Z",
-      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "publishedAt": "2026-12-31T05:00:43.000Z",
+      "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-          "publishedAt": "2026-12-30T05:40:44.000Z"
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "publishedAt": "2026-12-31T05:00:43.000Z"
         }
       ],
       "sourceCount": 1,
@@ -636,36 +472,74 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "科技",
-        "国际组织"
+        "突发",
+        "军事与安全"
       ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 72,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "e349dfa71e8094e85f5daf43",
+      "fingerprint": "b909be999356bc1db51576c6",
       "isContinuation": false,
-      "titleZh": "《沙丘3》尽管因服装设计师提及达赖喇嘛引发争议，仍获准在中国上映",
-      "summaryZh": "此前因服装设计师将片中服装灵感归功于达赖喇嘛而引发争议，导致中国首映礼被取消。官方通知显示，《沙丘3》将于周四起在中国正常上映。",
-      "whyImportant": "该事件反映了跨国文化产品在进入中国市场时，因涉及敏感政治议题而面临的审查与舆论挑战。",
+      "titleZh": "专家称中国发动机正为俄罗斯新一代无人机提供动力",
+      "summaryZh": "专家指出，在乌克兰战场上造成严重破坏的新型喷气式无人机，大多采用了中国制造的发动机。这些无人机飞行速度极快，使得乌克兰的防空系统难以进行有效拦截。",
+      "whyImportant": "这一发现引发了关于中国双用途技术在俄乌冲突中被广泛应用的国际关注与争议。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "ce60bb3959ceec7f",
-      "title": "Spanish tennis pro Cristina Bucsa moves to Hong Kong under talent scheme",
+      "id": "dfae56851528bb13",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "publishedAt": "2026-12-31T05:15:51.000Z",
+      "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White House official told Reuters. The legislation bans the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea, but its focus has been China. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "publishedAt": "2026-12-31T05:15:51.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "军事与安全"
+      ],
+      "score": 68,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "47aaa5de59c3ac09240f697f",
+      "isContinuation": false,
+      "titleZh": "特朗普签署法案，禁止中国汽车在美国销售至至少2042年",
+      "summaryZh": "特朗普签署法案，禁止进口、制造和销售与中国、俄罗斯、伊朗或朝鲜有关的车辆及相关软硬件，重点针对中国。此举是在立法者对国家安全和就业表示担忧后实施的。",
+      "whyImportant": "该法案通过长期的禁令，旨在彻底重塑美国汽车市场格局，并进一步强化对特定国家的技术封锁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dbb9df9cf27a0168",
+      "title": "Why Malaysia wants a ‘strict teacher’ video looping on its US$18 billion railway",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme",
-      "publishedAt": "2026-12-30T05:32:05.000Z",
-      "summary": "Spanish tennis player Cristina Bucsa has become the latest athlete to move to Hong Kong under a local talent immigration scheme. According to a video posted on the Immigration Department’s Instagram page on Wednesday, Bucsa has settled in Hong Kong under the Quality Migrant Admission Scheme – an immigration pathway for individuals with good qualities, exceptional talent and outstanding achievements. “I fell in love with the city. The people here welcome me with open arms, making me feel warm and...",
+      "url": "https://www.scmp.com/week-asia/people/article/3379907/why-malaysia-wants-strict-teacher-video-looping-its-us18-billion-railway",
+      "publishedAt": "2026-12-31T05:59:38.000Z",
+      "summary": "Malaysia’s transport minister has proposed airline-style etiquette briefings on the country’s new China-backed railway after one passenger was caught smoking in a toilet and another allegedly took a bath in one. Transport Minister Anthony Loke posted on social media on Tuesday to praise an East Coast Rail Link (ECRL) attendant whose no-nonsense passenger briefing had gone viral. “Well done to the ECRL attendant for taking the initiative!” Loke wrote. “As soon as I saw this video, an idea came to...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme",
-          "publishedAt": "2026-12-30T05:32:05.000Z"
+          "url": "https://www.scmp.com/week-asia/people/article/3379907/why-malaysia-wants-strict-teacher-video-looping-its-us18-billion-railway",
+          "publishedAt": "2026-12-31T05:59:38.000Z"
         }
       ],
       "sourceCount": 1,
@@ -674,37 +548,75 @@
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全"
+        "能源",
+        "国际组织"
       ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 67,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "8e1245a325ab11f19bef7067",
+      "fingerprint": "783f3880d372e55d911d666d",
       "isContinuation": false,
-      "titleZh": "西班牙网球选手克里斯蒂娜·布克沙通过人才计划移居香港",
-      "summaryZh": "西班牙网球运动员克里斯蒂娜·布克沙通过“优秀人才入境计划”移居香港。她表示对这座城市充满好感，并对香港民众的热情欢迎感到温暖。",
-      "whyImportant": "此举体现了香港通过人才引进政策吸引国际体育及专业人才的努力。",
+      "titleZh": "马来西亚为何希望在价值180亿美元的铁路上循环播放“严厉教师”视频？",
+      "summaryZh": "针对中国支持的东海岸铁路（ECRL）上出现的乘客不文明行为，马来西亚交通部长提议引入类似航空公司的礼仪简报。部长对一名因严厉教导乘客而走红的乘务员表示赞赏，并计划推广此类管理模式。",
+      "whyImportant": "此举反映了马来西亚在运营大型基础设施项目时，试图通过加强管理来提升公共服务质量和乘客文明素质。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "36342a12f1a753d3",
+      "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+      "publishedAt": "2026-12-31T05:07:34.000Z",
+      "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+          "publishedAt": "2026-12-31T05:07:34.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点"
+      ],
+      "score": 63,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "d1c5ce70c25e79fdd10e2f84",
+      "isContinuation": false,
+      "titleZh": "深度解析美国退出联合国教科文组织及7.57亿美元欠款问题",
+      "summaryZh": "华盛顿在重新加入联合国教科文组织仅三年后再次选择退出，此前加入的部分原因是为了抗衡中国的影响力。此次退出伴随着高达7.57亿美元的未缴会费问题。",
+      "whyImportant": "美国的再次退出削弱了其在国际文化与教育组织中的话语权，并引发了关于多边主义机构资金稳定性的讨论。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "usa": [
     {
-      "id": "95042046780d048a",
-      "title": "Cuba’s power players: who’s who on the communist-run island",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-      "publishedAt": "2026-12-30T05:35:09.000Z",
-      "summary": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounting economic pressure. On Tuesday, US President Donald Trump claimed “extremely good talks” between Secretary of State Marco Rubio and unnamed figures in Havana – a contact The New York Times reported involved Raul Guillermo Rodriguez Castro, grandson of former leader Raul Castro. “Secretary Rubio...",
+      "id": "c48be65b5e37df2a",
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "publishedAt": "2026-12-31T04:49:39.000Z",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-          "publishedAt": "2026-12-30T05:35:09.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "publishedAt": "2026-12-31T04:49:39.000Z"
         }
       ],
       "sourceCount": 1,
@@ -713,88 +625,111 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "经济",
+        "突发",
         "军事与安全",
         "国际组织"
       ],
-      "score": 70,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 77,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "8b0374d25cdee42545f0b69a",
+      "fingerprint": "5db5c560ff54f5bf6adcf1ea",
       "isContinuation": false,
-      "titleZh": "古巴的权力博弈：谁在统治这个共产主义岛国",
-      "summaryZh": "美国对古巴军事设施的打击标志着华盛顿对古巴施压的升级，古巴领导层誓言捍卫国家。据报道，美方已与古巴高层进行接触，试图在经济压力下寻求对话。",
-      "whyImportant": "美古关系的紧张升级及背后的权力运作，对加勒比地区的政治稳定具有重要影响。",
+      "titleZh": "古巴总统誓言永不投降，美国敦促在古美国人考虑撤离",
+      "summaryZh": "古巴总统迪亚斯-卡内尔谴责美国的空袭行动，并誓言古巴绝不会向美国“下跪”。与此同时，美国驻古巴大使馆建议其公民考虑撤离该国。",
+      "whyImportant": "美古紧张局势的加剧增加了地区不稳定性，并可能导致两国间外交关系的进一步恶化。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "a5d18c1241e2c05b",
-      "title": "从1200支雪茄开始 ， 看美国古巴百年恩怨 - 环球新闻",
-      "source": "news.fjsen.com",
-      "url": "http://news.fjsen.com/2026-12/30/content_32307711.htm",
-      "publishedAt": "2026-12-30T03:00:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
+      "id": "88449e7b4e2228a7",
+      "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "publishedAt": "2026-12-31T02:39:01.000Z",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper is being imported into the United States in […] The post Further Strengthening Actions Taken to Adjust Imports of Copper into the United States appeared first on The White House.",
+      "language": "",
+      "region": "usa",
       "crossSources": [
         {
-          "source": "news.fjsen.com",
-          "url": "http://news.fjsen.com/2026-12/30/content_32307711.htm",
-          "publishedAt": "2026-12-30T03:00:00.000Z"
-        },
-        {
-          "source": "news.cn",
-          "url": "https://www.news.cn/20261229/8c3cc85347a644e9b79bc1bbe94e869e/c.html",
-          "publishedAt": "2026-12-30T01:00:00.000Z"
-        },
-        {
-          "source": "baijiahao.baidu.com",
-          "url": "https://baijiahao.baidu.com/s?id=1885952025959277556",
-          "publishedAt": "2026-12-29T23:45:00.000Z"
-        },
-        {
-          "source": "finance.sina.com.cn",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqq9463131.shtml",
-          "publishedAt": "2026-12-29T23:30:00.000Z"
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "publishedAt": "2026-12-31T02:39:01.000Z"
         }
       ],
-      "sourceCount": 4,
+      "sourceCount": 1,
       "isChina": false,
       "isUsa": true,
       "isNoise": false,
       "tags": [
-        "美国重点"
+        "美国重点",
+        "经济"
       ],
-      "score": 67,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "1150d24b4fc1bfd967022080",
+      "fingerprint": "8a87bb81bfc2f134e1088ed8",
       "isContinuation": false,
-      "titleZh": "从1200支雪茄开始，看美国古巴百年恩怨",
-      "summaryZh": "文章回顾了美古两国长达百年的复杂关系。通过历史视角探讨了双方在政治与外交上的长期博弈。",
-      "whyImportant": "该报道旨在通过历史细节分析美古关系的演变背景。",
+      "titleZh": "进一步加强调整美国铜进口的行动",
+      "summaryZh": "美国总统发布公告，根据《1962年贸易扩展法》第232条，进一步加强对进口铜的调整措施。此举旨在应对美国国内铜进口带来的相关问题。",
+      "whyImportant": "该政策可能对全球铜贸易流向及相关工业原材料成本产生直接影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "165a44fae30de152",
-      "title": "32分钟闪击背后 是美国延续百年野心 地缘政治博弈再现 _ 军事频道 _ 中华网",
-      "source": "military.china.com",
-      "url": "https://military.china.com/news/13004177/20261230/50102665.html",
-      "publishedAt": "2026-12-30T05:45:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
+      "id": "a11f6c02bfbf28f5",
+      "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "publishedAt": "2026-12-31T02:36:36.000Z",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of title 3, United States Code, it is hereby ordered: Section 1. […] The post Addressing Threats to the United States Posed by the Situation in Somalia appeared first on The White House.",
+      "language": "",
+      "region": "usa",
       "crossSources": [
         {
-          "source": "military.china.com",
-          "url": "https://military.china.com/news/13004177/20261230/50102665.html",
-          "publishedAt": "2026-12-30T05:45:00.000Z"
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+          "publishedAt": "2026-12-31T02:36:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "经济"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5e0013c8cee314d2170e9fe3",
+      "isContinuation": false,
+      "titleZh": "应对索马里局势对美国构成的威胁",
+      "summaryZh": "美国总统援引《国际紧急经济权力法》及《国家紧急状态法》，针对索马里局势发布行政命令。此举旨在应对该地区局势对美国国家安全构成的潜在威胁。",
+      "whyImportant": "此行政命令标志着美国对索马里采取了更严厉的经济制裁或安全管控措施。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6555709e7b348f1c",
+      "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+      "publishedAt": "2026-12-31T02:15:35.000Z",
+      "summary": "BANNING REMITTANCES TO SOMALIA: Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage of U.S. resources abroad to terrorists. PROTECTING AMERICAN TAXPAYERS AND STOPPING SOMALI TERRORIST […] The post Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+          "publishedAt": "2026-12-31T02:15:35.000Z"
         }
       ],
       "sourceCount": 1,
@@ -806,70 +741,32 @@
         "军事与安全"
       ],
       "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "93ab07f3017bf213db0e8152",
+      "fingerprint": "e49213c635489bc931ef8cf4",
       "isContinuation": false,
-      "titleZh": "32分钟闪击背后：美国延续百年野心，地缘政治博弈再现",
-      "summaryZh": "文章分析了美国对古巴进行军事打击的深层动机。认为此次行动反映了美国在地缘政治中持续的扩张野心。",
-      "whyImportant": "该评论从地缘政治角度解读了近期美古军事冲突的战略意图。",
+      "titleZh": "事实清单：唐纳德·J·特朗普总统通过终止向索马里汇款来保护美国国家安全",
+      "summaryZh": "特朗普总统签署行政令，禁止从美国境内或通过美国向索马里进行资金转账。政府称此举是为了防止美国资源流向恐怖分子，从而保护国家安全。",
+      "whyImportant": "该禁令将切断索马里重要的资金来源，可能对当地经济及人道主义状况产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "f0d232b94cc92e52",
-      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-      "publishedAt": "2026-12-29T20:16:21.000Z",
-      "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of anonymity. “[The strikes] pissed people off. I know I was pissed off,” the member said. “It’s really, really pretty indefensible.” The representative noted that in the new Congress, Democrats will use the power of their committees to pursue specific issues concurrently. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-          "publishedAt": "2026-12-29T20:16:21.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "d75d0189ce66b14f73f6d210",
-      "isContinuation": false,
-      "titleZh": "哈基姆·杰弗里斯及候任民主党人准备就古巴空袭向白宫施压",
-      "summaryZh": "美国对古巴哈瓦那港的军事打击引发了民主党议员的强烈不满。候任众议院议长杰弗里斯及党内成员计划在1月3日接管国会后，利用委员会权力对政府采取强硬回应。",
-      "whyImportant": "此举预示着美国国会与白宫在外交政策上的对立将进一步加剧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "769549d10226a4d0",
-      "title": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
+      "id": "875c452aacf63eb8",
+      "title": "Cuba attack lays bare the unravelling of the American empire",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-      "publishedAt": "2026-12-29T20:20:15.000Z",
-      "summary": "Cuban authorities have detained at least seven opposition figures since the United States bombed a naval shipyard in Havana, human rights organisations reported on Tuesday. The Miami-based NGO Cubalex and Mexico-based Justicia 11J have been documenting the detentions, which include that of prominent dissident Manuel Cuesta, since Monday, the day of the US attack. Authorities have since released two of those detained, the groups said: activists Ienelis Delgado and Mario Alberto Hernandez...",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
+      "publishedAt": "2026-12-30T12:30:11.000Z",
+      "summary": "In the early hours of December 28, the US bombed a military facility and a naval shipyard in Havana, Cuba. US President Donald Trump declared the operation a “complete success”, claiming the objective was to eliminate a drone and missile programme that “could directly threaten the United States”. Following similar actions in Venezuela and Iran this year, Washington has once again used unilateral military force to attempt to reshape another sovereign nation in its preferred form. The more a...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-          "publishedAt": "2026-12-29T20:20:15.000Z"
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
+          "publishedAt": "2026-12-30T12:30:11.000Z"
         }
       ],
       "sourceCount": 1,
@@ -878,473 +775,587 @@
       "isNoise": false,
       "tags": [
         "美国重点",
-        "突发"
+        "突发",
+        "军事与安全"
       ],
-      "score": 59,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 58,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "74391998698a88887ab014cc",
+      "fingerprint": "a3e728c06c382c64a2414e2d",
       "isContinuation": false,
-      "titleZh": "人权组织称美国空袭哈瓦那后，多名古巴异见人士被捕",
-      "summaryZh": "人权组织报告称，自美国轰炸古巴海军造船厂以来，古巴当局已拘留了至少七名反对派人士。目前已有两人获释，但针对异见人士的打压仍在持续。",
-      "whyImportant": "美古军事冲突导致古巴国内政治环境进一步收紧，引发国际人权关注。",
+      "titleZh": "古巴遇袭暴露了美国帝国的瓦解",
+      "summaryZh": "12月28日，美国轰炸了古巴哈瓦那的一处军事设施和海军造船厂。特朗普总统称此次行动旨在消除威胁美国的无人机和导弹计划，但此举引发了关于美国单边军事行动的争议。",
+      "whyImportant": "此次军事打击加剧了美古紧张关系，并引发国际社会对美国单边主义外交政策的担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "watch": [
     {
-      "id": "9c52563c5090a973",
-      "title": "Meet Hong Kong’s next-gen green innovators",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators",
-      "publishedAt": "2026-12-30T00:48:11.000Z",
-      "summary": "[The content of this article has been produced by our advertising partner.] More than 700 young people and parents have participated in the GreenTech Youth Learning Lab, an initiative organised by The Hong Kong Federation of Youth Groups (HKFYG) Leadership Institute with the support of Hang Seng Bank to promote green technology education and innovation. The initiative caters to different age groups, with community visits, a hackathon, career consultations and a Greater Bay Area study tour...",
+      "id": "f67b1456b7835c28",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "publishedAt": "2026-12-31T03:05:58.000Z",
+      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators",
-          "publishedAt": "2026-12-30T00:48:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融",
-        "科技"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "1deebc12bfe1c437ceca3681",
-      "isContinuation": false,
-      "titleZh": "认识香港下一代绿色创新者",
-      "summaryZh": "香港青年协会领袖学院在恒生银行支持下举办了“绿色科技青年学习实验室”。该项目通过黑客松、职业咨询及大湾区考察等活动，旨在培养青少年的绿色科技创新能力。",
-      "whyImportant": "该项目展示了香港在推动青年参与绿色科技教育方面的努力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1f3cfdcfce0248ac",
-      "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
-      "publishedAt": "2026-12-30T00:30:07.000Z",
-      "summary": "Hong Kong customs officers have seized nearly 700 million illicit cigarettes between January and November, exceeding last year’s annual total, and expect the haul to grow by up to 20 per cent this year. Alan Lam Chak-lun, deputy head of the Customs and Excise Department’s revenue crimes investigation bureau, said on Tuesday that 46 per cent of illicit cigarettes seized, or 316 million, were destined for other high-duty markets. “Our investigations showed that smuggling syndicates transport the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
-          "publishedAt": "2026-12-30T00:30:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "abb43f510fda459a34cd7334",
-      "isContinuation": false,
-      "titleZh": "香港非法香烟查获量激增，总数接近7亿支",
-      "summaryZh": "香港海关今年前11个月已查获近7亿支非法香烟，预计全年总量将增长20%。调查显示，近半数走私香烟旨在转运至其他高税收市场。",
-      "whyImportant": "非法香烟走私活动的增加对香港海关的执法能力提出了更高要求。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d6d073d115a4d455",
-      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "publishedAt": "2026-12-30T00:05:50.000Z",
-      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-          "publishedAt": "2026-12-30T00:05:50.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+          "publishedAt": "2026-12-31T03:05:58.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "国际组织"
+        "全球焦点",
+        "突发"
       ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 59,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "08280a1bc25d6d6313fe80db",
+      "fingerprint": "287a6dcb8772ccb00d34724c",
       "isContinuation": false,
-      "titleZh": "启发奥斯卡提名电影的菲洛梅娜·李去世，享年93岁",
-      "summaryZh": "菲洛梅娜·李因寻找被爱尔兰修女强行卖给美国家庭的儿子而闻名，其经历被改编为奥斯卡提名电影。她生前积极推动了相关法律的改革。",
-      "whyImportant": "菲洛梅娜·李的离世引发了公众对历史遗留社会问题的再次关注。",
+      "titleZh": "以色列总统谴责针对阿拉伯少数群体的种族主义袭击",
+      "summaryZh": "以色列总统艾萨克·赫尔佐格公开谴责了针对以色列境内巴勒斯坦公民的种族主义袭击事件。此表态旨在平息国内因种族矛盾引发的紧张局势。",
+      "whyImportant": "总统的谴责反映了以色列国内日益严重的社会分裂，对维护国内族群和谐具有重要意义。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "84dd989fa8a57b29",
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "publishedAt": "2026-12-31T02:25:41.000Z",
+      "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:25:41.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发"
+      ],
+      "score": 59,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3d73d0705db4fc61471e0a4e",
+      "isContinuation": false,
+      "titleZh": "俄乌在交换战俘后实施短暂停火",
+      "summaryZh": "在完成战俘交换后，俄罗斯与乌克兰之间实施了短暂的停火。目前双方尚未就长期停火达成进一步协议。",
+      "whyImportant": "尽管停火时间短暂，但战俘交换显示双方在特定议题上仍保持沟通渠道，为未来潜在的谈判留有余地。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "759efeabe8fc0875",
+      "title": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+      "publishedAt": "2026-12-31T02:00:36.000Z",
+      "summary": "A 53-year-old woman who supported her three daughters’ higher education through sex work was strangled to death by a client during a dispute over a 100-yuan (US$15) fee. The case attracted widespread attention in mainland China after Guangdong-based media outlet Southern Weekly reported on it on December 15, prompting heated online debate. An intermediate people’s court in western China heard the case in mid-August. The defendant, surnamed Peng, was charged with intentional homicide, theft and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+          "publishedAt": "2026-12-31T02:00:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
+      ],
+      "score": 59,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "4580a08e0f36c4f33c352165",
+      "isContinuation": false,
+      "titleZh": "中国母亲靠卖淫供女儿读大学，因15美元费用被嫖客杀害",
+      "summaryZh": "一名53岁的中国女性因与嫖客发生15美元的费用纠纷被勒死。该女子生前通过卖淫供养三个女儿完成高等教育，案件引发了社会对贫困与社会保障问题的广泛讨论。",
+      "whyImportant": "此案揭示了社会底层群体的生存困境，引发了公众对于教育公平及弱势群体保障的深刻反思。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
   ],
   "more": [],
   "metadata": {
-    "fetched": 214,
-    "deduplicated": 206,
+    "fetched": 155,
+    "deduplicated": 152,
     "selected": 23,
     "translated": 23,
     "untranslated": 0,
     "minimumRequired": 21,
-    "featured": 2,
+    "featured": 0,
     "dryRun": true,
     "sampleData": false
   },
   "items": [
     {
-      "id": "496be193bca4b8a5",
-      "title": "Taiwanese F-16 fighters collide during training mission in the US",
+      "id": "9d915cf151f3d357",
+      "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
       "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-      "publishedAt": "2026-12-30T05:56:15.000Z",
-      "summary": "Taiwan’s air force confirmed on Wednesday that two of its F-16 Block 20 fighter jets had collided during a training mission in the United States, with all three pilots escaping safely. The accident, involving two Taiwanese pilots and an American instructor, has drawn renewed attention to a low-profile military training programme between Taipei and Washington that has been running for three decades. Taiwan’s Air Force Command said the two fighters – one single-seat and one two-seat aircraft –...",
+      "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+      "publishedAt": "2026-12-31T05:00:23.000Z",
+      "summary": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital banking and payment systems. French Prime Minister Sebastien Lecornu warned on Wednesday that the country was facing a wave of cyberattacks of “unprecedented” scale and intensity, fuelled by AI, as the European Central Bank (ECB) and several governments urged people to keep cash on...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us",
-          "publishedAt": "2026-12-30T05:56:15.000Z"
+          "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+          "publishedAt": "2026-12-31T05:00:23.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
+      "isChina": false,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "美国重点",
+        "全球焦点",
+        "突发",
+        "金融",
         "军事与安全",
-        "公共安全",
-        "专题·气候、环境与公共安全"
+        "科技"
       ],
-      "score": 79,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "公共安全"
-      ],
-      "fingerprint": "21186381f840db17429a9f2d",
+      "score": 70,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "169f89796c01500f40c8ef2d",
       "isContinuation": false,
-      "titleZh": "台湾F-16战机在美国训练期间发生碰撞",
-      "summaryZh": "台湾空军证实，两架F-16 Block 20战机在美国进行训练任务时发生碰撞，三名飞行员均安全逃生。此次事故涉及台美双方人员，引发了外界对双方长期低调军事训练项目的关注。",
-      "whyImportant": "此次事故不仅涉及军事装备损失，还凸显了台美之间持续存在的军事合作关系。",
+      "titleZh": "现金再次为王？人工智能网络攻击赋予实体货币新生命",
+      "summaryZh": "随着人工智能驱动的网络攻击威胁到数字银行和支付系统的稳定性，全球正重新审视实体货币的价值。法国总理勒科尔努警告称该国正面临前所未有的AI网络攻击，欧洲央行及多国政府已建议民众储备现金。",
+      "whyImportant": "数字支付系统的脆弱性促使各国重新评估现金在应对大规模网络安全威胁时的避险作用。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "4bd7ddb8203db449",
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "id": "d9a5cbfd126a3341",
+      "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+      "publishedAt": "2026-12-31T06:00:42.000Z",
+      "summary": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation “They broke out all the windows and the door, and then they started coming inside our house,” Ladislav Jakab said. “I had to leave it the moment it was attacked.” Jakab lived with his wife and daughter in the Shankill area of Belfast, until violence arrived on his doorstep on 9 June. “We ran upstairs, all of us and the dog, holding the door closed together in our bedroom,” Jakab said. “The masked people started coming downstairs into our house and wrecking the place. Breaking everything in the living room, all our furniture, our TV, everything smashed up and broken. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+          "publishedAt": "2026-12-31T06:00:42.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "国际组织"
+      ],
+      "score": 67,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "545c4e1c25ce71aed8375d70",
+      "isContinuation": false,
+      "titleZh": "“一切都被砸毁了”：贝尔法斯特六月种族主义袭击后的惨状",
+      "summaryZh": "在六月份贝尔法斯特发生的种族主义暴力事件中，许多家庭被迫逃离家园，至今仍居住在临时住所。受害者描述了蒙面暴徒闯入家中进行破坏和洗劫的恐怖经历。",
+      "whyImportant": "此事件凸显了北爱尔兰地区持续存在的种族紧张局势及其对移民家庭造成的深远心理与生活创伤。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "b8ecd74e19489040",
+      "title": "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
+      "publishedAt": "2026-12-31T06:04:46.000Z",
+      "summary": "Three Hongkongers, including a four-year-old girl, have died and another has been seriously injured after a car crash in Japan. State news agency Xinhua on Thursday, citing the Chinese consulate in Niigata, said that four tourists from Hong Kong were involved in a traffic accident in the coastal Japanese city at around 9pm the previous day. Three of the Hongkongers died in the accident, while one was seriously injured and hospitalised, the news agency reported. Japanese media outlets reported...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
+          "publishedAt": "2026-12-31T06:04:46.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "公共安全"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "3ec404af5bab70ef701ddac3",
+      "isContinuation": false,
+      "titleZh": "日本新潟发生三车相撞事故，3名香港人（含一名4岁女童）遇难",
+      "summaryZh": "三名香港游客在日本新潟市的一起三车相撞事故中不幸身亡，另有一人受重伤送医。中国驻新潟总领馆已确认该事故涉及四名香港游客。",
+      "whyImportant": "这起严重的交通事故引发了对海外旅游安全及领事保护工作的关注。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7d679721b22e1ff3",
+      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+      "publishedAt": "2026-12-31T06:01:34.000Z",
+      "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "publishedAt": "2026-12-31T06:01:34.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "58c60618f99034ef7d0798a2",
+      "isContinuation": false,
+      "titleZh": "兰多·诺里斯及奥运冠军入选英国新年授勋名单",
+      "summaryZh": "凭借在2025年赢得首个F1世界冠军，兰多·诺里斯因对赛车运动和慈善事业的贡献被授予大英帝国员佐勋章（MBE）。",
+      "whyImportant": "该授勋表彰了运动员在体育竞技及社会公益方面的杰出成就。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "0fb72f6876146f91",
+      "title": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+      "publishedAt": "2026-12-31T06:00:14.000Z",
+      "summary": "China has debuted an amphibious “tank killer” featuring a 12-tube missile launcher, as the People’s Liberation Army accelerates its push for the heavy firepower needed for a potential Taiwan Strait assault. The new vehicle can be seen speeding across the water, alongside a fleet of other amphibious vehicles, in a video released by the PLA Eastern Theatre Command on Wednesday of an exercise involving Type 072A tank landing ships. The vehicle, which appears to be built on a Type 05 tracked...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+          "publishedAt": "2026-12-31T06:00:14.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "c0a88dcbe62128eca2696b8b",
+      "isContinuation": false,
+      "titleZh": "解放军在对台登陆演习视频中展示配备导弹的“坦克杀手”",
+      "summaryZh": "中国人民解放军东部战区发布演习视频，展示了一款配备12管导弹发射器的新型两栖“坦克杀手”车辆。该装备旨在提升部队在潜在台海冲突中的重火力打击能力。",
+      "whyImportant": "新型两栖作战装备的亮相反映了中国军队在两栖登陆作战能力上的持续升级。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d82ed01335235d03",
+      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "publishedAt": "2026-12-31T00:40:46.000Z",
+      "summary": "Sudanese army source says there are indications Al Jazeera team was deliberately targeted in drone attack on hotel.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "publishedAt": "2026-12-31T00:40:46.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 62,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5d120f46861ae298a667809d",
+      "isContinuation": false,
+      "titleZh": "半岛电视台摄影师埃尔塔耶布·哈桑在苏丹遭无人机袭击身亡",
+      "summaryZh": "苏丹军队消息人士称，有迹象表明半岛电视台的团队在针对酒店的无人机袭击中遭到蓄意针对。该事件导致摄影师埃尔塔耶布·哈桑不幸遇难。",
+      "whyImportant": "针对媒体人员的袭击引发了国际社会对战区新闻工作者安全保障的严重关切。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "60681a4a72ba6520",
+      "title": "AI in 2027: What experts and investment banks predict",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+      "publishedAt": "2026-12-31T05:52:50.000Z",
+      "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+          "publishedAt": "2026-12-31T05:52:50.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "金融",
+        "军事与安全",
+        "科技"
+      ],
+      "score": 61,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "2adcdda743cd1ef8ff49c5d1",
+      "isContinuation": false,
+      "titleZh": "2027年的AI：专家与投资银行的预测",
+      "summaryZh": "预计2027年人工智能领域的投入将持续激增。随着AI代理在工作中的普及，相关安全威胁也将随之扩大。",
+      "whyImportant": "AI技术的快速演进与应用普及将对全球经济结构及网络安全格局产生深远影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "be472458df72201f",
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "publishedAt": "2026-12-31T05:00:40.000Z",
+      "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roots of his antagonism towards its rulers. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+          "publishedAt": "2026-12-31T05:00:40.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "军事与安全",
+        "能源"
+      ],
+      "score": 61,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "db33b2129f2523742b1db066",
+      "isContinuation": false,
+      "titleZh": "美伊紧张关系的“51年”：特朗普的时间线为何发生变化？",
+      "summaryZh": "特朗普将美伊敌对关系的起点追溯至伊斯兰革命之前，这一时间线的调整可能反映了他对伊朗政策的深层态度。分析认为，石油利益在其中扮演了重要角色。",
+      "whyImportant": "对美伊历史冲突起点的不同解读，揭示了特朗普政府处理伊朗问题时可能采取的强硬立场与战略逻辑。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ec74631e1b85b0d3",
+      "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+      "publishedAt": "2026-12-31T03:00:15.000Z",
+      "summary": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production. The December 22-23 event was hosted by the People’s Liberation Army National University of Defence Technology (NUDT) in the central city of Changsha, where it is based. Its aim was to bring researchers and manufacturers together on a more permanent basis, with...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+          "publishedAt": "2026-12-31T03:00:15.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "军事与安全",
+        "科技"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "fd8751a2fc4566aff2d9b237",
+      "isContinuation": false,
+      "titleZh": "中国是世界工厂，能否将更多工业实力转化为军事用途？",
+      "summaryZh": "中国国防科技大学近期举办会议，展示了百余项创新成果，旨在推动军事科研成果的转化与生产。此次活动旨在建立研究人员与制造商之间的长期合作机制，以响应北京方面加强军民融合的号召。",
+      "whyImportant": "此举反映了中国致力于提升国防工业自主创新能力，并加速军事技术向实际生产力的转化。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1497b9879a6f124e",
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "publishedAt": "2026-12-31T02:27:02.000Z",
+      "summary": "A Brazilian Supreme Court justice on Wednesday rejected a request to reduce former president Jair Bolsonaro’s 27-year sentence for plotting a coup, despite the approval of a law designed to reduce such punishments. “Because the legal requirements have not been met, I am upholding the sentence imposed on Jair Messias Bolsonaro in full,” Justice Alexandre de Moraes wrote in a ruling seen by Agence France-Presse. The far-right former leader, who served as president from 2019 to 2022, was convicted...",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:27:02.000Z"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
+          "publishedAt": "2026-12-30T23:30:00.000Z"
+        }
+      ],
+      "sourceCount": 2,
+      "isChina": false,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "全球焦点",
+        "国际组织"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "6bc04737eb32318d6d117350",
+      "isContinuation": false,
+      "titleZh": "巴西最高法院法官驳回博索纳罗的减刑请求",
+      "summaryZh": "尽管巴西出台了旨在减轻刑罚的新法律，但最高法院法官亚历山大·德·莫赖斯仍驳回了前总统博索纳罗对其政变阴谋罪27年刑期的减刑请求。法官表示，由于未满足法律要求，博索纳罗的判决将维持原判。",
+      "whyImportant": "该裁决显示了巴西司法机构在处理前领导人政变指控时保持了严厉立场，未受政治环境变化的影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4cde75a1bd592a13",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T02:28:36.000Z",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T05:26:06.000Z",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "language": "",
       "region": "international",
       "crossSources": [
         {
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T02:28:36.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "环境",
-        "专题·气候、环境与公共安全"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": true,
-      "topicKeywords": [
-        "flood",
-        "环境"
-      ],
-      "fingerprint": "d6b7669942ac54d6ec8490dc",
-      "isContinuation": false,
-      "titleZh": "美国东北部遭风暴袭击致4人死亡，西海岸严阵以待应对恶劣天气",
-      "summaryZh": "美国东北部地区在经历上周的强风暴后，再次遭受恶劣天气袭击，导致大面积停电和道路积水。目前该地区已有4人因风暴死亡，西海岸也正为即将到来的恶劣天气做准备。",
-      "whyImportant": "极端天气对美国多地基础设施造成严重破坏，并对公共安全构成直接威胁。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f9dcf87838179074",
-      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-      "publishedAt": "2026-12-30T04:59:25.000Z",
-      "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-          "publishedAt": "2026-12-30T04:59:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 66,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "4386b251624304bf13f65d4c",
-      "isContinuation": false,
-      "titleZh": "韩国情报机构称朝鲜2026年窃取了创纪录的70亿美元加密货币",
-      "summaryZh": "这笔创纪录的金额包括10月份针对币安的盗窃案。韩国情报机构警告称，明年可能会出现更多由人工智能驱动的攻击。",
-      "whyImportant": "此事件凸显了朝鲜利用网络犯罪规避制裁的威胁日益严重，并对全球加密货币安全构成挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3ca9187e2eb9d37f",
-      "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-      "publishedAt": "2026-12-30T05:31:31.000Z",
-      "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
-      "language": "",
-      "region": "middle-east",
-      "crossSources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-          "publishedAt": "2026-12-30T05:31:31.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "经济",
-        "军事与安全"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "28ba85bdbb899682af27c10d",
-      "isContinuation": false,
-      "titleZh": "据报道，安东尼·戴维斯在奇才队的大交易中转会至勇士队",
-      "summaryZh": "33岁的奇才队球星戴维斯曾五次入选NBA最佳阵容，是联盟中最具统治力的大个子球员之一。目前有报道称他将通过重磅交易加盟勇士队。",
-      "whyImportant": "这一潜在的球员变动将显著改变NBA的竞争格局，并对勇士队的夺冠前景产生重大影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5d664384ba4dd995",
-      "title": "Hong Kong’s fine for ex-HKMA chief’s fintech start-up thwarts firm’s stablecoin ambitions",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions",
-      "publishedAt": "2026-12-30T05:00:07.000Z",
-      "summary": "The Hong Kong Monetary Authority (HKMA) has fined RD Wallet Technologies, a fintech start-up founded by the regulator’s former chief executive Norman Chan Tak-lam, underscoring the high compliance bar facing the city’s digital asset firms. The HKMA said on Monday that it had ordered RD Wallet to pay HK$1.4 million (US$178,550) in fines following an investigation into the firm’s anti-money-laundering and counterterrorist financing conduct. From November 2023 to March 2025, the company failed to...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions",
-          "publishedAt": "2026-12-30T05:00:07.000Z"
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T05:26:06.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": true,
-      "isUsa": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
         "中国重点",
-        "军事与安全"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "1a49ff88e56a1ce693764d2b",
-      "isContinuation": false,
-      "titleZh": "香港金管局对前总裁创办的金融科技初创公司罚款，阻碍其稳定币雄心",
-      "summaryZh": "香港金管局因反洗钱和反恐融资合规问题，对陈德霖创办的RD Wallet Technologies处以140万港元罚款。此举凸显了香港对数字资产公司严格的合规要求。",
-      "whyImportant": "该处罚表明香港监管机构在推动金融科技发展的同时，对合规性保持零容忍态度，这对行业参与者具有警示意义。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "45a8e7c7108b770a",
-      "title": "New consortium awarded 10-year contract to run Hong Kong’s Kai Tak Cruise Terminal",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-      "publishedAt": "2026-12-30T04:45:00.000Z",
-      "summary": "Hong Kong has awarded a 10-year contract to operate Kai Tak Cruise Terminal to a joint venture formed by a global port giant and a maritime heavyweight, and tasked the consortium to meet stricter new performance targets when it takes over in 2028. The new operator, Hong Kong Cruise Terminal Management Company Limited, will be required to pay the government a fixed monthly rent of about HK$417,000 (US$53,200) and a variable rent calculated at 8 per cent of its annual gross receipts, and fulfil...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379769/new-consortium-awarded-10-year-contract-run-hong-kongs-kai-tak-cruise-terminal",
-          "publishedAt": "2026-12-30T04:45:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全",
-        "科技"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "bd3c2089edcc0a88ed586b40",
-      "isContinuation": false,
-      "titleZh": "新财团获得香港启德邮轮码头10年运营合同",
-      "summaryZh": "香港政府将启德邮轮码头的10年运营权授予了一家由全球港口巨头和海事企业组成的合资公司。新运营商需在2028年接手后满足更严格的绩效目标，并支付固定租金及分成。",
-      "whyImportant": "此举旨在提升香港邮轮旅游业的运营效率和服务水平，以巩固其作为区域邮轮枢纽的地位。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1ec3d9a0e330b5e5",
-      "title": "Kowloon Tong station reopens after bomb squad finds only power banks in luggage",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-      "publishedAt": "2026-12-30T04:35:38.000Z",
-      "summary": "Hong Kong’s Kowloon Tong MTR station has fully reopened after bomb disposal officers confirmed that a suspicious piece of luggage found in the concourse contained only two power banks. According to a police source, a member of the public spotted the unattended item near Exit D at about 11.30am on Wednesday and alerted authorities. The MTR Corporation temporarily closed Exits A1, A2 and E during the police operation and urged commuters to use other exits. Officers from the police Explosive...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-          "publishedAt": "2026-12-30T04:35:38.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "ea6fb1c4b2002aa7d008eb42",
-      "isContinuation": false,
-      "titleZh": "九龙塘站重开，炸弹处理组确认行李中仅为充电宝",
-      "summaryZh": "香港九龙塘地铁站因发现可疑行李曾部分关闭，炸弹处理专家到场调查后确认行李内仅有两个充电宝。目前车站已恢复正常运营。",
-      "whyImportant": "此次事件反映了香港公共交通系统在面对潜在安全威胁时的高效响应机制，同时也提醒公众注意遗留物品可能引发的社会恐慌。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "b0dde9ca6daa3565",
-      "title": "Russia fires missiles on Ukrainian capital hours before New Year truce",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-      "publishedAt": "2026-12-29T16:51:25.000Z",
-      "summary": "Blasts rang out over the Ukrainian capital on Wednesday morning from a Russian missile attack, hours after President Volodymyr Zelensky warned Russia was planning a massive strike ahead of a New Year truce. There were at least four loud explosions shortly after midnight, minutes after the air force said ballistic missiles were incoming and air raid sirens blared out, Agence France-Presse said. Kyiv Mayor Vitali Klitschko said hits had been recorded at two sites on the eastern bank of the Dnipro...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-          "publishedAt": "2026-12-29T16:51:25.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "全球焦点",
-        "突发",
+        "美国重点",
         "金融",
         "军事与安全"
       ],
-      "score": 61,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 74,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "24ac0375a5743627242365e9",
+      "fingerprint": "a1124ef7672f72a2f347b2a2",
       "isContinuation": false,
-      "titleZh": "俄罗斯在新年停火前夕向乌克兰首都发射导弹",
-      "summaryZh": "在乌克兰总统泽连斯基警告俄罗斯可能发动大规模袭击后，基辅周三凌晨遭到导弹袭击。爆炸发生在第聂伯河东岸的两个地点，目前伤亡情况尚在评估中。",
-      "whyImportant": "此次袭击进一步加剧了俄乌冲突的紧张局势，并使新年期间实现停火的可能性变得更加渺茫。",
+      "titleZh": "特朗普签署法案禁止中国汽车进入美国市场",
+      "summaryZh": "出于对国家安全和就业问题的担忧，华盛顿采取了数十年来汽车行业最重大的行动之一。该措施旨在限制中国汽车进入美国市场。",
+      "whyImportant": "此举标志着美中贸易摩擦在汽车制造业领域的进一步升级，将对全球汽车供应链产生深远影响。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "441682ef7fd1540a",
-      "title": "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
-      "publishedAt": "2026-12-30T03:20:08.000Z",
-      "summary": "Catch up on SCMP’s stories of the big names that died this year. If you would like to see more of our reporting, please consider subscribing. 1. Tung Chee-hwa’s rise to first Hong Kong chief executive and elder statesman A shipping tycoon who was thrust onto the international stage as Hong Kong’s first chief executive and went on to become an elder statesman and consummate diplomat, Tung Chee-hwa died aged 89 and will be remembered as a defining figure of the city’s modern history. 2. Zhu...",
+      "id": "3261b27178f81151",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "publishedAt": "2026-12-31T05:00:43.000Z",
+      "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
       "language": "",
-      "region": "china",
+      "region": "international",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/article/3378467/tung-chee-hwa-zhu-rongji-year-losses-hong-kong-mainland-china",
-          "publishedAt": "2026-12-30T03:20:08.000Z"
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "publishedAt": "2026-12-31T05:00:43.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1353,72 +1364,337 @@
       "isNoise": false,
       "tags": [
         "中国重点",
+        "突发",
+        "军事与安全"
+      ],
+      "score": 72,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "b909be999356bc1db51576c6",
+      "isContinuation": false,
+      "titleZh": "专家称中国发动机正为俄罗斯新一代无人机提供动力",
+      "summaryZh": "专家指出，在乌克兰战场上造成严重破坏的新型喷气式无人机，大多采用了中国制造的发动机。这些无人机飞行速度极快，使得乌克兰的防空系统难以进行有效拦截。",
+      "whyImportant": "这一发现引发了关于中国双用途技术在俄乌冲突中被广泛应用的国际关注与争议。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dfae56851528bb13",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "publishedAt": "2026-12-31T05:15:51.000Z",
+      "summary": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White House official told Reuters. The legislation bans the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea, but its focus has been China. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "publishedAt": "2026-12-31T05:15:51.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点",
+        "军事与安全"
+      ],
+      "score": 68,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "47aaa5de59c3ac09240f697f",
+      "isContinuation": false,
+      "titleZh": "特朗普签署法案，禁止中国汽车在美国销售至至少2042年",
+      "summaryZh": "特朗普签署法案，禁止进口、制造和销售与中国、俄罗斯、伊朗或朝鲜有关的车辆及相关软硬件，重点针对中国。此举是在立法者对国家安全和就业表示担忧后实施的。",
+      "whyImportant": "该法案通过长期的禁令，旨在彻底重塑美国汽车市场格局，并进一步强化对特定国家的技术封锁。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dbb9df9cf27a0168",
+      "title": "Why Malaysia wants a ‘strict teacher’ video looping on its US$18 billion railway",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/people/article/3379907/why-malaysia-wants-strict-teacher-video-looping-its-us18-billion-railway",
+      "publishedAt": "2026-12-31T05:59:38.000Z",
+      "summary": "Malaysia’s transport minister has proposed airline-style etiquette briefings on the country’s new China-backed railway after one passenger was caught smoking in a toilet and another allegedly took a bath in one. Transport Minister Anthony Loke posted on social media on Tuesday to praise an East Coast Rail Link (ECRL) attendant whose no-nonsense passenger briefing had gone viral. “Well done to the ECRL attendant for taking the initiative!” Loke wrote. “As soon as I saw this video, an idea came to...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/people/article/3379907/why-malaysia-wants-strict-teacher-video-looping-its-us18-billion-railway",
+          "publishedAt": "2026-12-31T05:59:38.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "能源",
         "国际组织"
       ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 67,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "e044d9c02b331ed0b81410b6",
+      "fingerprint": "783f3880d372e55d911d666d",
       "isContinuation": false,
-      "titleZh": "从董建华到朱镕基：香港与中国内地失去重要人物的一年",
-      "summaryZh": "回顾今年去世的重量级人物，包括香港首任行政长官董建华和前中国国务院总理朱镕基。他们分别在香港现代史和中国经济改革中留下了深远影响。",
-      "whyImportant": "这些历史性人物的离世标志着一个时代的结束，引发了社会对他们政治遗产和历史贡献的广泛回顾与缅怀。",
+      "titleZh": "马来西亚为何希望在价值180亿美元的铁路上循环播放“严厉教师”视频？",
+      "summaryZh": "针对中国支持的东海岸铁路（ECRL）上出现的乘客不文明行为，马来西亚交通部长提议引入类似航空公司的礼仪简报。部长对一名因严厉教导乘客而走红的乘务员表示赞赏，并计划推广此类管理模式。",
+      "whyImportant": "此举反映了马来西亚在运营大型基础设施项目时，试图通过加强管理来提升公共服务质量和乘客文明素质。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "c788d1c4bcf09e6f",
-      "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+      "id": "36342a12f1a753d3",
+      "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+      "publishedAt": "2026-12-31T05:07:34.000Z",
+      "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
+      "language": "",
+      "region": "middle-east",
+      "crossSources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+          "publishedAt": "2026-12-31T05:07:34.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "美国重点"
+      ],
+      "score": 63,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "d1c5ce70c25e79fdd10e2f84",
+      "isContinuation": false,
+      "titleZh": "深度解析美国退出联合国教科文组织及7.57亿美元欠款问题",
+      "summaryZh": "华盛顿在重新加入联合国教科文组织仅三年后再次选择退出，此前加入的部分原因是为了抗衡中国的影响力。此次退出伴随着高达7.57亿美元的未缴会费问题。",
+      "whyImportant": "美国的再次退出削弱了其在国际文化与教育组织中的话语权，并引发了关于多边主义机构资金稳定性的讨论。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c48be65b5e37df2a",
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "source": "The Guardian World",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "publishedAt": "2026-12-31T04:49:39.000Z",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US. Continue reading...",
+      "language": "",
+      "region": "international",
+      "crossSources": [
+        {
+          "source": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "publishedAt": "2026-12-31T04:49:39.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "突发",
+        "军事与安全",
+        "国际组织"
+      ],
+      "score": 77,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5db5c560ff54f5bf6adcf1ea",
+      "isContinuation": false,
+      "titleZh": "古巴总统誓言永不投降，美国敦促在古美国人考虑撤离",
+      "summaryZh": "古巴总统迪亚斯-卡内尔谴责美国的空袭行动，并誓言古巴绝不会向美国“下跪”。与此同时，美国驻古巴大使馆建议其公民考虑撤离该国。",
+      "whyImportant": "美古紧张局势的加剧增加了地区不稳定性，并可能导致两国间外交关系的进一步恶化。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "88449e7b4e2228a7",
+      "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "publishedAt": "2026-12-31T02:39:01.000Z",
+      "summary": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. In Proclamation 10962 of July 30, 2025 (Adjusting Imports of Copper Into the United States), I found, under section 232 of the Trade Expansion Act of 1962, as amended (19 U.S.C. 1862) (section 232), that copper is being imported into the United States in […] The post Further Strengthening Actions Taken to Adjust Imports of Copper into the United States appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "publishedAt": "2026-12-31T02:39:01.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "经济"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "8a87bb81bfc2f134e1088ed8",
+      "isContinuation": false,
+      "titleZh": "进一步加强调整美国铜进口的行动",
+      "summaryZh": "美国总统发布公告，根据《1962年贸易扩展法》第232条，进一步加强对进口铜的调整措施。此举旨在应对美国国内铜进口带来的相关问题。",
+      "whyImportant": "该政策可能对全球铜贸易流向及相关工业原材料成本产生直接影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "a11f6c02bfbf28f5",
+      "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "publishedAt": "2026-12-31T02:36:36.000Z",
+      "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) (IEEPA), the National Emergencies Act (50 U.S.C. 1601 et seq.), and section 301 of title 3, United States Code, it is hereby ordered: Section 1. […] The post Addressing Threats to the United States Posed by the Situation in Somalia appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+          "publishedAt": "2026-12-31T02:36:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "经济"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "5e0013c8cee314d2170e9fe3",
+      "isContinuation": false,
+      "titleZh": "应对索马里局势对美国构成的威胁",
+      "summaryZh": "美国总统援引《国际紧急经济权力法》及《国家紧急状态法》，针对索马里局势发布行政命令。此举旨在应对该地区局势对美国国家安全构成的潜在威胁。",
+      "whyImportant": "此行政命令标志着美国对索马里采取了更严厉的经济制裁或安全管控措施。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6555709e7b348f1c",
+      "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+      "source": "The White House",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+      "publishedAt": "2026-12-31T02:15:35.000Z",
+      "summary": "BANNING REMITTANCES TO SOMALIA: Today, President Donald J. Trump signed an Executive Order prohibiting money transfers to the country of Somalia from or through the United States, or from a U.S. person, wherever located, to protect U.S. national security and stop the leakage of U.S. resources abroad to terrorists. PROTECTING AMERICAN TAXPAYERS AND STOPPING SOMALI TERRORIST […] The post Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia appeared first on The White House.",
+      "language": "",
+      "region": "usa",
+      "crossSources": [
+        {
+          "source": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/",
+          "publishedAt": "2026-12-31T02:15:35.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": false,
+      "isUsa": true,
+      "isNoise": false,
+      "tags": [
+        "美国重点",
+        "军事与安全"
+      ],
+      "score": 60,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "e49213c635489bc931ef8cf4",
+      "isContinuation": false,
+      "titleZh": "事实清单：唐纳德·J·特朗普总统通过终止向索马里汇款来保护美国国家安全",
+      "summaryZh": "特朗普总统签署行政令，禁止从美国境内或通过美国向索马里进行资金转账。政府称此举是为了防止美国资源流向恐怖分子，从而保护国家安全。",
+      "whyImportant": "该禁令将切断索马里重要的资金来源，可能对当地经济及人道主义状况产生深远影响。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "875c452aacf63eb8",
+      "title": "Cuba attack lays bare the unravelling of the American empire",
       "source": "SCMP",
-      "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-      "publishedAt": "2026-12-30T03:00:16.000Z",
-      "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hybrid cars would receive a subsidy equivalent to 12 per cent of the vehicle’s price, capped at 20,000 yuan. The move marks an extension of...",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
+      "publishedAt": "2026-12-30T12:30:11.000Z",
+      "summary": "In the early hours of December 28, the US bombed a military facility and a naval shipyard in Havana, Cuba. US President Donald Trump declared the operation a “complete success”, claiming the objective was to eliminate a drone and missile programme that “could directly threaten the United States”. Following similar actions in Venezuela and Iran this year, Washington has once again used unilateral military force to attempt to reshape another sovereign nation in its preferred form. The more a...",
       "language": "",
       "region": "china",
       "crossSources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-          "publishedAt": "2026-12-30T03:00:16.000Z"
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
+          "publishedAt": "2026-12-30T12:30:11.000Z"
         }
       ],
       "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
+      "isChina": false,
+      "isUsa": true,
       "isNoise": false,
       "tags": [
-        "中国重点",
-        "金融"
+        "美国重点",
+        "突发",
+        "军事与安全"
       ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 58,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "a5785f4eaff83cdf452731cc",
+      "fingerprint": "a3e728c06c382c64a2414e2d",
       "isContinuation": false,
-      "titleZh": "中国为首次购买电动汽车的消费者提供12%补贴，以提振疲软的汽车市场",
-      "summaryZh": "中国政府宣布为首次购买纯电动及插电式混合动力汽车的消费者提供车价12%的补贴，上限为2万元人民币。此举旨在刺激低迷的汽车消费市场。",
-      "whyImportant": "该政策通过直接经济激励，有望在短期内提振国内新能源汽车销量，并推动绿色交通转型。",
+      "titleZh": "古巴遇袭暴露了美国帝国的瓦解",
+      "summaryZh": "12月28日，美国轰炸了古巴哈瓦那的一处军事设施和海军造船厂。特朗普总统称此次行动旨在消除威胁美国的无人机和导弹计划，但此举引发了关于美国单边军事行动的争议。",
+      "whyImportant": "此次军事打击加剧了美古紧张关系，并引发国际社会对美国单边主义外交政策的担忧。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "e89ecc56f5d7db85",
-      "title": "突发 ， 美军两架F - 16战机在机场发生碰撞 ； 中方 ： 敦促美方立即停止对古巴的军事行动 ； 普京 ： 坚定支持古巴 ； 京东启动 涅槃计划 丨每经早参",
-      "source": "nbd.com.cn",
-      "url": "https://www.nbd.com.cn/articles/2026-12-30/4690972.html",
-      "publishedAt": "2026-12-29T23:45:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
+      "id": "f67b1456b7835c28",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "publishedAt": "2026-12-31T03:05:58.000Z",
+      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "language": "",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "nbd.com.cn",
-          "url": "https://www.nbd.com.cn/articles/2026-12-30/4690972.html",
-          "publishedAt": "2026-12-29T23:45:00.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+          "publishedAt": "2026-12-31T03:05:58.000Z"
         }
       ],
       "sourceCount": 1,
@@ -1427,488 +1703,92 @@
       "isNoise": false,
       "tags": [
         "全球焦点",
-        "突发",
-        "军事与安全"
-      ],
-      "score": 59,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "a74d1ea4163a2eca018f1521",
-      "isContinuation": false,
-      "titleZh": "突发：美军两架F-16战机在机场发生碰撞；中方敦促美方立即停止对古巴的军事行动；普京表示坚定支持古巴；京东启动“涅槃计划”",
-      "summaryZh": "美军两架F-16战机在机场发生碰撞事故。中国外交部敦促美方立即停止对古巴的军事行动，俄罗斯总统普京对此表示坚定支持古巴。",
-      "whyImportant": "此事件涉及美军装备事故及古巴局势引发的国际外交博弈，对地缘政治稳定具有重要影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "24568c74bdcf98ce",
-      "title": "Cuba, Iran and Venezuela: 3 US attacks and what they mean for China",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
-      "publishedAt": "2026-12-30T02:00:08.000Z",
-      "summary": "The US air strikes on Cuba may not affect China directly but they do have implications for Beijing in defence, economic security and diplomacy, according to observers. The attack on a military facility and naval shipyard in Havana’s port on Monday was the third major American intervention this year. In January, the US mounted a raid in Caracas, capturing Venezuelan leader Nicolas Maduro, and in late February, American forces joined the Israeli military in strikes on Iran, killing supreme leader...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379699/cuba-iran-and-venezuela-3-us-attacks-and-what-it-means-china",
-          "publishedAt": "2026-12-30T02:00:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "美国重点",
-        "突发",
-        "外交",
-        "经济",
-        "军事与安全",
-        "持续关注"
-      ],
-      "score": 83,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "b3e19d191d9cdcbfd16ab0ee",
-      "isContinuation": true,
-      "hasNewDevelopment": true,
-      "titleZh": "古巴、伊朗与委内瑞拉：美国的三次袭击及其对中国的影响",
-      "summaryZh": "观察人士指出，美国近期对古巴的空袭虽未直接影响中国，但在国防、经济安全和外交层面具有深远意义。这是美国今年继委内瑞拉和伊朗行动后的第三次重大军事干预。",
-      "whyImportant": "美国频繁的军事干预行动引发了国际社会对全球地缘政治格局及中国外部安全环境的担忧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ea69fb5ef2c3bb9b",
-      "title": "Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
-      "publishedAt": "2026-12-30T06:00:08.000Z",
-      "summary": "Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and long suspensions expected to continue into next year. It marks a contrasting scene to the booming initial public offering (IPO) market, which is set to be the world’s second largest in terms of fundraising size, and also casts a long shadow on mainland Chinese firms as they attempt to get floated in...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
-          "publishedAt": "2026-12-30T06:00:08.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "fe9f610c334e2dd1a1b86e6a",
-      "isContinuation": false,
-      "titleZh": "香港强制退市数量创三年新高，监管力度持续加强",
-      "summaryZh": "随着监管机构加强执法并提高复牌门槛，香港市场的强制退市数量预计将创下三年来的最高水平。尽管IPO市场表现强劲，但退市潮和长期停牌现象仍对内地企业赴港上市产生负面影响。",
-      "whyImportant": "香港资本市场监管趋严，对上市公司的合规性要求提高，影响了市场生态及企业融资环境。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "34ad576b12cd8d20",
-      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-      "publishedAt": "2026-12-30T05:40:44.000Z",
-      "summary": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama. Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-          "publishedAt": "2026-12-30T05:40:44.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "科技",
-        "国际组织"
-      ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "e349dfa71e8094e85f5daf43",
-      "isContinuation": false,
-      "titleZh": "《沙丘3》尽管因服装设计师提及达赖喇嘛引发争议，仍获准在中国上映",
-      "summaryZh": "此前因服装设计师将片中服装灵感归功于达赖喇嘛而引发争议，导致中国首映礼被取消。官方通知显示，《沙丘3》将于周四起在中国正常上映。",
-      "whyImportant": "该事件反映了跨国文化产品在进入中国市场时，因涉及敏感政治议题而面临的审查与舆论挑战。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ce60bb3959ceec7f",
-      "title": "Spanish tennis pro Cristina Bucsa moves to Hong Kong under talent scheme",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme",
-      "publishedAt": "2026-12-30T05:32:05.000Z",
-      "summary": "Spanish tennis player Cristina Bucsa has become the latest athlete to move to Hong Kong under a local talent immigration scheme. According to a video posted on the Immigration Department’s Instagram page on Wednesday, Bucsa has settled in Hong Kong under the Quality Migrant Admission Scheme – an immigration pathway for individuals with good qualities, exceptional talent and outstanding achievements. “I fell in love with the city. The people here welcome me with open arms, making me feel warm and...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/article/3379777/spanish-tennis-pro-cristina-bucsa-moves-hong-kong-under-talent-scheme",
-          "publishedAt": "2026-12-30T05:32:05.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "军事与安全"
-      ],
-      "score": 62,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8e1245a325ab11f19bef7067",
-      "isContinuation": false,
-      "titleZh": "西班牙网球选手克里斯蒂娜·布克沙通过人才计划移居香港",
-      "summaryZh": "西班牙网球运动员克里斯蒂娜·布克沙通过“优秀人才入境计划”移居香港。她表示对这座城市充满好感，并对香港民众的热情欢迎感到温暖。",
-      "whyImportant": "此举体现了香港通过人才引进政策吸引国际体育及专业人才的努力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "95042046780d048a",
-      "title": "Cuba’s power players: who’s who on the communist-run island",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-      "publishedAt": "2026-12-30T05:35:09.000Z",
-      "summary": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounting economic pressure. On Tuesday, US President Donald Trump claimed “extremely good talks” between Secretary of State Marco Rubio and unnamed figures in Havana – a contact The New York Times reported involved Raul Guillermo Rodriguez Castro, grandson of former leader Raul Castro. “Secretary Rubio...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-          "publishedAt": "2026-12-30T05:35:09.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "经济",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 70,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "8b0374d25cdee42545f0b69a",
-      "isContinuation": false,
-      "titleZh": "古巴的权力博弈：谁在统治这个共产主义岛国",
-      "summaryZh": "美国对古巴军事设施的打击标志着华盛顿对古巴施压的升级，古巴领导层誓言捍卫国家。据报道，美方已与古巴高层进行接触，试图在经济压力下寻求对话。",
-      "whyImportant": "美古关系的紧张升级及背后的权力运作，对加勒比地区的政治稳定具有重要影响。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "a5d18c1241e2c05b",
-      "title": "从1200支雪茄开始 ， 看美国古巴百年恩怨 - 环球新闻",
-      "source": "news.fjsen.com",
-      "url": "http://news.fjsen.com/2026-12/30/content_32307711.htm",
-      "publishedAt": "2026-12-30T03:00:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
-      "crossSources": [
-        {
-          "source": "news.fjsen.com",
-          "url": "http://news.fjsen.com/2026-12/30/content_32307711.htm",
-          "publishedAt": "2026-12-30T03:00:00.000Z"
-        },
-        {
-          "source": "news.cn",
-          "url": "https://www.news.cn/20261229/8c3cc85347a644e9b79bc1bbe94e869e/c.html",
-          "publishedAt": "2026-12-30T01:00:00.000Z"
-        },
-        {
-          "source": "baijiahao.baidu.com",
-          "url": "https://baijiahao.baidu.com/s?id=1885952025959277556",
-          "publishedAt": "2026-12-29T23:45:00.000Z"
-        },
-        {
-          "source": "finance.sina.com.cn",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwcqq9463131.shtml",
-          "publishedAt": "2026-12-29T23:30:00.000Z"
-        }
-      ],
-      "sourceCount": 4,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点"
-      ],
-      "score": 67,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "1150d24b4fc1bfd967022080",
-      "isContinuation": false,
-      "titleZh": "从1200支雪茄开始，看美国古巴百年恩怨",
-      "summaryZh": "文章回顾了美古两国长达百年的复杂关系。通过历史视角探讨了双方在政治与外交上的长期博弈。",
-      "whyImportant": "该报道旨在通过历史细节分析美古关系的演变背景。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "165a44fae30de152",
-      "title": "32分钟闪击背后 是美国延续百年野心 地缘政治博弈再现 _ 军事频道 _ 中华网",
-      "source": "military.china.com",
-      "url": "https://military.china.com/news/13004177/20261230/50102665.html",
-      "publishedAt": "2026-12-30T05:45:00.000Z",
-      "summary": "",
-      "language": "Chinese",
-      "region": "",
-      "crossSources": [
-        {
-          "source": "military.china.com",
-          "url": "https://military.china.com/news/13004177/20261230/50102665.html",
-          "publishedAt": "2026-12-30T05:45:00.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "93ab07f3017bf213db0e8152",
-      "isContinuation": false,
-      "titleZh": "32分钟闪击背后：美国延续百年野心，地缘政治博弈再现",
-      "summaryZh": "文章分析了美国对古巴进行军事打击的深层动机。认为此次行动反映了美国在地缘政治中持续的扩张野心。",
-      "whyImportant": "该评论从地缘政治角度解读了近期美古军事冲突的战略意图。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "f0d232b94cc92e52",
-      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-      "publishedAt": "2026-12-29T20:16:21.000Z",
-      "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of anonymity. “[The strikes] pissed people off. I know I was pissed off,” the member said. “It’s really, really pretty indefensible.” The representative noted that in the new Congress, Democrats will use the power of their committees to pursue specific issues concurrently. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-          "publishedAt": "2026-12-29T20:16:21.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
-        "军事与安全",
-        "国际组织"
-      ],
-      "score": 60,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "d75d0189ce66b14f73f6d210",
-      "isContinuation": false,
-      "titleZh": "哈基姆·杰弗里斯及候任民主党人准备就古巴空袭向白宫施压",
-      "summaryZh": "美国对古巴哈瓦那港的军事打击引发了民主党议员的强烈不满。候任众议院议长杰弗里斯及党内成员计划在1月3日接管国会后，利用委员会权力对政府采取强硬回应。",
-      "whyImportant": "此举预示着美国国会与白宫在外交政策上的对立将进一步加剧。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "769549d10226a4d0",
-      "title": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-      "publishedAt": "2026-12-29T20:20:15.000Z",
-      "summary": "Cuban authorities have detained at least seven opposition figures since the United States bombed a naval shipyard in Havana, human rights organisations reported on Tuesday. The Miami-based NGO Cubalex and Mexico-based Justicia 11J have been documenting the detentions, which include that of prominent dissident Manuel Cuesta, since Monday, the day of the US attack. Authorities have since released two of those detained, the groups said: activists Ienelis Delgado and Mario Alberto Hernandez...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-          "publishedAt": "2026-12-29T20:20:15.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": false,
-      "isUsa": true,
-      "isNoise": false,
-      "tags": [
-        "美国重点",
         "突发"
       ],
       "score": 59,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "74391998698a88887ab014cc",
+      "fingerprint": "287a6dcb8772ccb00d34724c",
       "isContinuation": false,
-      "titleZh": "人权组织称美国空袭哈瓦那后，多名古巴异见人士被捕",
-      "summaryZh": "人权组织报告称，自美国轰炸古巴海军造船厂以来，古巴当局已拘留了至少七名反对派人士。目前已有两人获释，但针对异见人士的打压仍在持续。",
-      "whyImportant": "美古军事冲突导致古巴国内政治环境进一步收紧，引发国际人权关注。",
+      "titleZh": "以色列总统谴责针对阿拉伯少数群体的种族主义袭击",
+      "summaryZh": "以色列总统艾萨克·赫尔佐格公开谴责了针对以色列境内巴勒斯坦公民的种族主义袭击事件。此表态旨在平息国内因种族矛盾引发的紧张局势。",
+      "whyImportant": "总统的谴责反映了以色列国内日益严重的社会分裂，对维护国内族群和谐具有重要意义。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     },
     {
-      "id": "9c52563c5090a973",
-      "title": "Meet Hong Kong’s next-gen green innovators",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators",
-      "publishedAt": "2026-12-30T00:48:11.000Z",
-      "summary": "[The content of this article has been produced by our advertising partner.] More than 700 young people and parents have participated in the GreenTech Youth Learning Lab, an initiative organised by The Hong Kong Federation of Youth Groups (HKFYG) Leadership Institute with the support of Hang Seng Bank to promote green technology education and innovation. The initiative caters to different age groups, with community visits, a hackathon, career consultations and a Greater Bay Area study tour...",
+      "id": "84dd989fa8a57b29",
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "publishedAt": "2026-12-31T02:25:41.000Z",
+      "summary": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
       "language": "",
-      "region": "china",
+      "region": "middle-east",
       "crossSources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/presented/news/hong-kong/topics/nurturing-next-gen-innovators/article/3379207/meet-hong-kongs-next-gen-green-innovators",
-          "publishedAt": "2026-12-30T00:48:11.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融",
-        "科技"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "1deebc12bfe1c437ceca3681",
-      "isContinuation": false,
-      "titleZh": "认识香港下一代绿色创新者",
-      "summaryZh": "香港青年协会领袖学院在恒生银行支持下举办了“绿色科技青年学习实验室”。该项目通过黑客松、职业咨询及大湾区考察等活动，旨在培养青少年的绿色科技创新能力。",
-      "whyImportant": "该项目展示了香港在推动青年参与绿色科技教育方面的努力。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1f3cfdcfce0248ac",
-      "title": "Hong Kong illicit cigarette seizures could jump 20% as haul nears 700 million",
-      "source": "SCMP",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
-      "publishedAt": "2026-12-30T00:30:07.000Z",
-      "summary": "Hong Kong customs officers have seized nearly 700 million illicit cigarettes between January and November, exceeding last year’s annual total, and expect the haul to grow by up to 20 per cent this year. Alan Lam Chak-lun, deputy head of the Customs and Excise Department’s revenue crimes investigation bureau, said on Tuesday that 46 per cent of illicit cigarettes seized, or 316 million, were destined for other high-duty markets. “Our investigations showed that smuggling syndicates transport the...",
-      "language": "",
-      "region": "china",
-      "crossSources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379720/hong-kong-illicit-cigarette-seizures-could-jump-20-haul-nears-700-million",
-          "publishedAt": "2026-12-30T00:30:07.000Z"
-        }
-      ],
-      "sourceCount": 1,
-      "isChina": true,
-      "isUsa": false,
-      "isNoise": false,
-      "tags": [
-        "中国重点",
-        "金融"
-      ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
-      "topicMatch": false,
-      "topicKeywords": [],
-      "fingerprint": "abb43f510fda459a34cd7334",
-      "isContinuation": false,
-      "titleZh": "香港非法香烟查获量激增，总数接近7亿支",
-      "summaryZh": "香港海关今年前11个月已查获近7亿支非法香烟，预计全年总量将增长20%。调查显示，近半数走私香烟旨在转运至其他高税收市场。",
-      "whyImportant": "非法香烟走私活动的增加对香港海关的执法能力提出了更高要求。",
-      "summaryMode": "ai",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d6d073d115a4d455",
-      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-      "source": "The Guardian World",
-      "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "publishedAt": "2026-12-30T00:05:50.000Z",
-      "summary": "Forced to give up her three-year-old to Irish nuns who sold him, she campaigned successfully for Philomena’s Law Philomena Lee, whose search for her son inspired an Oscar-nominated film, has died aged 93, her family said. Lee was forced to give up her three-year-old child, Anthony, to Irish nuns in 1955, who sold him to a wealthy American couple. Continue reading...",
-      "language": "",
-      "region": "international",
-      "crossSources": [
-        {
-          "source": "The Guardian World",
-          "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-          "publishedAt": "2026-12-30T00:05:50.000Z"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+          "publishedAt": "2026-12-31T02:25:41.000Z"
         }
       ],
       "sourceCount": 1,
       "isChina": false,
-      "isUsa": true,
+      "isUsa": false,
       "isNoise": false,
       "tags": [
-        "美国重点",
-        "国际组织"
+        "全球焦点",
+        "突发"
       ],
-      "score": 58,
-      "topic": "climate-safety",
-      "topicName": "气候、环境与公共安全",
+      "score": 59,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
       "topicMatch": false,
       "topicKeywords": [],
-      "fingerprint": "08280a1bc25d6d6313fe80db",
+      "fingerprint": "3d73d0705db4fc61471e0a4e",
       "isContinuation": false,
-      "titleZh": "启发奥斯卡提名电影的菲洛梅娜·李去世，享年93岁",
-      "summaryZh": "菲洛梅娜·李因寻找被爱尔兰修女强行卖给美国家庭的儿子而闻名，其经历被改编为奥斯卡提名电影。她生前积极推动了相关法律的改革。",
-      "whyImportant": "菲洛梅娜·李的离世引发了公众对历史遗留社会问题的再次关注。",
+      "titleZh": "俄乌在交换战俘后实施短暂停火",
+      "summaryZh": "在完成战俘交换后，俄罗斯与乌克兰之间实施了短暂的停火。目前双方尚未就长期停火达成进一步协议。",
+      "whyImportant": "尽管停火时间短暂，但战俘交换显示双方在特定议题上仍保持沟通渠道，为未来潜在的谈判留有余地。",
+      "summaryMode": "ai",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "759efeabe8fc0875",
+      "title": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+      "publishedAt": "2026-12-31T02:00:36.000Z",
+      "summary": "A 53-year-old woman who supported her three daughters’ higher education through sex work was strangled to death by a client during a dispute over a 100-yuan (US$15) fee. The case attracted widespread attention in mainland China after Guangdong-based media outlet Southern Weekly reported on it on December 15, prompting heated online debate. An intermediate people’s court in western China heard the case in mid-August. The defendant, surnamed Peng, was charged with intentional homicide, theft and...",
+      "language": "",
+      "region": "china",
+      "crossSources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+          "publishedAt": "2026-12-31T02:00:36.000Z"
+        }
+      ],
+      "sourceCount": 1,
+      "isChina": true,
+      "isUsa": false,
+      "isNoise": false,
+      "tags": [
+        "中国重点",
+        "国际组织"
+      ],
+      "score": 59,
+      "topic": "global-governance",
+      "topicName": "全球治理与外交",
+      "topicMatch": false,
+      "topicKeywords": [],
+      "fingerprint": "4580a08e0f36c4f33c352165",
+      "isContinuation": false,
+      "titleZh": "中国母亲靠卖淫供女儿读大学，因15美元费用被嫖客杀害",
+      "summaryZh": "一名53岁的中国女性因与嫖客发生15美元的费用纠纷被勒死。该女子生前通过卖淫供养三个女儿完成高等教育，案件引发了社会对贫困与社会保障问题的广泛讨论。",
+      "whyImportant": "此案揭示了社会底层群体的生存困境，引发了公众对于教育公平及弱势群体保障的深刻反思。",
       "summaryMode": "ai",
       "translationStatus": "translated"
     }
